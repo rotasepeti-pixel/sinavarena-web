@@ -258,3 +258,26 @@ p { margin: 0; }
 .yazi-liste a { text-decoration: none; color: var(--yazi); font-family: Manrope, system-ui, sans-serif; font-size: 1.08rem; }
 .yazi-liste span { color: var(--soluk); font-size: .92rem; }
 .cerez-not { margin-top: 10px; }
+
+/* 12-01: kayan sınav duyuruları bandı + sınav takvimi sayfası */
+.kayan { display: flex; align-items: stretch; background: #0B1024; color: #fff; font-size: .92rem; font-weight: 600; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,.08); }
+.kayan-baslik { flex: none; display: flex; align-items: center; padding: 8px 14px; background: var(--kehribar); color: #1A1300; font-weight: 800; text-decoration: none; white-space: nowrap; }
+.kayan-pist { flex: 1; min-width: 0; overflow: hidden; display: flex; align-items: center; color: inherit; text-decoration: none; mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
+.kayan-ic { display: inline-flex; white-space: nowrap; animation: kayan 45s linear infinite; }
+.kayan-kopya { display: inline-flex; }
+.kayan-oge { padding: 8px 28px 8px 0; }
+.kayan-oge::after { content: '•'; margin-left: 28px; opacity: .45; }
+.kayan:hover .kayan-ic, .kayan:focus-within .kayan-ic { animation-play-state: paused; }
+@keyframes kayan { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .kayan-ic { animation: none; } .kayan-kopya { display: none; } .kayan-pist { overflow-x: auto; } }
+@media (max-width: 560px) { .kayan-baslik { padding-inline: 10px; font-size: .85rem; } .kayan-ic { animation-duration: 35s; } }
+.acik-panel { border: 2px solid var(--kehribar); border-radius: 16px; padding: 18px 20px; margin-bottom: 24px; background: color-mix(in srgb, var(--kehribar) 8%, transparent); }
+.acik-panel h2 { margin-top: 0; }
+.acik-liste { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 10px; }
+.acik-liste li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.acik-liste li > span:last-child { opacity: .75; font-size: .92rem; }
+.acik-rozet { background: #16A34A; color: #fff; font-size: .75rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+.tablo-sar { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.takvim { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 560px; }
+.takvim th, .takvim td { text-align: left; padding: 10px 8px; border-bottom: 1px solid rgba(127,127,127,.25); vertical-align: top; }
+.takvim th { font-size: .82rem; text-transform: uppercase; letter-spacing: .03em; opacity: .7; }

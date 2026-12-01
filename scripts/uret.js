@@ -24,6 +24,7 @@ const { havuz, kitapcik } = oku('sayilar.json');
 const okuVarsa = (f, v) => { try { return oku(f); } catch { return v; } };
 const AYAR = okuVarsa('site-ayarlari.json', {});
 const YAZILAR = okuVarsa('yazilar.json', []);
+const TAKVIM = okuVarsa('takvim.json', { osym: [], aof: [] });
 // 12-01: sınav sayfasında o sınavın rehber yazıları (AÖF yazıları üç AÖF sayfasında da), ardından genel yazılar.
 const ilgiliYazilar = (slug) => {
   const kok = ['anadolu-aof', 'ata-aof', 'auzef'].includes(slug) ? 'anadolu-aof' : slug;
@@ -56,6 +57,49 @@ const kokSlug = (s) => {
 // Türkçe adı adres parçasına çevirir: "Çocuk Gelişimi (Lisans)" → "cocuk-gelisimi-lisans".
 const slugla = (t) => t.toLocaleLowerCase('tr').replace(/[çğıöşüâî]/g, (h) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i' })[h]).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// ---------------------------------------------------------------------------------------------
+// 12-01: Sınav takvimi + kayan duyuru bandı. Kaynak: osym_takvim (ÖSYM, her gece), aof_sinav_takvimi, exam_categories.
+const gunStr = (d) => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Europe/Istanbul' });
+const BUGUN_STR = gunStr(new Date());
+const gunFark = (t) => Math.round((Date.parse(t + 'T00:00:00Z') - Date.parse(BUGUN_STR + 'T00:00:00Z')) / 86400000);
+const AOF_KURUM = { anadolu: ['Anadolu AÖF', 'anadolu-aof'], ata: ['ATA AÖF', 'ata-aof'], auzef: ['İÜ AUZEF', 'auzef'] };
+const AOF_DONEM = { guz: 'güz', bahar: 'bahar', yaz: 'yaz' };
+const AOF_TUR = { ara: 'ara sınavı', final: 'dönem sonu sınavı', yaz: 'yaz okulu sınavı', uc: 'üç ders sınavı', but: 'bütünleme sınavı' };
+const OSYM_SAYFA = [[/^KPSS/, 'kpss'], [/^YKS/, 'yks'], [/^ALES/, 'ales'], [/^DGS$/, 'dgs'], [/^(YDS|YÖKDİL)/, 'yds'], [/^MSÜ$/, 'msu']];
+function takvimOlaylari() {
+  const o = [];
+  const sonuc = new Map(TAKVIM.osym.filter((x) => x.tur === 'sonuc').map((x) => [x.ad + '|' + x.yil, x.tarih]));
+  for (const x of TAKVIM.osym) {
+    const sayfa = OSYM_SAYFA.find(([r]) => r.test(x.ad))?.[1] ?? null;
+    // "İcra", "DGS" gibi kısa adlar "… sınavı" olarak yazılır ("YKS 1. Oturum (TYT)" gibi uzunlar olduğu gibi).
+    const ad = /oturum|gün|sınav|test|\)$/i.test(x.ad) ? x.ad : `${x.ad} sınavı`;
+    o.push({ ad, tur: x.tur, tarih: x.tarih, bitis: x.tarih, kurum: 'ÖSYM', sayfa, sonuc: x.tur === 'sinav' ? sonuc.get(x.ad + '|' + x.yil) ?? null : null });
+  }
+  for (const x of TAKVIM.aof) {
+    const [kurum, sayfa] = AOF_KURUM[x.kurum] ?? [x.kurum, null];
+    o.push({ ad: `${kurum} ${AOF_DONEM[x.donem] ?? x.donem} ${AOF_TUR[x.tur] ?? x.tur}`, tur: 'sinav', tarih: x.baslangic, bitis: x.bitis, kurum, sayfa, sonuc: null });
+  }
+  // Açık Lise ve Özel Güvenlik: tarih uygulamanın sınav kartından (exam_categories.exam_date).
+  for (const [slug, kurum] of [['aol', 'MEB'], ['ogg', 'Emniyet Genel Müdürlüğü']]) {
+    const c = cats.find((k) => k.slug === slug);
+    if (c?.exam_date) o.push({ ad: `${c.name} sınavı`, tur: 'sinav', tarih: gunStr(c.exam_date), bitis: gunStr(c.exam_date), kurum, sayfa: slug, sonuc: null });
+  }
+  return o.sort((a, b) => a.tarih.localeCompare(b.tarih) || a.ad.localeCompare(b.ad, 'tr'));
+}
+const OLAYLAR = takvimOlaylari();
+const SON_ACIKLANAN = OLAYLAR.filter((x) => x.tur === 'sonuc' && gunFark(x.tarih) <= 0 && gunFark(x.tarih) >= -30).reverse();
+const YAKLASAN = OLAYLAR.filter((x) => x.tur === 'sinav' && gunFark(x.bitis) >= 0);
+function kayanMaddeler() {
+  const m = [];
+  for (const x of OLAYLAR) {
+    const f = gunFark(x.tarih);
+    if (x.tur === 'sonuc' && f <= 0 && f >= -10) m.push({ f: Math.abs(f), ikon: '✅', metin: `${x.ad} sonuçları ${f === 0 ? 'bugün ' : ''}açıklandı` });
+    else if (x.tur === 'sonuc' && f > 0 && f <= 7) m.push({ f, ikon: '🔔', metin: `${x.ad} sonuçları ${f === 1 ? 'yarın' : `${f} gün sonra`} açıklanıyor` });
+    else if (x.tur === 'sinav' && f >= 0 && f <= 30) m.push({ f, ikon: '📅', metin: f === 0 ? `${x.ad} bugün` : `${x.ad}: ${f} gün kaldı` });
+  }
+  return m.sort((a, b) => a.f - b.f).slice(0, 12);
+}
+const KAYAN = kayanMaddeler();
 const tarihYaz = (d) => new Date(d).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul' });
 
 // Yayındaki online deneme sayıları: sınav (kök kategori) ve bölüm başına.
@@ -266,7 +310,13 @@ function sayfa({ yol, title, desc, govde, jsonld = [], anahtar }) {
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}`;
   const duyuru = AYAR.duyuru ? `<div class="duyuru"><div class="ic">${AYAR.duyuru_link ? `<a href="${esc(AYAR.duyuru_link)}">${esc(AYAR.duyuru)}</a>` : esc(AYAR.duyuru)}</div></div>
 ` : '';
-  const ust = `${duyuru}<header class="ust"><div class="ic ust-ic">
+  const kayanIc = KAYAN.map((k) => `<span class="kayan-oge"><span aria-hidden="true">${k.ikon}</span> ${esc(k.metin)}</span>`).join('');
+  const kayan = KAYAN.length ? `<div class="kayan" role="region" aria-label="Sınav duyuruları">
+  <a class="kayan-baslik" href="${L('sinav-takvimi')}">Sınav duyuruları</a>
+  <a class="kayan-pist" href="${L('sinav-takvimi')}"><span class="kayan-ic">${kayanIc}<span class="kayan-kopya" aria-hidden="true">${kayanIc}</span></span></a>
+</div>
+` : '';
+  const ust = `${duyuru}${kayan}<header class="ust"><div class="ic ust-ic">
   <a class="marka" href="${L('')}"><img src="${kok}img/ikon-192.png" alt="" width="34" height="34"><span>SınavArena</span></a>
   ${menuHtml(L)}
   <a class="indir-kucuk" href="${playLink('ust')}" rel="noopener">Uygulamayı indir</a>
@@ -281,6 +331,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
       <a href="${L('acik-lise-deneme-sinavi')}">Açık Lise</a>
       <a href="${L('aof-bolumleri')}">Bütün AÖF bölümleri</a>
       <a href="${L('sss')}">Sık sorulan sorular</a>
+      <a href="${L('sinav-takvimi')}">Sınav takvimi</a>
 ${YAZILAR.length ? `      <a href="${L('yazilar')}">Yazılar</a>
 ` : ''}      <a href="https://rotasepeti-pixel.github.io/sinavarena/">Gizlilik politikası</a>
       <a href="https://rotasepeti-pixel.github.io/sinavarena/kullanim-kosullari.html">Kullanım koşulları</a>
@@ -670,6 +721,52 @@ yaz('sss', sayfa({
 }));
 
 // ---------------------------------------------------------------------------------------------
+// 12-01: Sınav takvimi sayfası (son açıklanan sonuçlar + yaklaşan sınavlar).
+{
+  const sinavLink = (x, L) => {
+    const sv = x.sayfa ? SINAVLAR.find((k) => k.slug === x.sayfa) : null;
+    return sv ? `<a href="${L(sv.url)}">${esc(x.ad)}</a>` : esc(x.ad);
+  };
+  const aralik = (x) => (x.bitis && x.bitis !== x.tarih ? `${tarihYaz(x.tarih)} – ${tarihYaz(x.bitis)}` : tarihYaz(x.tarih));
+  const kalan = (x) => { const f = gunFark(x.tarih); return f <= 0 ? 'Bugün / sürüyor' : f === 1 ? 'Yarın' : `${f} gün`; };
+  const yil = new Date().getFullYear();
+  const takvimSss = [
+    ['Sınav tarihleri nereden geliyor?', 'ÖSYM sınavlarının tarihleri ÖSYM’nin yayımladığı sınav takviminden her gece otomatik olarak güncellenir. Açıköğretim tarihleri üniversitelerin akademik takvimlerinden, Açık Lise ve Özel Güvenlik tarihleri ilgili kurumların duyurularından alınır.'],
+    ['Tarihler kesin mi?', 'Kurumlar tarihleri sonradan değiştirebilir. Başvuru ve sınav işlemlerinden önce daima ilgili kurumun resmî sitesindeki güncel takvimi esas al.'],
+    ['Sonuçlar açıklanınca nasıl haberdar olurum?', 'Bu sayfadaki “Son açıklanan sonuçlar” bölümü ve sitenin üstündeki kayan duyuru bandı sonuç tarihleri geldiğinde güncellenir. SınavArena uygulaması da takip ettiğin sınavın sonuç günü bildirim gönderir.'],
+  ];
+  yaz('sinav-takvimi', sayfa({
+    yol: 'sinav-takvimi',
+    title: `Sınav Takvimi ${yil}–${yil + 1}: Güncel Sınav ve Sonuç Tarihleri · SınavArena`,
+    desc: 'KPSS, YKS, ALES, DGS, YDS, MSÜ ve diğer ÖSYM sınavları ile AÖF, Açık Lise ve Özel Güvenlik sınavlarının güncel sınav ve sonuç tarihleri. Son açıklanan sonuçlar.',
+    anahtar: ['sınav takvimi', 'ösym sınav takvimi', 'kpss sınav tarihi', 'yks sınav tarihi', 'ales sonuçları', 'aöf sınav tarihleri', 'sınav sonuçları açıklandı'],
+    jsonld: [faqLd(takvimSss)],
+    govde: (L) => `
+<section class="sayfa-bas"><div class="ic">
+  <nav class="kirinti" aria-label="Konum"><a href="${L('')}">SınavArena</a><span>›</span><span>Sınav takvimi</span></nav>
+  <h1>Güncel sınav takvimi ve sonuç tarihleri</h1>
+  <p class="bas-alt">ÖSYM, açıköğretim, Açık Lise ve Özel Güvenlik sınavlarının yaklaşan tarihleri. Son güncelleme: ${tarihYaz(BUGUN)}.</p>
+</div></section>
+<section class="blok"><div class="ic dar">
+  <div class="acik-panel" aria-labelledby="son-aciklanan">
+    <h2 id="son-aciklanan">🔔 Son açıklanan sonuçlar</h2>
+    ${SON_ACIKLANAN.length ? `<ul class="acik-liste">${SON_ACIKLANAN.map((x) => `<li><span class="acik-rozet">Açıklandı</span><strong>${sinavLink(x, L)} sonuçları</strong><span>${tarihYaz(x.tarih)}${gunFark(x.tarih) === 0 ? ' · bugün' : ` · ${-gunFark(x.tarih)} gün önce`}</span></li>`).join('')}</ul>` : '<p>Son 30 günde sonucu açıklanan sınav yok.</p>'}
+    <p class="kucuk">Sonucunu öğrenmek için ilgili kurumun sonuç sistemine giriş yap (ÖSYM sınavları için ais.osym.gov.tr).</p>
+  </div>
+  ${reklam('icerik')}
+  <h2>Yaklaşan sınavlar</h2>
+  <div class="tablo-sar"><table class="takvim">
+    <thead><tr><th>Sınav</th><th>Kurum</th><th>Sınav tarihi</th><th>Kalan</th><th>Sonuç tarihi</th></tr></thead>
+    <tbody>${YAKLASAN.map((x) => `<tr><td>${sinavLink(x, L)}</td><td>${esc(x.kurum)}</td><td>${aralik(x)}</td><td>${kalan(x)}</td><td>${x.sonuc ? tarihYaz(x.sonuc) : '—'}</td></tr>`).join('')}</tbody>
+  </table></div>
+  <p class="kucuk">SınavArena resmî bir kurum değildir. Tarihler bilgilendirme amaçlıdır; kesin bilgi için <a href="https://www.osym.gov.tr" rel="noopener">osym.gov.tr</a> ve ilgili kurumların sitelerini esas al.</p>
+  <h2>Sık sorulan sorular</h2>
+  ${sssHtml(takvimSss)}
+</div></section>`,
+  }));
+}
+
+// ---------------------------------------------------------------------------------------------
 // Yazılar (admin panelinden): düz metin gövde; boş satır paragraf, "## " ara başlık, "- " madde.
 const govdeHtml = (t) => String(t || '').replace(/\r/g, '').split(/\n{2,}/).map((b) => b.trim()).filter(Boolean).map((b) => {
   if (b.startsWith('## ')) return `<h2>${esc(b.slice(3))}</h2>`;
@@ -733,7 +830,7 @@ for (const f of fs.readdirSync(path.join(KOK, 'src/img'))) fs.copyFileSync(path.
 fs.copyFileSync(path.join(KOK, 'src/style.css'), path.join(OUT, 'style.css'));
 fs.copyFileSync(path.join(KOK, 'src/site.js'), path.join(OUT, 'site.js'));
 if (!ONIZLEME) {
-  const yollar = ['', ...SINAVLAR.map((s) => s.url), 'aof-bolumleri', 'sss', ...programlar.map((p) => p.url), ...(YAZILAR.length ? ['yazilar', ...YAZILAR.map((y) => 'yazilar/' + y.slug)] : [])];
+  const yollar = ['', ...SINAVLAR.map((s) => s.url), 'aof-bolumleri', 'sss', 'sinav-takvimi', ...programlar.map((p) => p.url), ...(YAZILAR.length ? ['yazilar', ...YAZILAR.map((y) => 'yazilar/' + y.slug)] : [])];
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${yollar.map((y) => `  <url><loc>${ALAN}/${y ? y + '/' : ''}</loc><lastmod>${GUNCELLEME}</lastmod></url>`).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${ALAN}/sitemap.xml\n`);
   fs.writeFileSync(path.join(OUT, '404.html'), sayfa({ yol: '404', title: 'Sayfa bulunamadı · SınavArena', desc: 'Aradığın sayfa bulunamadı.', govde: (L) => `<section class="sayfa-bas"><div class="ic"><h1>Bu sayfa bulunamadı</h1><p class="bas-alt"><a href="/">Ana sayfaya dön</a></p></div></section>` }).replaceAll('../', '/'));

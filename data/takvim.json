@@ -1,0 +1,1315 @@
+{
+ "osym": [
+  {
+   "ad": "MSÜ",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-03-01",
+   "saat": "10:15:00"
+  },
+  {
+   "ad": "GUY",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-03-07",
+   "saat": null
+  },
+  {
+   "ad": "YÖKDİL/1",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-03-08",
+   "saat": null
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 1. Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-03-15",
+   "saat": null
+  },
+  {
+   "ad": "TUS 1. Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-03-15",
+   "saat": null
+  },
+  {
+   "ad": "MEB-EKYS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-03-15",
+   "saat": null
+  },
+  {
+   "ad": "MSÜ",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-03-24",
+   "saat": null
+  },
+  {
+   "ad": "GUY",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-03-27",
+   "saat": null
+  },
+  {
+   "ad": "DİB-MBSTS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-03-29",
+   "saat": null
+  },
+  {
+   "ad": "YDS/1",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-04-05",
+   "saat": null
+  },
+  {
+   "ad": "YÖKDİL/1",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-04-08",
+   "saat": null
+  },
+  {
+   "ad": "MEB-EKYS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-04-09",
+   "saat": null
+  },
+  {
+   "ad": "TR-YÖS/1",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-04-12",
+   "saat": null
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 1. Dönem",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-04-15",
+   "saat": null
+  },
+  {
+   "ad": "TUS 1. Dönem",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-04-15",
+   "saat": null
+  },
+  {
+   "ad": "DİB-MBSTS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-04-16",
+   "saat": null
+  },
+  {
+   "ad": "EKPSS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-04-19",
+   "saat": null
+  },
+  {
+   "ad": "STS Diş Hekimliği 1.Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-04-26",
+   "saat": null
+  },
+  {
+   "ad": "HMGS/1",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-04-26",
+   "saat": null
+  },
+  {
+   "ad": "DUS 1.Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-04-26",
+   "saat": null
+  },
+  {
+   "ad": "YDS/1",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-04-30",
+   "saat": null
+  },
+  {
+   "ad": "YDUS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-05-02",
+   "saat": null
+  },
+  {
+   "ad": "TR-YÖS/1",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-05-07",
+   "saat": null
+  },
+  {
+   "ad": "ALES/1",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-05-10",
+   "saat": null
+  },
+  {
+   "ad": "HMGS/1",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-05-11",
+   "saat": "15:00:00"
+  },
+  {
+   "ad": "EKPSS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-05-14",
+   "saat": null
+  },
+  {
+   "ad": "STS Diş Hekimliği 1.Dönem",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-05-22",
+   "saat": null
+  },
+  {
+   "ad": "DUS 1.Dönem",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-05-22",
+   "saat": null
+  },
+  {
+   "ad": "YDUS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-06-04",
+   "saat": null
+  },
+  {
+   "ad": "ALES/1",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-06-05",
+   "saat": null
+  },
+  {
+   "ad": "STS Öğretmenlik",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-06-13",
+   "saat": null
+  },
+  {
+   "ad": "YKS 1. Oturum (TYT)",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-06-20",
+   "saat": null
+  },
+  {
+   "ad": "YKS 3. Oturum (YDT)",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-06-21",
+   "saat": null
+  },
+  {
+   "ad": "YKS 2. Oturum (AYT)",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-06-21",
+   "saat": null
+  },
+  {
+   "ad": "STS Öğretmenlik",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-06-25",
+   "saat": null
+  },
+  {
+   "ad": "DGS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-07-19",
+   "saat": null
+  },
+  {
+   "ad": "YKS 2. Oturum (AYT)",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-07-21",
+   "saat": "06:00:00"
+  },
+  {
+   "ad": "YKS 1. Oturum (TYT)",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-07-21",
+   "saat": "06:00:00"
+  },
+  {
+   "ad": "YKS 3. Oturum (YDT)",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-07-21",
+   "saat": "06:00:00"
+  },
+  {
+   "ad": "MEB-AGS (Akademi Giriş Sınavı (AGS), Öğretmenlik Alan Bilgisi Testi (ÖABT))",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-07-26",
+   "saat": null
+  },
+  {
+   "ad": "ALES/2",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-08-02",
+   "saat": null
+  },
+  {
+   "ad": "YÖKDİL/2",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-08-09",
+   "saat": null
+  },
+  {
+   "ad": "DGS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-08-13",
+   "saat": null
+  },
+  {
+   "ad": "ALES/2",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-08-14",
+   "saat": null
+  },
+  {
+   "ad": "ÖZYES",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-08-15",
+   "saat": null
+  },
+  {
+   "ad": "YÖKDİL/2",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-08-20",
+   "saat": "16:00:00"
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 2. Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-08-23",
+   "saat": null
+  },
+  {
+   "ad": "TUS 2. Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-08-23",
+   "saat": null
+  },
+  {
+   "ad": "MEB-AGS (Akademi Giriş Sınavı (AGS), Öğretmenlik Alan Bilgisi Testi (ÖABT))",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-08-26",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Lisans (Genel Yetenek-Genel Kültür)",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-09-06",
+   "saat": null
+  },
+  {
+   "ad": "ÖZYES",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-09-09",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Lisans (Alan Bilgisi) 1. gün",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-09-12",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Lisans (Alan Bilgisi) 2. gün",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-09-13",
+   "saat": null
+  },
+  {
+   "ad": "TUS 2. Dönem",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-09-17",
+   "saat": null
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 2. Dönem",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-09-17",
+   "saat": null
+  },
+  {
+   "ad": "HMGS/2",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-09-27",
+   "saat": null
+  },
+  {
+   "ad": "İYÖS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-09-27",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Ön Lisans",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-10-04",
+   "saat": "10:15:00"
+  },
+  {
+   "ad": "KPSS Lisans (Alan Bilgisi) 2. gün",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-10-07",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Lisans (Genel Yetenek-Genel Kültür)",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-10-07",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Lisans (Alan Bilgisi) 1. gün",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-10-07",
+   "saat": null
+  },
+  {
+   "ad": "TR-YÖS/2",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-10-11",
+   "saat": null
+  },
+  {
+   "ad": "BKUBTS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-10-18",
+   "saat": null
+  },
+  {
+   "ad": "İYÖS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-10-21",
+   "saat": null
+  },
+  {
+   "ad": "HMGS/2",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-10-21",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Ortaöğretim",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-10-25",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Ön Lisans",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-10-30",
+   "saat": null
+  },
+  {
+   "ad": "Sayıştay Eleme",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-10-31",
+   "saat": null
+  },
+  {
+   "ad": "STS Diş Hekimliği 2.Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-01",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Din Hizmetleri Alan Bilgisi Testi (DHBT)",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-01",
+   "saat": null
+  },
+  {
+   "ad": "DUS 2.Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-01",
+   "saat": null
+  },
+  {
+   "ad": "TR-YÖS/2",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-05",
+   "saat": null
+  },
+  {
+   "ad": "EUS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-07",
+   "saat": null
+  },
+  {
+   "ad": "STS Eczacılık",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-07",
+   "saat": null
+  },
+  {
+   "ad": "BKUBTS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-11",
+   "saat": null
+  },
+  {
+   "ad": "KPSS Ortaöğretim",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-19",
+   "saat": null
+  },
+  {
+   "ad": "Sayıştay Eleme",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-19",
+   "saat": null
+  },
+  {
+   "ad": "GUY/2",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-21",
+   "saat": null
+  },
+  {
+   "ad": "YDS/2",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-22",
+   "saat": "10:15:00"
+  },
+  {
+   "ad": "KPSS Din Hizmetleri Alan Bilgisi Testi (DHBT)",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-25",
+   "saat": null
+  },
+  {
+   "ad": "DUS 2.Dönem",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-26",
+   "saat": null
+  },
+  {
+   "ad": "STS Diş Hekimliği 2.Dönem",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-26",
+   "saat": null
+  },
+  {
+   "ad": "EUS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-27",
+   "saat": null
+  },
+  {
+   "ad": "STS Eczacılık",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-11-27",
+   "saat": null
+  },
+  {
+   "ad": "YÖK-YKDS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-28",
+   "saat": "13:45:00"
+  },
+  {
+   "ad": "ALES/3",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-29",
+   "saat": "10:15:00"
+  },
+  {
+   "ad": "İcra",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-12-05",
+   "saat": null
+  },
+  {
+   "ad": "GUY/2",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-12-10",
+   "saat": null
+  },
+  {
+   "ad": "YDS/2",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-12-10",
+   "saat": null
+  },
+  {
+   "ad": "ALES/3",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-12-17",
+   "saat": null
+  },
+  {
+   "ad": "YÖK-YKDS",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-12-24",
+   "saat": null
+  },
+  {
+   "ad": "İcra",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-12-25",
+   "saat": null
+  },
+  {
+   "ad": "Sayıştay Yazılı 1.Gün",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-12-26",
+   "saat": null
+  },
+  {
+   "ad": "Sayıştay Yazılı 2.Gün",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-12-27",
+   "saat": null
+  },
+  {
+   "ad": "Sayıştay Yazılı 1.Gün",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2027-01-27",
+   "saat": null
+  },
+  {
+   "ad": "Sayıştay Yazılı 2.Gün",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2027-01-27",
+   "saat": "10:30:00"
+  },
+  {
+   "ad": "Kaymakamlık",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-01-31",
+   "saat": null
+  },
+  {
+   "ad": "MEB-EKYS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-02-21",
+   "saat": null
+  },
+  {
+   "ad": "Kaymakamlık",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-02-24",
+   "saat": "10:30:00"
+  },
+  {
+   "ad": "DGUY",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-02-27",
+   "saat": null
+  },
+  {
+   "ad": "YÖKDİL/1",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-02-28",
+   "saat": null
+  },
+  {
+   "ad": "MEB-EKYS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-03-19",
+   "saat": null
+  },
+  {
+   "ad": "MSÜ",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-03-20",
+   "saat": null
+  },
+  {
+   "ad": "DGUY",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-03-23",
+   "saat": null
+  },
+  {
+   "ad": "YÖKDİL/1",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-03-26",
+   "saat": null
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 1. Dönem",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-03-27",
+   "saat": null
+  },
+  {
+   "ad": "TUS 1. Dönem",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-03-27",
+   "saat": null
+  },
+  {
+   "ad": "YDS/1",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-03-28",
+   "saat": null
+  },
+  {
+   "ad": "DİB-MBSTS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-04-04",
+   "saat": null
+  },
+  {
+   "ad": "TR-YÖS/1",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-04-11",
+   "saat": null
+  },
+  {
+   "ad": "MSÜ",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-04-15",
+   "saat": null
+  },
+  {
+   "ad": "ALES/1",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-04-18",
+   "saat": null
+  },
+  {
+   "ad": "DİB-MBSTS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-04-21",
+   "saat": null
+  },
+  {
+   "ad": "YDS/1",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-04-21",
+   "saat": null
+  },
+  {
+   "ad": "TUS 1. Dönem",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-04-22",
+   "saat": null
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 1. Dönem",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-04-22",
+   "saat": null
+  },
+  {
+   "ad": "HMGS/1",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-04-25",
+   "saat": null
+  },
+  {
+   "ad": "YDUS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-05-02",
+   "saat": null
+  },
+  {
+   "ad": "TR-YÖS/1",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-05-06",
+   "saat": null
+  },
+  {
+   "ad": "ALES/1",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-05-07",
+   "saat": null
+  },
+  {
+   "ad": "MEB-AGS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-05-08",
+   "saat": null
+  },
+  {
+   "ad": "MEB-AGS-ÖABT",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-05-09",
+   "saat": null
+  },
+  {
+   "ad": "HMGS/1",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-05-14",
+   "saat": null
+  },
+  {
+   "ad": "YDUS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-06-04",
+   "saat": null
+  },
+  {
+   "ad": "MEB-AGS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-06-11",
+   "saat": null
+  },
+  {
+   "ad": "MEB-AGS-ÖABT",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-06-11",
+   "saat": null
+  },
+  {
+   "ad": "STS Öğretmenlik",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-06-12",
+   "saat": null
+  },
+  {
+   "ad": "YKS 1. Oturum (TYT)",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-06-19",
+   "saat": null
+  },
+  {
+   "ad": "YKS 2. Oturum (AYT)",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-06-20",
+   "saat": null
+  },
+  {
+   "ad": "YKS 3. Oturum (YDT)",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-06-20",
+   "saat": null
+  },
+  {
+   "ad": "STS Öğretmenlik",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-06-25",
+   "saat": null
+  },
+  {
+   "ad": "ALES/2",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-07-11",
+   "saat": null
+  },
+  {
+   "ad": "DGS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-07-18",
+   "saat": null
+  },
+  {
+   "ad": "YKS 3. Oturum (YDT)",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-07-21",
+   "saat": null
+  },
+  {
+   "ad": "YKS 2. Oturum (AYT)",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-07-21",
+   "saat": null
+  },
+  {
+   "ad": "YKS 1. Oturum (TYT)",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-07-21",
+   "saat": null
+  },
+  {
+   "ad": "ÖZYES",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-07-21",
+   "saat": null
+  },
+  {
+   "ad": "YÖKDİL/2",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-07-25",
+   "saat": null
+  },
+  {
+   "ad": "ALES/2",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-07-30",
+   "saat": null
+  },
+  {
+   "ad": "DGS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-08-12",
+   "saat": null
+  },
+  {
+   "ad": "YÖKDİL/2",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-08-13",
+   "saat": null
+  },
+  {
+   "ad": "ÖZYES",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-08-18",
+   "saat": null
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 2. Dönem",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-08-22",
+   "saat": null
+  },
+  {
+   "ad": "TUS 2. Dönem",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-08-22",
+   "saat": null
+  },
+  {
+   "ad": "KPSS A Grubu (Genel Yetenek-Genel Kültür)",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-09-12",
+   "saat": null
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 2. Dönem",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-09-16",
+   "saat": null
+  },
+  {
+   "ad": "TUS 2. Dönem",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-09-16",
+   "saat": null
+  },
+  {
+   "ad": "KPSS A Grubu (Alan Bilgisi) 1. gün",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-09-18",
+   "saat": null
+  },
+  {
+   "ad": "KPSS A Grubu (Alan Bilgisi) 2. gün",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-09-19",
+   "saat": null
+  },
+  {
+   "ad": "HMGS/2",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-09-26",
+   "saat": null
+  },
+  {
+   "ad": "İYÖS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-09-26",
+   "saat": null
+  },
+  {
+   "ad": "TR-YÖS/2",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-10-10",
+   "saat": null
+  },
+  {
+   "ad": "KPSS A Grubu (Alan Bilgisi) 1. gün",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-10-13",
+   "saat": null
+  },
+  {
+   "ad": "KPSS A Grubu (Alan Bilgisi) 2. gün",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-10-13",
+   "saat": null
+  },
+  {
+   "ad": "KPSS A Grubu (Genel Yetenek-Genel Kültür)",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-10-13",
+   "saat": null
+  },
+  {
+   "ad": "BKUBTS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-10-17",
+   "saat": null
+  },
+  {
+   "ad": "HMGS/2",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-10-20",
+   "saat": null
+  },
+  {
+   "ad": "İYÖS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-10-20",
+   "saat": null
+  },
+  {
+   "ad": "STS Diş Hekimliği",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-10-24",
+   "saat": null
+  },
+  {
+   "ad": "DUS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-10-24",
+   "saat": null
+  },
+  {
+   "ad": "TR-YÖS/2",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-11-04",
+   "saat": null
+  },
+  {
+   "ad": "EUS",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-11-06",
+   "saat": null
+  },
+  {
+   "ad": "STS Eczacılık",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-11-06",
+   "saat": null
+  },
+  {
+   "ad": "BKUBTS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-11-10",
+   "saat": null
+  },
+  {
+   "ad": "STS Diş Hekimliği",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-11-18",
+   "saat": null
+  },
+  {
+   "ad": "DUS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-11-18",
+   "saat": null
+  },
+  {
+   "ad": "YDS/2",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-11-21",
+   "saat": null
+  },
+  {
+   "ad": "STS Eczacılık",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-11-25",
+   "saat": null
+  },
+  {
+   "ad": "EUS",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-11-25",
+   "saat": null
+  },
+  {
+   "ad": "ALES/3",
+   "yil": 2027,
+   "tur": "sinav",
+   "tarih": "2027-11-28",
+   "saat": null
+  },
+  {
+   "ad": "YDS/2",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-12-10",
+   "saat": null
+  },
+  {
+   "ad": "ALES/3",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-12-17",
+   "saat": null
+  }
+ ],
+ "aof": [
+  {
+   "kurum": "auzef",
+   "donem": "guz",
+   "tur": "ara",
+   "baslangic": "2026-11-07",
+   "bitis": "2026-11-08"
+  },
+  {
+   "kurum": "ata",
+   "donem": "guz",
+   "tur": "ara",
+   "baslangic": "2026-11-21",
+   "bitis": "2026-11-22"
+  },
+  {
+   "kurum": "anadolu",
+   "donem": "guz",
+   "tur": "ara",
+   "baslangic": "2026-12-05",
+   "bitis": "2026-12-06"
+  },
+  {
+   "kurum": "auzef",
+   "donem": "guz",
+   "tur": "final",
+   "baslangic": "2026-12-26",
+   "bitis": "2026-12-27"
+  },
+  {
+   "kurum": "ata",
+   "donem": "guz",
+   "tur": "final",
+   "baslangic": "2027-01-09",
+   "bitis": "2027-01-10"
+  },
+  {
+   "kurum": "anadolu",
+   "donem": "guz",
+   "tur": "final",
+   "baslangic": "2027-01-16",
+   "bitis": "2027-01-17"
+  },
+  {
+   "kurum": "auzef",
+   "donem": "guz",
+   "tur": "but",
+   "baslangic": "2027-01-30",
+   "bitis": "2027-01-31"
+  },
+  {
+   "kurum": "anadolu",
+   "donem": "bahar",
+   "tur": "ara",
+   "baslangic": "2027-04-10",
+   "bitis": "2027-04-11"
+  },
+  {
+   "kurum": "ata",
+   "donem": "bahar",
+   "tur": "ara",
+   "baslangic": "2027-04-17",
+   "bitis": "2027-04-18"
+  },
+  {
+   "kurum": "auzef",
+   "donem": "bahar",
+   "tur": "ara",
+   "baslangic": "2027-04-24",
+   "bitis": "2027-04-25"
+  },
+  {
+   "kurum": "anadolu",
+   "donem": "bahar",
+   "tur": "final",
+   "baslangic": "2027-05-29",
+   "bitis": "2027-05-30"
+  },
+  {
+   "kurum": "ata",
+   "donem": "bahar",
+   "tur": "final",
+   "baslangic": "2027-06-05",
+   "bitis": "2027-06-06"
+  },
+  {
+   "kurum": "auzef",
+   "donem": "bahar",
+   "tur": "final",
+   "baslangic": "2027-06-12",
+   "bitis": "2027-06-13"
+  },
+  {
+   "kurum": "auzef",
+   "donem": "bahar",
+   "tur": "but",
+   "baslangic": "2027-07-10",
+   "bitis": "2027-07-11"
+  },
+  {
+   "kurum": "anadolu",
+   "donem": "yaz",
+   "tur": "yaz",
+   "baslangic": "2027-08-21",
+   "bitis": "2027-08-21"
+  }
+ ]
+}

@@ -72,6 +72,11 @@ async function hepsi(q) {
   out('sayilar.json', { havuz, kitapcik });
   // Admin panelindeki "Web sitesi" bölümü (supabase/web_sitesi.sql).
   out('site-ayarlari.json', (await rest('site_ayarlari?select=*&id=eq.1'))[0] ?? {});
+  // 12-01: sınav takvimi ve kayan duyuru bandı (osym_takvim her gece ÖSYM'den güncellenir; AÖF takvimi ayrı).
+  out('takvim.json', {
+    osym: await hepsi('osym_takvim?select=ad,yil,tur,tarih,saat&order=tarih'),
+    aof: await hepsi('aof_sinav_takvimi?select=kurum,donem,tur,baslangic,bitis&order=baslangic'),
+  });
   out('yazilar.json', await hepsi('site_yazilar?select=slug,baslik,ozet,govde,sinav,yayin_tarihi,guncellendi&yayinda=eq.true&order=yayin_tarihi.desc'));
   console.log('havuz', havuz, 'kitapçık', kitapcik);
   console.log('kategori', cats.length, 'program', programlar.length, 'çıkmışlı ders', Object.keys(cikmis).length);
