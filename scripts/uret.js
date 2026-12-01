@@ -24,6 +24,11 @@ const { havuz, kitapcik } = oku('sayilar.json');
 const okuVarsa = (f, v) => { try { return oku(f); } catch { return v; } };
 const AYAR = okuVarsa('site-ayarlari.json', {});
 const YAZILAR = okuVarsa('yazilar.json', []);
+// 12-01: sınav sayfasında o sınavın rehber yazıları (AÖF yazıları üç AÖF sayfasında da), ardından genel yazılar.
+const ilgiliYazilar = (slug) => {
+  const kok = ['anadolu-aof', 'ata-aof', 'auzef'].includes(slug) ? 'anadolu-aof' : slug;
+  return [...YAZILAR.filter((y) => y.sinav === kok), ...YAZILAR.filter((y) => !y.sinav)].slice(0, 6);
+};
 const ADSENSE = /^ca-pub-\d{10,20}$/.test(AYAR.adsense_client || '') ? AYAR.adsense_client : '';
 const APP_STORE = /^https:\/\/apps\.apple\.com\//.test(AYAR.app_store_url || '') ? AYAR.app_store_url : '';
 // Sayılar aşağı yuvarlanır ("1.596" → "1.500+"): büyük ama her zaman doğru.
@@ -532,6 +537,8 @@ for (const s of SINAVLAR) {
       <li>Sınav tarihine geri sayım</li>
       <li>Android telefonda ve iPhone’da aynı hesapla çalışma</li>
     </ul>
+    ${ilgiliYazilar(s.slug).length ? `<h2>${esc(c.name)} rehber yazıları</h2>
+    <ul class="yazi-liste">${ilgiliYazilar(s.slug).map((y) => yaziKarti(y, L)).join('')}</ul>` : ''}
     <h2>Sık sorulan sorular</h2>
     ${sssHtml(sss)}
   </div>
@@ -670,7 +677,7 @@ const govdeHtml = (t) => String(t || '').replace(/\r/g, '').split(/\n{2,}/).map(
   if (satir.every((x) => x.startsWith('- '))) return `<ul class="tik">${satir.map((x) => `<li>${esc(x.slice(2))}</li>`).join('')}</ul>`;
   return `<p>${esc(b).replace(/\n/g, '<br>')}</p>`;
 }).join('\n');
-const yaziKarti = (y, L) => `<li><a href="${L('yazilar/' + y.slug)}"><strong>${esc(y.baslik)}</strong></a><span>${tarihYaz(y.yayin_tarihi)}${y.ozet ? ' · ' + esc(y.ozet) : ''}</span></li>`;
+function yaziKarti(y, L) { return `<li><a href="${L('yazilar/' + y.slug)}"><strong>${esc(y.baslik)}</strong></a><span>${tarihYaz(y.yayin_tarihi)}${y.ozet ? ' · ' + esc(y.ozet) : ''}</span></li>`; }
 if (YAZILAR.length) {
   yaz('yazilar', sayfa({
     yol: 'yazilar',

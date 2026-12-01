@@ -13624,6 +13624,1110 @@
   "sira": 46
  },
  {
+  "program": "aol",
+  "kod": "111",
+  "ad": "Din Kültürü ve Ahlak Bilgisi 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1110
+ },
+ {
+  "program": "aol",
+  "kod": "112",
+  "ad": "Din Kültürü ve Ahlak Bilgisi 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1120
+ },
+ {
+  "program": "aol",
+  "kod": "113",
+  "ad": "Din Kültürü ve Ahlak Bilgisi 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1130
+ },
+ {
+  "program": "aol",
+  "kod": "114",
+  "ad": "Din Kültürü ve Ahlak Bilgisi 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1140
+ },
+ {
+  "program": "aol",
+  "kod": "115",
+  "ad": "Din Kültürü ve Ahlak Bilgisi 5",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1150
+ },
+ {
+  "program": "aol",
+  "kod": "116",
+  "ad": "Din Kültürü ve Ahlak Bilgisi 6",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1160
+ },
+ {
+  "program": "aol",
+  "kod": "117",
+  "ad": "Din Kültürü ve Ahlak Bilgisi 7",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1170
+ },
+ {
+  "program": "aol",
+  "kod": "118",
+  "ad": "Din Kültürü ve Ahlak Bilgisi 8",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1180
+ },
+ {
+  "program": "aol",
+  "kod": "121",
+  "ad": "Felsefe 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1210
+ },
+ {
+  "program": "aol",
+  "kod": "122",
+  "ad": "Felsefe 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1220
+ },
+ {
+  "program": "aol",
+  "kod": "125",
+  "ad": "Felsefe 3",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1250
+ },
+ {
+  "program": "aol",
+  "kod": "126",
+  "ad": "Felsefe 4",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1260
+ },
+ {
+  "program": "aol",
+  "kod": "131",
+  "ad": "Tarih 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1310
+ },
+ {
+  "program": "aol",
+  "kod": "132",
+  "ad": "Tarih 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1320
+ },
+ {
+  "program": "aol",
+  "kod": "133",
+  "ad": "Tarih 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1330
+ },
+ {
+  "program": "aol",
+  "kod": "134",
+  "ad": "Tarih 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1340
+ },
+ {
+  "program": "aol",
+  "kod": "135",
+  "ad": "Seçmeli Tarih 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1350
+ },
+ {
+  "program": "aol",
+  "kod": "136",
+  "ad": "Seçmeli Tarih 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1360
+ },
+ {
+  "program": "aol",
+  "kod": "137",
+  "ad": "Tarih 5",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1370
+ },
+ {
+  "program": "aol",
+  "kod": "138",
+  "ad": "Tarih 6",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1380
+ },
+ {
+  "program": "aol",
+  "kod": "141",
+  "ad": "T.C. İnkılap Tarihi ve Atatürkçülük 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1410
+ },
+ {
+  "program": "aol",
+  "kod": "142",
+  "ad": "T.C. İnkılap Tarihi ve Atatürkçülük 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1420
+ },
+ {
+  "program": "aol",
+  "kod": "151",
+  "ad": "Coğrafya 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1510
+ },
+ {
+  "program": "aol",
+  "kod": "152",
+  "ad": "Coğrafya 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1520
+ },
+ {
+  "program": "aol",
+  "kod": "153",
+  "ad": "Coğrafya 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1530
+ },
+ {
+  "program": "aol",
+  "kod": "154",
+  "ad": "Coğrafya 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1540
+ },
+ {
+  "program": "aol",
+  "kod": "155",
+  "ad": "Seçmeli Coğrafya 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1550
+ },
+ {
+  "program": "aol",
+  "kod": "156",
+  "ad": "Seçmeli Coğrafya 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1560
+ },
+ {
+  "program": "aol",
+  "kod": "157",
+  "ad": "Seçmeli Coğrafya 3",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1570
+ },
+ {
+  "program": "aol",
+  "kod": "158",
+  "ad": "Seçmeli Coğrafya 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1580
+ },
+ {
+  "program": "aol",
+  "kod": "163",
+  "ad": "Matematik 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1630
+ },
+ {
+  "program": "aol",
+  "kod": "164",
+  "ad": "Matematik 4",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1640
+ },
+ {
+  "program": "aol",
+  "kod": "165",
+  "ad": "Seçmeli Matematik 1",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 1650
+ },
+ {
+  "program": "aol",
+  "kod": "181 İNG",
+  "ad": "İngilizce 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1811
+ },
+ {
+  "program": "aol",
+  "kod": "181 ALM",
+  "ad": "Almanca 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1812
+ },
+ {
+  "program": "aol",
+  "kod": "181 FRA",
+  "ad": "Fransızca 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1813
+ },
+ {
+  "program": "aol",
+  "kod": "182 İNG",
+  "ad": "İngilizce 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1821
+ },
+ {
+  "program": "aol",
+  "kod": "182 ALM",
+  "ad": "Almanca 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1822
+ },
+ {
+  "program": "aol",
+  "kod": "182 FRA",
+  "ad": "Fransızca 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1823
+ },
+ {
+  "program": "aol",
+  "kod": "195",
+  "ad": "Seçmeli Ortak Türk Tarihi 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1950
+ },
+ {
+  "program": "aol",
+  "kod": "196",
+  "ad": "Seçmeli Ortak Türk Tarihi 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 1960
+ },
+ {
+  "program": "aol",
+  "kod": "206",
+  "ad": "Seçmeli Psikoloji 1",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 2060
+ },
+ {
+  "program": "aol",
+  "kod": "207",
+  "ad": "Seçmeli Psikoloji 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 2070
+ },
+ {
+  "program": "aol",
+  "kod": "208",
+  "ad": "Seçmeli Sosyoloji 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 2080
+ },
+ {
+  "program": "aol",
+  "kod": "209",
+  "ad": "Seçmeli Sosyoloji 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 2090
+ },
+ {
+  "program": "aol",
+  "kod": "221",
+  "ad": "Sağlık Bilgisi ve Trafik Kültürü 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 2210
+ },
+ {
+  "program": "aol",
+  "kod": "222",
+  "ad": "Sağlık Bilgisi ve Trafik Kültürü 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2220
+ },
+ {
+  "program": "aol",
+  "kod": "242 İNG",
+  "ad": "İngilizce 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 2421
+ },
+ {
+  "program": "aol",
+  "kod": "242 ALM",
+  "ad": "Almanca 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 2422
+ },
+ {
+  "program": "aol",
+  "kod": "242 FRA",
+  "ad": "Fransızca 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 2423
+ },
+ {
+  "program": "aol",
+  "kod": "243 İNG",
+  "ad": "İngilizce 4",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 2431
+ },
+ {
+  "program": "aol",
+  "kod": "243 ALM",
+  "ad": "Almanca 4",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 2432
+ },
+ {
+  "program": "aol",
+  "kod": "243 FRA",
+  "ad": "Fransızca 4",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 2433
+ },
+ {
+  "program": "aol",
+  "kod": "244 İNG",
+  "ad": "İngilizce 5",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2441
+ },
+ {
+  "program": "aol",
+  "kod": "244 ALM",
+  "ad": "Almanca 5",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2442
+ },
+ {
+  "program": "aol",
+  "kod": "244 FRA",
+  "ad": "Fransızca 5",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2443
+ },
+ {
+  "program": "aol",
+  "kod": "421",
+  "ad": "Fizik 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4210
+ },
+ {
+  "program": "aol",
+  "kod": "422",
+  "ad": "Fizik 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4220
+ },
+ {
+  "program": "aol",
+  "kod": "423",
+  "ad": "Fizik 3",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4230
+ },
+ {
+  "program": "aol",
+  "kod": "424",
+  "ad": "Fizik 4",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4240
+ },
+ {
+  "program": "aol",
+  "kod": "425",
+  "ad": "Seçmeli Fizik 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4250
+ },
+ {
+  "program": "aol",
+  "kod": "426",
+  "ad": "Seçmeli Fizik 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4260
+ },
+ {
+  "program": "aol",
+  "kod": "427",
+  "ad": "Seçmeli Fizik 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4270
+ },
+ {
+  "program": "aol",
+  "kod": "428",
+  "ad": "Seçmeli Fizik 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4280
+ },
+ {
+  "program": "aol",
+  "kod": "431",
+  "ad": "Kimya 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4310
+ },
+ {
+  "program": "aol",
+  "kod": "432",
+  "ad": "Kimya 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4320
+ },
+ {
+  "program": "aol",
+  "kod": "433",
+  "ad": "Kimya 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4330
+ },
+ {
+  "program": "aol",
+  "kod": "434",
+  "ad": "Kimya 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4340
+ },
+ {
+  "program": "aol",
+  "kod": "435",
+  "ad": "Seçmeli Kimya 1",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4350
+ },
+ {
+  "program": "aol",
+  "kod": "436",
+  "ad": "Seçmeli Kimya 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4360
+ },
+ {
+  "program": "aol",
+  "kod": "437",
+  "ad": "Seçmeli Kimya 3",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4370
+ },
+ {
+  "program": "aol",
+  "kod": "438",
+  "ad": "Seçmeli Kimya 4",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4380
+ },
+ {
+  "program": "aol",
+  "kod": "441",
+  "ad": "Biyoloji 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4410
+ },
+ {
+  "program": "aol",
+  "kod": "442",
+  "ad": "Biyoloji 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4420
+ },
+ {
+  "program": "aol",
+  "kod": "443",
+  "ad": "Biyoloji 3",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4430
+ },
+ {
+  "program": "aol",
+  "kod": "444",
+  "ad": "Biyoloji 4",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4440
+ },
+ {
+  "program": "aol",
+  "kod": "445",
+  "ad": "Seçmeli Biyoloji 1",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4450
+ },
+ {
+  "program": "aol",
+  "kod": "446",
+  "ad": "Seçmeli Biyoloji 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4460
+ },
+ {
+  "program": "aol",
+  "kod": "447",
+  "ad": "Seçmeli Biyoloji 3",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4470
+ },
+ {
+  "program": "aol",
+  "kod": "448",
+  "ad": "Seçmeli Biyoloji 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4480
+ },
+ {
+  "program": "aol",
+  "kod": "451",
+  "ad": "Seçmeli Çağdaş Türk ve Dünya Tarihi 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4510
+ },
+ {
+  "program": "aol",
+  "kod": "452",
+  "ad": "Seçmeli Çağdaş Türk ve Dünya Tarihi 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4520
+ },
+ {
+  "program": "aol",
+  "kod": "455",
+  "ad": "Seçmeli Demokrasi ve İnsan Hakları 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4550
+ },
+ {
+  "program": "aol",
+  "kod": "465",
+  "ad": "Temel Dini Bilgiler 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4650
+ },
+ {
+  "program": "aol",
+  "kod": "466",
+  "ad": "Temel Dini Bilgiler 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4660
+ },
+ {
+  "program": "aol",
+  "kod": "467",
+  "ad": "Seçmeli Matematik 3",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 4670
+ },
+ {
+  "program": "aol",
+  "kod": "468",
+  "ad": "Seçmeli Matematik 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4680
+ },
+ {
+  "program": "aol",
+  "kod": "478",
+  "ad": "Seçmeli Mantık 1",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 4780
+ },
+ {
+  "program": "aol",
+  "kod": "479",
+  "ad": "Seçmeli Mantık 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4790
+ },
+ {
+  "program": "aol",
+  "kod": "500 İNG",
+  "ad": "İngilizce 6",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5001
+ },
+ {
+  "program": "aol",
+  "kod": "500 ALM",
+  "ad": "Almanca 6",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5002
+ },
+ {
+  "program": "aol",
+  "kod": "500 FRA",
+  "ad": "Fransızca 6",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5003
+ },
+ {
+  "program": "aol",
+  "kod": "501 İNG",
+  "ad": "İngilizce 7",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 5011
+ },
+ {
+  "program": "aol",
+  "kod": "501 ALM",
+  "ad": "Almanca 7",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 5012
+ },
+ {
+  "program": "aol",
+  "kod": "501 FRA",
+  "ad": "Fransızca 7",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 5013
+ },
+ {
+  "program": "aol",
+  "kod": "502 İNG",
+  "ad": "İngilizce 8",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5021
+ },
+ {
+  "program": "aol",
+  "kod": "502 ALM",
+  "ad": "Almanca 8",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5022
+ },
+ {
+  "program": "aol",
+  "kod": "502 FRA",
+  "ad": "Fransızca 8",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5023
+ },
+ {
+  "program": "aol",
+  "kod": "511",
+  "ad": "Fıkıh 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5110
+ },
+ {
+  "program": "aol",
+  "kod": "512",
+  "ad": "Fıkıh 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 5120
+ },
+ {
+  "program": "aol",
+  "kod": "531",
+  "ad": "Seçmeli Peygamberimizin Hayatı 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 5310
+ },
+ {
+  "program": "aol",
+  "kod": "532",
+  "ad": "Seçmeli Peygamberimizin Hayatı 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5320
+ },
+ {
+  "program": "aol",
+  "kod": "533",
+  "ad": "Seçmeli Peygamberimizin Hayatı 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5330
+ },
+ {
+  "program": "aol",
+  "kod": "534",
+  "ad": "Seçmeli Peygamberimizin Hayatı 4",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5340
+ },
+ {
+  "program": "aol",
+  "kod": "535",
+  "ad": "Seçmeli Peygamberimizin Hayatı 5",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5350
+ },
+ {
+  "program": "aol",
+  "kod": "536",
+  "ad": "Seçmeli Peygamberimizin Hayatı 6",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 5360
+ },
+ {
+  "program": "aol",
+  "kod": "537",
+  "ad": "Seçmeli Peygamberimizin Hayatı 7",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5370
+ },
+ {
+  "program": "aol",
+  "kod": "538",
+  "ad": "Seçmeli Peygamberimizin Hayatı 8",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 5380
+ },
+ {
+  "program": "aol",
+  "kod": "541",
+  "ad": "Türk Dili ve Edebiyatı 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 5410
+ },
+ {
+  "program": "aol",
+  "kod": "542",
+  "ad": "Türk Dili ve Edebiyatı 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5420
+ },
+ {
+  "program": "aol",
+  "kod": "543",
+  "ad": "Türk Dili ve Edebiyatı 3",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5430
+ },
+ {
+  "program": "aol",
+  "kod": "544",
+  "ad": "Türk Dili ve Edebiyatı 4",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5440
+ },
+ {
+  "program": "aol",
+  "kod": "545",
+  "ad": "Türk Dili ve Edebiyatı 5",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5450
+ },
+ {
+  "program": "aol",
+  "kod": "546",
+  "ad": "Türk Dili ve Edebiyatı 6",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 5460
+ },
+ {
+  "program": "aol",
+  "kod": "547",
+  "ad": "Türk Dili ve Edebiyatı 7",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5470
+ },
+ {
+  "program": "aol",
+  "kod": "548",
+  "ad": "Türk Dili ve Edebiyatı 8",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5480
+ },
+ {
+  "program": "aol",
+  "kod": "608",
+  "ad": "Seçmeli Demokrasi ve İnsan Hakları 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 6080
+ },
+ {
+  "program": "aol",
+  "kod": "609",
+  "ad": "Seçmeli Matematik 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6090
+ },
+ {
+  "program": "aol",
+  "kod": "611",
+  "ad": "Dinler Tarihi 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6110
+ },
+ {
+  "program": "aol",
+  "kod": "612",
+  "ad": "Dinler Tarihi 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 6120
+ },
+ {
+  "program": "aol",
+  "kod": "619",
+  "ad": "Seçmeli Türk Dili ve Edebiyatı 1",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 6190
+ },
+ {
+  "program": "aol",
+  "kod": "620",
+  "ad": "Seçmeli Türk Dili ve Edebiyatı 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 6200
+ },
+ {
+  "program": "aol",
+  "kod": "621",
+  "ad": "Seçmeli Türk Dili ve Edebiyatı 3",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6210
+ },
+ {
+  "program": "aol",
+  "kod": "622",
+  "ad": "Seçmeli Türk Dili ve Edebiyatı 4",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6220
+ },
+ {
+  "program": "aol",
+  "kod": "713",
+  "ad": "İslam Kültür ve Medeniyeti 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7130
+ },
+ {
+  "program": "aol",
+  "kod": "714",
+  "ad": "İslam Kültür ve Medeniyeti 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 7140
+ },
+ {
+  "program": "aol",
+  "kod": "817",
+  "ad": "Akaid 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 8170
+ },
+ {
+  "program": "aol",
+  "kod": "818",
+  "ad": "Akaid 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8180
+ },
+ {
+  "program": "aol",
+  "kod": "819",
+  "ad": "Kelam 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 8190
+ },
+ {
+  "program": "aol",
+  "kod": "820",
+  "ad": "Kelam 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8200
+ },
+ {
+  "program": "aol",
+  "kod": "825",
+  "ad": "Osmanlı Türkçesi 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 8250
+ },
+ {
+  "program": "aol",
+  "kod": "826",
+  "ad": "Osmanlı Türkçesi 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8260
+ },
+ {
+  "program": "aol",
+  "kod": "931",
+  "ad": "Siyer 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 9310
+ },
+ {
+  "program": "aol",
+  "kod": "932",
+  "ad": "Siyer 2",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9320
+ },
+ {
+  "program": "aol",
+  "kod": "974",
+  "ad": "Seçmeli Girişimcilik 1",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 9740
+ },
+ {
+  "program": "aol",
+  "kod": "975",
+  "ad": "Seçmeli Girişimcilik 2",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 9750
+ },
+ {
+  "program": "aol",
+  "kod": "998",
+  "ad": "Matematik 1",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9980
+ },
+ {
+  "program": "aol",
+  "kod": "999",
+  "ad": "Matematik 2",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 9990
+ },
+ {
   "program": "ata-acil-durum-ve-afet-yonetimi",
   "kod": "ADY1001",
   "ad": "Acil Durum ve Afet Yönetimine Giriş",
@@ -13846,6 +14950,238 @@
   "yariyil": 4,
   "secmeli": false,
   "sira": 28
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1001",
+  "ad": "Genel Muhasebe",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1003",
+  "ad": "Halkla İlişkiler",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1005",
+  "ad": "Hukuk Dili ve Adli Yazışma",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1007",
+  "ad": "Hukukun Temel Kavramları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1009",
+  "ad": "Medeni Hukuk I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1002",
+  "ad": "Adalet Meslek Etiği",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1004",
+  "ad": "Anayasa Hukuku",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1008",
+  "ad": "Ceza Hukuku",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1010",
+  "ad": "Mali Hukuk Bilgisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL1012",
+  "ad": "Medeni Hukuk II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "BIL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2001",
+  "ad": "Avukatlık ve Noterlik Hukuku Bilgisi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2003",
+  "ad": "Borçlar Hukuku",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2005",
+  "ad": "İdare Hukuku",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2011",
+  "ad": "İdari Yargı",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2007",
+  "ad": "İş Hukuku",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2009",
+  "ad": "Medeni Usul Hukuku",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2002",
+  "ad": "Ceza Muhakemesi Hukuku",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2004",
+  "ad": "Cezaevi Yönetimi ve İnfaz Hukuku Bilgisi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2006",
+  "ad": "İcra ve İflas Hukuku",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2008",
+  "ad": "Kalem Mevzuatı ve Tebligat Hukuku Bilgisi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ADL2010",
+  "ad": "Ticaret Hukuku",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-adalet",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 29
  },
  {
   "program": "ata-bankacilik-ve-sigortacilik",
@@ -29670,5 +31006,181 @@
   "yariyil": 4,
   "secmeli": false,
   "sira": 26
+ },
+ {
+  "program": "iokbs-5",
+  "kod": "TR",
+  "ad": "Türkçe",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "iokbs-5",
+  "kod": "MAT",
+  "ad": "Matematik",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "iokbs-5",
+  "kod": "FEN",
+  "ad": "Fen Bilimleri",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "iokbs-5",
+  "kod": "SOS",
+  "ad": "Sosyal Bilgiler",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "iokbs-6",
+  "kod": "TR",
+  "ad": "Türkçe",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "iokbs-6",
+  "kod": "MAT",
+  "ad": "Matematik",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "iokbs-6",
+  "kod": "FEN",
+  "ad": "Fen Bilimleri",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "iokbs-6",
+  "kod": "SOS",
+  "ad": "Sosyal Bilgiler",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "iokbs-7",
+  "kod": "TR",
+  "ad": "Türkçe",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "iokbs-7",
+  "kod": "MAT",
+  "ad": "Matematik",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "iokbs-7",
+  "kod": "FEN",
+  "ad": "Fen Bilimleri",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "iokbs-7",
+  "kod": "SOS",
+  "ad": "Sosyal Bilgiler",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "iokbs-8",
+  "kod": "TR",
+  "ad": "Türkçe",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "iokbs-8",
+  "kod": "MAT",
+  "ad": "Matematik",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "iokbs-8",
+  "kod": "FEN",
+  "ad": "Fen Bilimleri",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "iokbs-8",
+  "kod": "SOS",
+  "ad": "Sosyal Bilimler",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "iokbs-lise",
+  "kod": "TDE",
+  "ad": "Türk Dili ve Edebiyatı",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "iokbs-lise",
+  "kod": "MAT",
+  "ad": "Matematik",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "iokbs-lise",
+  "kod": "FEN",
+  "ad": "Fen Bilimleri",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "iokbs-lise",
+  "kod": "SOS",
+  "ad": "Sosyal Bilimler",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "ogg",
+  "kod": "TE",
+  "ad": "Temel Eğitim",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 60
+ },
+ {
+  "program": "ogg",
+  "kod": "SB",
+  "ad": "Silah Bilgisi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 70
  }
 ]
