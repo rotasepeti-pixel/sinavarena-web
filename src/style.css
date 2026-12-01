@@ -281,3 +281,5 @@ p { margin: 0; }
 .takvim { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 560px; }
 .takvim th, .takvim td { text-align: left; padding: 10px 8px; border-bottom: 1px solid rgba(127,127,127,.25); vertical-align: top; }
 .takvim th { font-size: .82rem; text-transform: uppercase; letter-spacing: .03em; opacity: .7; }
+.kayan-pist { scrollbar-width: none; }
+.kayan-pist::-webkit-scrollbar { display: none; }
