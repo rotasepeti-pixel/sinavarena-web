@@ -25,6 +25,10 @@ const okuVarsa = (f, v) => { try { return oku(f); } catch { return v; } };
 const AYAR = okuVarsa('site-ayarlari.json', {});
 const YAZILAR = okuVarsa('yazilar.json', []);
 const TAKVIM = okuVarsa('takvim.json', { osym: [], aof: [] });
+// 12-01: stil/betik değişince tarayıcı önbelleği eskisini göstermesin.
+const SURUM = (f) => require('crypto').createHash('md5').update(fs.readFileSync(path.join(KOK, 'src', f))).digest('hex').slice(0, 8);
+const CSS_V = SURUM('style.css');
+const JS_V = SURUM('site.js');
 // 12-01: sınav sayfasında o sınavın rehber yazıları (AÖF yazıları üç AÖF sayfasında da), ardından genel yazılar.
 const ilgiliYazilar = (slug) => {
   const kok = ['anadolu-aof', 'ata-aof', 'auzef'].includes(slug) ? 'anadolu-aof' : slug;
@@ -305,7 +309,7 @@ function sayfa({ yol, title, desc, govde, jsonld = [], anahtar }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="${kok}style.css">${ADSENSE && !ONIZLEME ? `
+<link rel="stylesheet" href="${kok}style.css?v=${CSS_V}">${ADSENSE && !ONIZLEME ? `
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>` : ''}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}`;
   const duyuru = AYAR.duyuru ? `<div class="duyuru"><div class="ic">${AYAR.duyuru_link ? `<a href="${esc(AYAR.duyuru_link)}">${esc(AYAR.duyuru)}</a>` : esc(AYAR.duyuru)}</div></div>
@@ -341,7 +345,7 @@ ${YAZILAR.length ? `      <a href="${L('yazilar')}">Yazılar</a>
   ${ADSENSE ? '<p class="kucuk cerez-not">Bu sitede Google AdSense reklamları gösterilir; Google reklamları kişiselleştirmek için çerez kullanabilir. Ayrıntılar gizlilik politikasında.</p>' : ''}
   <p class="telif">© ${BUGUN.getFullYear()} SınavArena · Son güncelleme ${tarihYaz(BUGUN)}</p>
 </div></footer>`;
-  const body = `${ust}\n<main>${html}</main>\n${alt}\n<script src="${kok}site.js" defer></script>`;
+  const body = `${ust}\n<main>${html}</main>\n${alt}\n<script src="${kok}site.js?v=${JS_V}" defer></script>`;
   // Önizlemenin ana sayfası artifact iskeletine sarılır: kendi doctype/head'i olmaz.
   if (ONIZLEME && !yol) return `${head.replace('<title>', '<meta name="claude:viewport-fit-sides" content="cover">\n<title>')}\n${body}\n`;
   return `<!doctype html>
