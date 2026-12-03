@@ -335,6 +335,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
       <a href="${L('acik-lise-deneme-sinavi')}">Açık Lise</a>
       <a href="${L('aof-bolumleri')}">Bütün AÖF bölümleri</a>
       <a href="${L('sss')}">Sık sorulan sorular</a>
+      <a href="${L('destek')}">Destek ve iletişim</a>
       <a href="${L('sinav-takvimi')}">Sınav takvimi</a>
 ${YAZILAR.length ? `      <a href="${L('yazilar')}">Yazılar</a>
 ` : ''}      <a href="https://rotasepeti-pixel.github.io/sinavarena/">Gizlilik politikası</a>
@@ -722,6 +723,42 @@ yaz('sss', sayfa({
   <h1>Sık sorulan sorular</h1>
 </div></section>
 <section class="blok"><div class="ic dar">${sssHtml(SSS)}<div class="yan-kart">${indirDugme('sss')}${iosDugme()}</div></div></section>`,
+}));
+
+// ---------------------------------------------------------------------------------------------
+// 12-03: Destek sayfası (App Store 1.5: Support URL'nin iletişim/destek bilgisi göstermesi gerekiyor).
+yaz('destek', sayfa({
+  yol: 'destek',
+  title: 'Destek ve İletişim · SınavArena',
+  desc: 'SınavArena destek: sorun bildirme, iletişim e-postası, hesap silme ve sık karşılaşılan sorunların çözümü.',
+  jsonld: [],
+  govde: (L) => `
+<section class="sayfa-bas"><div class="ic">
+  <nav class="kirinti" aria-label="Konum"><a href="${L('')}">SınavArena</a><span>›</span><span>Destek</span></nav>
+  <h1>Destek ve iletişim</h1>
+  <p class="bas-alt">Bir sorun mu yaşıyorsun, sorunun mu var? Bize yaz, en geç 2 iş günü içinde dönüş yaparız.</p>
+</div></section>
+<section class="blok"><div class="ic dar">
+  <h2>Bize ulaş</h2>
+  <ul>
+    <li><strong>E-posta:</strong> <a href="mailto:rotasepeti@gmail.com?subject=S%C4%B1navArena%20destek">rotasepeti@gmail.com</a> — telefon modelini, uygulama sürümünü ve sorunu kısaca yazman çözümü hızlandırır.</li>
+    <li><strong>Uygulama içinden:</strong> Yan menü › <em>Canlı destek</em> bölümünden bize doğrudan mesaj gönderebilirsin.</li>
+    <li><strong>Hatalı soru bildirimi:</strong> Sınav ekranında sorunun altındaki <em>Hatalı soru bildir</em> bağlantısıyla yanlış cevap ya da yazım hatasını iletebilirsin.</li>
+  </ul>
+  <h2>Hesap ve veriler</h2>
+  <ul>
+    <li><strong>Hesabını silmek:</strong> Uygulamada Hesabım › <em>Hesabımı sil</em> ile hesabını ve verilerini kalıcı olarak silebilirsin. Ayrıntılar: <a href="https://rotasepeti-pixel.github.io/sinavarena/hesap-silme.html">hesap silme</a>.</li>
+    <li><a href="https://rotasepeti-pixel.github.io/sinavarena/">Gizlilik politikası</a> · <a href="https://rotasepeti-pixel.github.io/sinavarena/kullanim-kosullari.html">Kullanım koşulları</a></li>
+  </ul>
+  <h2>Sık karşılaşılan sorunlar</h2>
+  ${sssHtml([
+    ['Giriş yapamıyorum.', 'İnternet bağlantını kontrol et ve uygulamayı güncelle. Google ya da Apple ile girişte hesabın değişmez; daha önce hangi yolla girdiysen aynı yolla gir. Sorun sürerse bize e-posta gönder.'],
+    ['Sorular ya da sınavlar yüklenmiyor.', 'Aşağı çekerek sayfayı yenile. Uygulamayı kapatıp yeniden açmak çoğu zaman yeterlidir; olmazsa uygulamayı güncelle.'],
+    ['Bir sorunun cevabı yanlış görünüyor.', 'Soru ekranındaki Hatalı soru bildir bağlantısıyla bize ilet; inceleyip düzeltiriz.'],
+    ['Bildirim gelmiyor.', 'Telefonunun Ayarlar › Bildirimler bölümünden SınavArena bildirimlerine izin verdiğinden emin ol.'],
+  ])}
+  <p><a href="${L('sss')}">Tüm sık sorulan sorular</a></p>
+</div></section>`,
 }));
 
 // ---------------------------------------------------------------------------------------------
