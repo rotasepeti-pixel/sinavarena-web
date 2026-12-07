@@ -471,6 +471,35 @@ const VITRIN = [
   ['ekran-aol.jpg', 'Eksik ders bırakma', 'Açık Lise’de oturumundaki dersleri tek tek çöz; sınav gününe her dersi çalışmış olarak gir.'],
   ['ekran-ehliyet.jpg', 'Ehliyete 50 soruyla hazırlan', 'MEB e-Sınav çıkmış sorularını 45 dakikada çöz. Sınav günü karşına çıkacak düzene şimdiden alış.'],
 ].filter(([img]) => fs.existsSync(path.join(__dirname, '..', 'src', 'img', img)));
+// 12-07 "Nasıl kullanılır" turu: solda tek telefon, ekran kendiliğinden değişir; yanında/altında adımın anlatımı.
+const TUR = [
+  ['ekran-sec.jpg', 'Sınavını seç', 'Anadolu AÖF, ATA AÖF, AUZEF, Açık Lise, KPSS, YKS, Ehliyet… Hazırlandığın sınava dokun; soru sayısı ve sınava kalan gün listede yazar.'],
+  ['ekran-anadolu.jpg', 'Bölümünü bir kez seç', 'AÖF’de bölümünü seçtiğinde derslerin yarıyıl yarıyıl ana ekranına gelir. Sınava kaç gün kaldığı en üstte, her dersin yanında son çözümün ve doğru oranın.'],
+  ['ekran-ders.jpg', 'Dersine gir', 'Geçmiş yılların vize ve final sınavları yıl yıl sıralı. Karışık 20 soru ile dersin bütün yıllarından tek denemede tekrar yap.'],
+  ['ekran-soru.jpg', 'Gerçek süreyle soru çöz', 'Süre sayar, sen şıkkını işaretlersin. İstersen doğru cevabı hemen gör; hatalı bulduğun soruyu tek dokunuşla bildir.'],
+  ['ekran-defter.jpg', 'Yanlışların deftere düşer', 'Yanlış yaptığın her soru Yanlış Defterine kendiliğinden girer. Defteri çöz; doğru yaptıkça soru defterden düşer, defterin temizlenir.'],
+  ['ekran-ata.jpg', 'Her girişte farklı sorular', 'Tek başına çöz ile gerçek sınav provası yap. Her girişte yeni sorular gelir, ezber değil gerçek öğrenme olur.'],
+  ['ekran-not.jpg', 'Notunu hesapla', 'Vize ve finaldeki doğru, yanlış ve boşlarını gir; geçme notunu ve harf notunu anında gör, dersi kaydet.'],
+  ['ekran-ehliyet.jpg', 'Soru yükle, Premium kazan', 'Elindeki çıkmış soruları yükle, onaylanınca puan kazan; puanlarınla Premium aç. Takıldığın yerde canlı destek bir dokunuş uzakta.'],
+].filter(([img]) => fs.existsSync(path.join(__dirname, '..', 'src', 'img', img)));
+const turHtml = (kok) => `
+<section class="tur" id="nasil-kullanilir" aria-labelledby="tur-baslik"><div class="ic">
+  <div class="tur-bas"><p class="ust-etiket">Nasıl kullanılır?</p><h2 id="tur-baslik">${TUR.length} adımda SınavArena</h2></div>
+  <div class="tur-govde" data-sure="5000">
+    <div class="tur-sahne">
+      <div class="tur-isik" aria-hidden="true"></div>
+      <figure class="tel tur-tel">${TUR.map(([img, b], i) => `<img class="tur-ekran${i ? '' : ' aktif'}" src="${kok}img/${img}" alt="${esc(b)}: SınavArena ekranı" width="540" height="995"${i ? ' loading="lazy"' : ''}>`).join('')}</figure>
+    </div>
+    <div class="tur-anlatim">
+      <div class="tur-cubuk" aria-hidden="true">${TUR.map((_, i) => `<span${i ? '' : ' class="aktif"'}><i></i></span>`).join('')}</div>
+      <div class="tur-metinler" aria-live="polite">${TUR.map(([, b, a], i) => `
+        <div class="tur-metin${i ? '' : ' aktif'}"${i ? ' hidden' : ''}><span class="tur-no">${String(i + 1).padStart(2, '0')} / ${String(TUR.length).padStart(2, '0')}</span><h3>${esc(b)}</h3><p>${esc(a)}</p></div>`).join('')}
+      </div>
+      <ol class="tur-adimlar">${TUR.map(([, b], i) => `<li><button type="button" data-i="${i}"${i ? '' : ' aria-current="step"'}><span>${i + 1}</span>${esc(b)}</button></li>`).join('')}</ol>
+      <div class="tur-alt">${indirDugme('tur')}<button type="button" class="tur-dur" aria-pressed="false">Durdur</button></div>
+    </div>
+  </div>
+</div></section>`;
 const hazirSinavlar = SINAVLAR.filter((s) => kokDeneme[s.slug] || havuz[s.slug]);
 const yakindaSinavlar = SINAVLAR.filter((s) => !kokDeneme[s.slug] && !havuz[s.slug]);
 
@@ -498,7 +527,7 @@ yaz('', sayfa({
     <figure class="tel tel-on"><img src="${kok}img/ekran-anadolu.jpg" alt="" width="540" height="995"></figure>
   </div>
 </div></section>
-
+${turHtml(kok)}
 <section class="blok vitrin-blok" aria-labelledby="vitrin-baslik"><div class="ic">
   <div class="vitrin">
   <div class="vitrin-ust">

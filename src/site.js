@@ -62,3 +62,67 @@
     guncelle();
   });
 })();
+
+// 12-07 Nasıl kullanılır turu: ekran ve anlatım kendiliğinden ilerler; adıma dokununca oraya geçer.
+// Fare üstündeyken, sekme gizliyken ya da "Durdur"a basılınca bekler. Hareket azaltmada geçişler sade, ilerleme sürer.
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.tur-govde'), function (g) {
+    var ekranlar = g.querySelectorAll('.tur-ekran');
+    var metinler = g.querySelectorAll('.tur-metin');
+    var cubuklar = g.querySelectorAll('.tur-cubuk span');
+    var dugmeler = g.querySelectorAll('.tur-adimlar button');
+    var dur = g.querySelector('.tur-dur');
+    var n = ekranlar.length;
+    if (!n) return;
+    var sure = parseInt(g.getAttribute('data-sure'), 10) || 5000;
+    var simdi = 0, zaman = null, kalan = sure, basladi = 0, elleDurdu = false, ustunde = false;
+    g.style.setProperty('--sure', sure / 1000 + 's');
+    function goster(i) {
+      simdi = (i + n) % n;
+      for (var k = 0; k < n; k++) {
+        ekranlar[k].classList.toggle('aktif', k === simdi);
+        if (k === simdi) { ekranlar[k].loading = 'eager'; }
+        metinler[k].hidden = k !== simdi;
+        metinler[k].classList.toggle('aktif', k === simdi);
+        cubuklar[k].classList.remove('aktif');
+        cubuklar[k].classList.toggle('bitti', k < simdi);
+        if (dugmeler[k]) { if (k === simdi) dugmeler[k].setAttribute('aria-current', 'step'); else dugmeler[k].removeAttribute('aria-current'); }
+      }
+      void cubuklar[simdi].offsetWidth; // çubuk animasyonunu baştan başlat
+      cubuklar[simdi].classList.add('aktif');
+      // Sonraki ekranı önceden yükle
+      if (ekranlar[(simdi + 1) % n]) ekranlar[(simdi + 1) % n].loading = 'eager';
+      kalan = sure;
+      planla();
+    }
+    function durdu() { return elleDurdu || ustunde || document.hidden; }
+    function planla() {
+      clearTimeout(zaman);
+      g.classList.toggle('durdu', durdu());
+      if (durdu()) return;
+      basladi = Date.now();
+      zaman = setTimeout(function () { goster(simdi + 1); }, kalan);
+    }
+    function bekle() { if (!durdu()) { clearTimeout(zaman); kalan = Math.max(0, kalan - (Date.now() - basladi)); } }
+    g.addEventListener('mouseenter', function () { bekle(); ustunde = true; planla(); });
+    g.addEventListener('mouseleave', function () { ustunde = false; planla(); });
+    document.addEventListener('visibilitychange', function () { if (document.hidden) { bekle(); } planla(); });
+    Array.prototype.forEach.call(dugmeler, function (d) {
+      d.addEventListener('click', function () { goster(parseInt(d.getAttribute('data-i'), 10)); });
+    });
+    if (dur) {
+      function durYaz() { dur.textContent = elleDurdu ? 'Oynat' : 'Durdur'; dur.setAttribute('aria-pressed', elleDurdu ? 'true' : 'false'); }
+      dur.addEventListener('click', function () { if (!elleDurdu) bekle(); elleDurdu = !elleDurdu; durYaz(); planla(); });
+      durYaz();
+    }
+    // Kaydırarak (telefonda parmakla) adım değiştir
+    var x0 = null;
+    g.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    g.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 45) goster(simdi + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+    goster(0);
+  });
+})();
