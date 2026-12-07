@@ -36,3 +36,28 @@
     if (e.key === 'Escape') gruplar.forEach(function (d) { d.open = false; });
   });
 })();
+
+// 12-07 Vitrin: oklarla bir kart kaydır; uçlarda ilgili ok kapanır. JS yoksa liste yine elle kaydırılır.
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.vitrin'), function (v) {
+    var liste = v.querySelector('.vitrin-liste');
+    var onceki = v.querySelector('.onceki');
+    var sonraki = v.querySelector('.sonraki');
+    if (!liste || !onceki || !sonraki) return;
+    var az = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function adim() {
+      var k = liste.querySelector('.vitrin-kart');
+      return k ? k.getBoundingClientRect().width + 22 : 300;
+    }
+    function guncelle() {
+      onceki.disabled = liste.scrollLeft < 8;
+      sonraki.disabled = liste.scrollLeft + liste.clientWidth >= liste.scrollWidth - 8;
+    }
+    onceki.hidden = sonraki.hidden = false;
+    onceki.addEventListener('click', function () { liste.scrollBy({ left: -adim(), behavior: az ? 'auto' : 'smooth' }); });
+    sonraki.addEventListener('click', function () { liste.scrollBy({ left: adim(), behavior: az ? 'auto' : 'smooth' }); });
+    liste.addEventListener('scroll', guncelle, { passive: true });
+    window.addEventListener('resize', guncelle);
+    guncelle();
+  });
+})();

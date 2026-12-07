@@ -461,6 +461,14 @@ const appLd = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' },
 };
 const sssHtml = (liste) => `<div class="sss">${liste.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
+// 12-07 Ana sayfa vitrini: uygulamanın güncel ekran görüntüleri (test telefonundan, src/img/ekran-*.jpg 540x995).
+const VITRIN = [
+  ['ekran-sec.jpg', 'Sınavını seç', 'Anadolu AÖF, ATA AÖF, AUZEF, Açık Lise, KPSS, YKS, Ehliyet ve daha fazlası tek uygulamada. Sınava kaç gün kaldığı listede yazar.'],
+  ['ekran-anadolu.jpg', 'Okulunun renkleriyle', 'Anadolu AÖF bölümünü seç; derslerin yarıyıl yarıyıl önünde, sınava kalan gün en üstte, her dersin son çözümün ve doğru oranın yanında.'],
+  ['ekran-ata.jpg', 'ATA AÖF de burada', 'Atatürk Üniversitesi bölümleri resmî ders listeleriyle. Tek başına çöz: her girişte farklı sorularla gerçek sınav provası.'],
+  ['ekran-aol.jpg', 'Açık Lise ders ders', 'Oturumuna göre derslerin listelenir; sınav tarihi ve kalan gün her açılışta karşında.'],
+  ['ekran-ehliyet.jpg', 'Ehliyet çıkmış sınavları', 'MEB e-Sınav çıkmış sorularını 50 soru, 45 dakika gerçek sınav düzeninde çöz; sınav tarihini ekle, geri sayımı başlat.'],
+].filter(([img]) => fs.existsSync(path.join(__dirname, '..', 'src', 'img', img)));
 const hazirSinavlar = SINAVLAR.filter((s) => kokDeneme[s.slug] || havuz[s.slug]);
 const yakindaSinavlar = SINAVLAR.filter((s) => !kokDeneme[s.slug] && !havuz[s.slug]);
 
@@ -484,9 +492,25 @@ yaz('', sayfa({
           </ul>
   </div>
   <div class="telefonlar" aria-hidden="true">
-    <figure class="tel tel-arka"><img src="${kok}img/ekran-aof.jpg" alt="" width="540" height="995" loading="lazy"></figure>
-    <figure class="tel tel-on"><img src="${kok}img/ekran-ehliyet.jpg" alt="" width="540" height="995"></figure>
+    <figure class="tel tel-arka"><img src="${kok}img/ekran-ehliyet.jpg" alt="" width="540" height="995" loading="lazy"></figure>
+    <figure class="tel tel-on"><img src="${kok}img/ekran-anadolu.jpg" alt="" width="540" height="995"></figure>
   </div>
+</div></section>
+
+<section class="blok vitrin-blok" aria-labelledby="vitrin-baslik"><div class="ic">
+  <h2 id="vitrin-baslik">Uygulamadan gerçek ekranlar</h2>
+  <p class="blok-alt">Uygulamada bugün gördüğün ekranlar bunlar. Kaydır, bak, beğendiysen indir.</p>
+  <div class="vitrin">
+    <button class="vitrin-ok onceki" type="button" aria-label="Önceki ekran" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button>
+    <ul class="vitrin-liste" tabindex="0" aria-label="Uygulama ekranları">${VITRIN.map(([img, b, a], i) => `
+      <li class="vitrin-kart">
+        <figure class="tel vitrin-tel"><img src="${kok}img/${img}" alt="${esc(b)} ekranı" width="540" height="995"${i > 1 ? ' loading="lazy"' : ''}></figure>
+        <div class="vitrin-yazi"><span class="vitrin-no">${String(i + 1).padStart(2, '0')}</span><h3>${esc(b)}</h3><p>${esc(a)}</p></div>
+      </li>`).join('')}
+    </ul>
+    <button class="vitrin-ok sonraki" type="button" aria-label="Sonraki ekran" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button>
+  </div>
+  <div class="vitrin-cta">${indirDugme('vitrin')}${iosDugme()}</div>
 </div></section>
 
 <section class="blok" id="sinavlar"><div class="ic">
