@@ -19,7 +19,7 @@ const cats = oku('kategoriler.json');
 const dersler = oku('dersler.json');
 const denemeler = oku('denemeler.json');
 const cikmis = oku('cikmis.json');
-const { havuz, kitapcik } = oku('sayilar.json');
+const { havuz, kitapcik, toplam: TOPLAM_SORU = 0 } = oku('sayilar.json');
 // Admin panelindeki "Web sitesi" bölümünden gelen ayarlar ve yazılar (dosya yoksa varsayılanlar).
 const okuVarsa = (f, v) => { try { return oku(f); } catch { return v; } };
 const AYAR = okuVarsa('site-ayarlari.json', {});
@@ -38,7 +38,7 @@ const ADSENSE = /^ca-pub-\d{10,20}$/.test(AYAR.adsense_client || '') ? AYAR.adse
 const APP_STORE = /^https:\/\/apps\.apple\.com\//.test(AYAR.app_store_url || '') ? AYAR.app_store_url : '';
 // Sayılar aşağı yuvarlanır ("1.596" → "1.500+"): büyük ama her zaman doğru.
 const yuvarla = (n) => {
-  const adim = n < 100 ? 1 : n < 1000 ? 50 : n < 10000 ? 500 : 5000;
+  const adim = n < 100 ? 1 : n < 1000 ? 50 : n < 10000 ? 500 : n < 1000000 ? 5000 : 50000;
   const y = Math.floor(n / adim) * adim;
   return y.toLocaleString('tr-TR') + (y < n ? '+' : '');
 };
@@ -478,7 +478,7 @@ yaz('', sayfa({
     <p class="hero-alt">${esc(AYAR.hero_alt || 'Ehliyet, açıköğretim, Açık Lise, Bursluluk ve Özel Güvenlik sınavları için gerçek sınav düzeninde denemeler; Android telefonda ve iPhone’da. İster tek başına, ister arkadaşlarınla aynı masada, ister tüm Türkiye ile aynı anda.')}</p>
     <div class="hero-cta">${indirDugme('hero')}${iosDugme()}<a class="ikincil" href="#sinavlar">Sınavları gör</a></div>
     <ul class="hero-sayilar">
-      <li><strong>${yuvarla(Object.values(havuz).reduce((a, b) => a + b, 0))}</strong><span>soru</span></li>
+      <li><strong>${yuvarla(Math.max(TOPLAM_SORU, Object.values(havuz).reduce((a, b) => a + b, 0)))}</strong><span>soru</span></li>
       <li><strong>${yuvarla(Object.values(kitapcik).reduce((a, b) => a + b, 0))}</strong><span>resmî çıkmış sınav</span></li>
       <li><strong>${programlar.length}</strong><span>AÖF bölümü</span></li>
           </ul>

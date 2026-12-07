@@ -69,7 +69,14 @@ async function hepsi(q) {
     const kok = x.category.split('-')[0];
     kitapcik[kok] = (kitapcik[kok] || 0) + 1;
   }
-  out('sayilar.json', { havuz, kitapcik });
+  // 12-07: uygulamanın gösterdiği toplam soru (AÖF dahil); alınamazsa önceki sayı korunur.
+  let toplam = 0;
+  try {
+    const r = await fetch(`${URL}/rest/v1/rpc/canli_ozet`, { method: 'POST', headers: H, body: JSON.stringify({ p_category: null }) });
+    if (r.ok) toplam = Number((await r.json()).questions_total) || 0;
+  } catch {}
+  if (!toplam) try { toplam = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/sayilar.json'), 'utf8')).toplam ?? 0; } catch {}
+  out('sayilar.json', { havuz, kitapcik, toplam });
   // Admin panelindeki "Web sitesi" bölümü (supabase/web_sitesi.sql).
   out('site-ayarlari.json', (await rest('site_ayarlari?select=*&id=eq.1'))[0] ?? {});
   // 12-01: sınav takvimi ve kayan duyuru bandı (osym_takvim her gece ÖSYM'den güncellenir; AÖF takvimi ayrı).
