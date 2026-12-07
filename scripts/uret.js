@@ -463,11 +463,13 @@ const appLd = {
 const sssHtml = (liste) => `<div class="sss">${liste.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
 // 12-07 Ana sayfa vitrini: uygulamanın güncel ekran görüntüleri (test telefonundan, src/img/ekran-*.jpg 540x995).
 const VITRIN = [
-  ['ekran-sec.jpg', 'Sınavını seç', 'Anadolu AÖF, ATA AÖF, AUZEF, Açık Lise, KPSS, YKS, Ehliyet ve daha fazlası tek uygulamada. Sınava kaç gün kaldığı listede yazar.'],
-  ['ekran-anadolu.jpg', 'Okulunun renkleriyle', 'Anadolu AÖF bölümünü seç; derslerin yarıyıl yarıyıl önünde, sınava kalan gün en üstte, her dersin son çözümün ve doğru oranın yanında.'],
-  ['ekran-ata.jpg', 'ATA AÖF de burada', 'Atatürk Üniversitesi bölümleri resmî ders listeleriyle. Tek başına çöz: her girişte farklı sorularla gerçek sınav provası.'],
-  ['ekran-aol.jpg', 'Açık Lise ders ders', 'Oturumuna göre derslerin listelenir; sınav tarihi ve kalan gün her açılışta karşında.'],
-  ['ekran-ehliyet.jpg', 'Ehliyet çıkmış sınavları', 'MEB e-Sınav çıkmış sorularını 50 soru, 45 dakika gerçek sınav düzeninde çöz; sınav tarihini ekle, geri sayımı başlat.'],
+  ['ekran-soru.jpg', 'Bugün 20 soru çöz', 'Şıkkını işaretle, doğru cevabı hemen gör. Neyi bildiğini, neyi tekrar etmen gerektiğini ilk sorudan öğren.'],
+  ['ekran-ders.jpg', 'Çıkmış sınavları yıl yıl çöz', 'Dersine gir, geçen yılların sınavlarını gerçek süresiyle çöz. Karışık 20 soruyla bütün yılları tek denemede tekrar et.'],
+  ['ekran-anadolu.jpg', 'Her gün bir ders bitir', 'Sınava kalan gün ana ekranında. Her gün bir dersten deneme çöz, hangi derste yüzde kaç doğru yaptığını listende gör.'],
+  ['ekran-ata.jpg', 'Ezberleme, gerçekten öğren', 'Tek başına çöz her girişte farklı sorular getirir. Aynı soruları ezberlemek yerine konuyu sağlamlaştır.'],
+  ['ekran-sec.jpg', 'Sınavın ne olursa olsun', 'AÖF, Açık Lise, KPSS, YKS, Ehliyet… Sınavını seç, kalan günü gör, ilk denemeni hemen çöz.'],
+  ['ekran-aol.jpg', 'Eksik ders bırakma', 'Açık Lise’de oturumundaki dersleri tek tek çöz; sınav gününe her dersi çalışmış olarak gir.'],
+  ['ekran-ehliyet.jpg', 'Ehliyete 50 soruyla hazırlan', 'MEB e-Sınav çıkmış sorularını 45 dakikada çöz. Sınav günü karşına çıkacak düzene şimdiden alış.'],
 ].filter(([img]) => fs.existsSync(path.join(__dirname, '..', 'src', 'img', img)));
 const hazirSinavlar = SINAVLAR.filter((s) => kokDeneme[s.slug] || havuz[s.slug]);
 const yakindaSinavlar = SINAVLAR.filter((s) => !kokDeneme[s.slug] && !havuz[s.slug]);
@@ -499,12 +501,12 @@ yaz('', sayfa({
 
 <section class="blok vitrin-blok" aria-labelledby="vitrin-baslik"><div class="ic">
   <h2 id="vitrin-baslik">Uygulamadan gerçek ekranlar</h2>
-  <p class="blok-alt">Uygulamada bugün gördüğün ekranlar bunlar. Kaydır, bak, beğendiysen indir.</p>
+  <p class="blok-alt">Her gün biraz soru çöz, sınava hazır gir. Aşağıdakiler uygulamanın bugünkü gerçek ekranları; kaydır, bak, ilk denemeni bugün çöz.</p>
   <div class="vitrin">
     <button class="vitrin-ok onceki" type="button" aria-label="Önceki ekran" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button>
     <ul class="vitrin-liste" tabindex="0" aria-label="Uygulama ekranları">${VITRIN.map(([img, b, a], i) => `
       <li class="vitrin-kart">
-        <figure class="tel vitrin-tel"><img src="${kok}img/${img}" alt="${esc(b)} ekranı" width="540" height="995"${i > 1 ? ' loading="lazy"' : ''}></figure>
+        <figure class="tel vitrin-tel"><img src="${kok}img/${img}" alt="SınavArena uygulamasından ekran: ${esc(b)}" width="540" height="995"${i > 1 ? ' loading="lazy"' : ''}></figure>
         <div class="vitrin-yazi"><span class="vitrin-no">${String(i + 1).padStart(2, '0')}</span><h3>${esc(b)}</h3><p>${esc(a)}</p></div>
       </li>`).join('')}
     </ul>
