@@ -681,6 +681,65 @@ for (const s of SINAVLAR) {
 
 // ---------------------------------------------------------------------------------------------
 // AÖF bölüm sayfaları: resmî ders listesi yarıyıl yarıyıl (her sayfanın içeriği kendine özgü).
+// 12-07 AdSense "düşük değerli içerik" için bölüm sayfalarına gerçek veriden üretilen, bölüme özel bilgiler.
+const TAKVIM_KURUM = { 'anadolu-aof': 'anadolu', 'ata-aof': 'ata', auzef: 'auzef' };
+const DONEM_AD = { guz: 'Güz', bahar: 'Bahar', yaz: 'Yaz' };
+const TUR_AD = { ara: 'Ara sınav (vize)', final: 'Dönem sonu (final)', but: 'Bütünleme', yaz: 'Yaz okulu sınavı', uc: 'Üç ders sınavı' };
+const GUNLER = ['Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+const NOT_KURALI = {
+  'anadolu-aof': {
+    yazi: 'anadolu-aof-not-hesaplama-nasil-yapilir',
+    metin: ['Anadolu AÖF’de başarı notu, ara sınavın yüzde 30’u ile dönem sonu sınavının yüzde 70’inin toplamıdır; yaz okulunda tek sınav yapılır. Dört yanlış bir doğruyu götürür. Normal derslerde başarı notunun alt sınırı 35’tir.',
+      'Örnek: 20 soruluk vizede 15 doğru 3 yanlış (14,25 net → 71,25 puan), finalde 16 doğru 3 yanlış (15,25 net → 76,25 puan) yapan öğrencinin başarı notu 71,25 × 0,30 + 76,25 × 0,70 = 74,75 olur. 30 ve daha fazla öğrencinin aldığı derslerde harf notu bağıl değerlendirmeyle belirlenir.'],
+  },
+  'ata-aof': {
+    yazi: 'ata-aof-not-hesaplama-ve-sinav-sistemi',
+    metin: ['ATA AÖF’de başarı notu, vizenin yüzde 30’u ile final ya da bütünleme notunun yüzde 70’inin toplamıdır; uygulama derslerinde bu oran yüzde 60’a yüzde 40’tır. Dört yanlış bir doğruyu götürür. Harf notları bağıl değerlendirmeyle belirlenir, mezuniyet için AGNO en az 2,00 olmalıdır.',
+      'Örnek: Vizeden 60, finalden 70 alan öğrencinin başarı notu 60 × 0,30 + 70 × 0,70 = 67 olur.'],
+  },
+  auzef: {
+    yazi: 'auzef-not-hesaplama-ve-sinav-sistemi',
+    metin: ['İÜ AUZEF’te ham başarı notu (HBN), ara sınavın yüzde 30’u ile final ya da bütünlemenin yüzde 70’inin toplamıdır. Açıköğretim programlarında dört yanlış bir doğruyu götürür; uzaktan öğretim programlarında yanlış doğruyu götürmez ama finalden en az 40 almak gerekir. HBN’si 35’in altında olan öğrenci FF alır.',
+      'Örnek: Açıköğretimde vizeden 55, finalden 72,5 alan öğrencinin HBN’si 55 × 0,30 + 72,5 × 0,70 = 67,25 olur; 35 ve üstü notlar bağıl değerlendirmeyle harfe çevrilir.'],
+  },
+};
+function takvimSatirlari(kok) {
+  const kurum = TAKVIM_KURUM[kok];
+  const bugun = BUGUN.toISOString().slice(0, 10);
+  return (TAKVIM.aof || []).filter((t) => t.kurum === kurum && t.bitis >= bugun).sort((a, b) => a.baslangic.localeCompare(b.baslangic)).slice(0, 6);
+}
+const gunAy = (iso) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'][m - 1]} ${y}`; };
+// Şu anki dönem: Şubat-Temmuz bahar (çift yarıyıllar), diğer aylar güz (tek yarıyıllar).
+const BAHAR_MI = BUGUN.getMonth() >= 1 && BUGUN.getMonth() <= 6;
+function bolumOzeti(p, kokCat) {
+  const yy = [...new Set(p.dersler.map((d) => d.yariyil))].sort((a, b) => a - b);
+  const secmeli = p.dersler.filter((d) => d.secmeli).length;
+  const cikmisli = p.dersler.filter((d) => cikmis[`${p.slug}|${d.kod}`]);
+  const cikmisToplam = cikmisli.reduce((a, d) => a + cikmis[`${p.slug}|${d.kod}`], 0);
+  const yogun = yy.map((y) => [y, p.dersler.filter((d) => d.yariyil === y).length]).sort((a, b) => b[1] - a[1])[0];
+  const parca = [`${p.name}, ${kokCat.name} bünyesinde${p.duzey ? ` ${p.duzey.toLocaleLowerCase('tr')} düzeyinde` : ''} yürütülen bir programdır. Resmî müfredatta ${p.dersler.length} ders ${yy.length} yarıyıla dağılmıştır${yy.length && yy.length % 2 === 0 ? ` (${yy.length / 2} yıl)` : ''}${secmeli ? `; bunların ${secmeli} tanesi seçmelidir` : ''}.`];
+  if (yogun && yy.length > 1) parca.push(`En yoğun dönem ${yogun[0]}. yarıyıldır: bu yarıyılda ${yogun[1]} dersin sınavına hazırlanırsın.`);
+  if (cikmisToplam) parca.push(`SınavArena’da bu bölümün ${cikmisli.length} dersi için toplam ${cikmisToplam} geçmiş dönem sınavı çözülebilir durumda; çıkmış sınavı olan dersler aşağıdaki tabloda işaretli.`);
+  return parca.join(' ');
+}
+function haftalikPlan(p) {
+  const yy = [...new Set(p.dersler.map((d) => d.yariyil))].sort((a, b) => a - b);
+  const y = yy.find((x) => (x % 2 === 0) === BAHAR_MI) ?? yy[0];
+  const liste = p.dersler.filter((d) => d.yariyil === y && !d.secmeli);
+  if (liste.length < 2) return '';
+  const gunler = GUNLER.slice(0, 5).map((g, i) => [g, liste.filter((_, k) => k % 5 === i)]).filter(([, l]) => l.length);
+  return `<h2>${esc(p.name)} ${y}. yarıyıl için örnek haftalık çalışma planı</h2>
+    <p>${y}. yarıyılda ${liste.length} zorunlu dersin var. Her dersi haftada bir güne vermek, sınav haftasında bütün derslerin birikmesini önler. Her gün o günün dersinden bir ünite oku ve o üniteden 10-15 soru çöz; cumartesi haftanın yanlışlarını tekrar et ve bir geçmiş dönem sınavını süre tutarak çöz.</p>
+    <div class="tablo-kap"><table class="tablo"><thead><tr><th scope="col">Gün</th><th scope="col">Çalışılacak ders</th></tr></thead><tbody>
+    ${gunler.map(([g, l]) => `<tr><td class="kod">${g}</td><td>${l.map((d) => esc(d.ad)).join(' · ')}</td></tr>`).join('')}
+    <tr><td class="kod">Cumartesi</td><td>Yanlış tekrarı ve bir geçmiş dönem sınavı</td></tr>
+    </tbody></table></div>`;
+}
+function bolumRehberleri(kok, L) {
+  const l = [...YAZILAR.filter((y) => y.sinav === kok), ...YAZILAR.filter((y) => !y.sinav), ...YAZILAR.filter((y) => y.sinav && y.sinav !== kok && AOF.includes(y.sinav))].slice(0, 5);
+  return l.length ? `<h2>İlgili rehberler</h2><ul class="yazi-liste">${l.map((y) => yaziKarti(y, L)).join('')}</ul>` : '';
+}
+
 for (const p of programlar) {
   const s = SINAVLAR.find((x) => x.slug === p.kok);
   const kokCat = by(p.kok);
@@ -717,6 +776,16 @@ for (const p of programlar) {
   <div class="metin">
     <p class="giris">${esc(p.name)} bölümünün resmî müfredatındaki dersler aşağıda yarıyıl yarıyıl. Uygulamada bölümünü seçip dersine dokununca o dersin sınav türleri (ara sınav, dönem sonu, bütünleme, üç ders) ve denemeleri açılır.</p>
     ${kokCat.exam_note ? `<div class="tarih-kutu"><p class="kutu-etiket">Sıradaki sınav</p>${sonrakiTarih(kokCat) ? `<p class="tarih-buyuk">${tarihYaz(kokCat.exam_date)} <span class="gun">${kalanGun(kokCat.exam_date)} gün</span></p>` : ''}<p>${esc(kokCat.exam_note)}</p></div>` : ''}
+    <h2>${esc(p.name)} bölümü hakkında</h2>
+    <p>${esc(bolumOzeti(p, kokCat))}</p>
+    ${takvimSatirlari(p.kok).length ? `<h2>${esc(kokCat.name)} sınav takvimi</h2>
+    <p>${esc(kokCat.name)} öğrencilerinin girdiği yaklaşan sınav dönemleri aşağıda. Oturum saatin ve sınav yerin sınav giriş belgende yazar; tarihler değişebileceği için ${esc(kurum)} duyurularını esas al.</p>
+    <div class="tablo-kap"><table class="tablo"><thead><tr><th scope="col">Dönem</th><th scope="col">Sınav</th><th scope="col">Tarih</th></tr></thead><tbody>
+    ${takvimSatirlari(p.kok).map((t) => `<tr><td class="kod">${DONEM_AD[t.donem] || esc(t.donem)}</td><td>${TUR_AD[t.tur] || esc(t.tur)}</td><td>${gunAy(t.baslangic)}${t.bitis !== t.baslangic ? ` – ${gunAy(t.bitis)}` : ''}</td></tr>`).join('')}
+    </tbody></table></div>` : ''}
+    ${NOT_KURALI[p.kok] ? `<h2>${esc(kokCat.name)} not hesaplama</h2>${NOT_KURALI[p.kok].metin.map((m) => `<p>${esc(m)}</p>`).join('')}
+    ${YAZILAR.some((y) => y.slug === NOT_KURALI[p.kok].yazi) ? `<p><a href="${L('yazilar/' + NOT_KURALI[p.kok].yazi)}">Not hesaplamanın adım adım anlatımı ve harf notu tablosu</a></p>` : ''}` : ''}
+    ${haftalikPlan(p)}
     <h2>${esc(p.name)} çıkmış sorular</h2>
     <p>${esc(`${cikmisAd(s)} ${p.name} çıkmış sorular, bu bölümün derslerinin vize, final ve bütünleme sınavlarına hazırlanmanın en etkili yoludur. Uygulamada bölümünü seçip dersine dokununca o dersin çıkmış soruları ve denemeleri açılır; arşiv ders ders büyüyor.`)}${Object.keys(cikmis).some((k) => k.startsWith(p.slug + '|')) ? ' Aşağıda çıkmış sınavı olan dersler işaretli.' : ''}</p>
     <p>${esc(`Elinde ${p.name} çıkmış sorular varsa uygulamadan yükleyebilirsin; onaylanan her yükleme puan kazandırır.`)}</p>
@@ -726,6 +795,7 @@ for (const p of programlar) {
     ${reklam('icerik')}
     <h2>Sık sorulan sorular</h2>
     ${sssHtml(sss)}
+    ${bolumRehberleri(p.kok, L)}
   </div>
   <aside class="yan">
     <div class="yan-kart">
