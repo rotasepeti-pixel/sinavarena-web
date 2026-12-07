@@ -37,25 +37,26 @@
   });
 })();
 
-// 12-07 Vitrin: oklarla bir kart kaydır; uçlarda ilgili ok kapanır. JS yoksa liste yine elle kaydırılır.
+// 12-07 Vitrin: oklar bir sayfa (görünen kart sayısı kadar) kaydırır; noktalar konumu gösterir.
 (function () {
   Array.prototype.forEach.call(document.querySelectorAll('.vitrin'), function (v) {
     var liste = v.querySelector('.vitrin-liste');
     var onceki = v.querySelector('.onceki');
     var sonraki = v.querySelector('.sonraki');
-    if (!liste || !onceki || !sonraki) return;
-    var az = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function adim() {
-      var k = liste.querySelector('.vitrin-kart');
-      return k ? k.getBoundingClientRect().width + 22 : 300;
-    }
+    var noktalar = v.querySelectorAll('.vitrin-noktalar span');
+    var kartlar = v.querySelectorAll('.vitrin-kart');
+    if (!liste || !onceki || !sonraki || !kartlar.length) return;
+    function adim() { return kartlar.length > 1 ? kartlar[1].offsetLeft - kartlar[0].offsetLeft : liste.clientWidth; }
+    function sayfa() { return Math.max(1, Math.round(liste.clientWidth / adim())); }
     function guncelle() {
       onceki.disabled = liste.scrollLeft < 8;
       sonraki.disabled = liste.scrollLeft + liste.clientWidth >= liste.scrollWidth - 8;
+      var ilk = Math.round(liste.scrollLeft / adim()), n = sayfa();
+      Array.prototype.forEach.call(noktalar, function (d, i) { d.classList.toggle('aktif', i >= ilk && i < ilk + n); });
     }
     onceki.hidden = sonraki.hidden = false;
-    onceki.addEventListener('click', function () { liste.scrollBy({ left: -adim(), behavior: az ? 'auto' : 'smooth' }); });
-    sonraki.addEventListener('click', function () { liste.scrollBy({ left: adim(), behavior: az ? 'auto' : 'smooth' }); });
+    onceki.addEventListener('click', function () { liste.scrollBy({ left: -adim() * sayfa() }); });
+    sonraki.addEventListener('click', function () { liste.scrollBy({ left: adim() * sayfa() }); });
     liste.addEventListener('scroll', guncelle, { passive: true });
     window.addEventListener('resize', guncelle);
     guncelle();

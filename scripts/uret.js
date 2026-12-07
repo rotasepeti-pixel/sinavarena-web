@@ -500,17 +500,22 @@ yaz('', sayfa({
 </div></section>
 
 <section class="blok vitrin-blok" aria-labelledby="vitrin-baslik"><div class="ic">
-  <h2 id="vitrin-baslik">Uygulamadan gerçek ekranlar</h2>
-  <p class="blok-alt">Her gün biraz soru çöz, sınava hazır gir. Aşağıdakiler uygulamanın bugünkü gerçek ekranları; kaydır, bak, ilk denemeni bugün çöz.</p>
   <div class="vitrin">
-    <button class="vitrin-ok onceki" type="button" aria-label="Önceki ekran" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button>
+  <div class="vitrin-ust">
+    <div><h2 id="vitrin-baslik">Uygulamadan gerçek ekranlar</h2>
+    <p class="blok-alt">Her gün biraz soru çöz, sınava hazır gir. Kaydır, bak, ilk denemeni bugün çöz.</p></div>
+    <div class="vitrin-oklar">
+      <button class="vitrin-ok onceki" type="button" aria-label="Önceki ekran" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button>
+      <button class="vitrin-ok sonraki" type="button" aria-label="Sonraki ekran" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button>
+    </div>
+  </div>
     <ul class="vitrin-liste" tabindex="0" aria-label="Uygulama ekranları">${VITRIN.map(([img, b, a], i) => `
       <li class="vitrin-kart">
         <figure class="tel vitrin-tel"><img src="${kok}img/${img}" alt="SınavArena uygulamasından ekran: ${esc(b)}" width="540" height="995"${i > 1 ? ' loading="lazy"' : ''}></figure>
         <div class="vitrin-yazi"><span class="vitrin-no">${String(i + 1).padStart(2, '0')}</span><h3>${esc(b)}</h3><p>${esc(a)}</p></div>
       </li>`).join('')}
     </ul>
-    <button class="vitrin-ok sonraki" type="button" aria-label="Sonraki ekran" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button>
+    <div class="vitrin-noktalar" aria-hidden="true">${VITRIN.map(() => '<span></span>').join('')}</div>
   </div>
   <div class="vitrin-cta">${indirDugme('vitrin')}${iosDugme()}</div>
 </div></section>
