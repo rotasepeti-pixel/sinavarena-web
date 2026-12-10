@@ -428,9 +428,9 @@ function sinavKarti(s, L) {
 // ---------------------------------------------------------------------------------------------
 // Ana sayfa
 const MODLAR = [
-  ['Ortak oturum', 'Belirlenen saatte tüm Türkiye aynı denemeye aynı anda girer; sıralaman sınav biter bitmez çıkar.', 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 6a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z'],
-  ['Hazır masalar', 'Boş koltuğu olan bir masaya otur; masa dolunca deneme başlar, arkadaşlarınla aynı soruları çözersin.', 'M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 2c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4Zm8 0c-.3 0-.7 0-1.1.1 1.2.9 2.1 2.1 2.1 3.9v2h7v-2c0-2.7-5.3-4-8-4Z'],
-  ['Kendi masanı kur', 'Davet kodunu arkadaşlarına gönder, aynı denemeyi birlikte çözün.', 'M19 3H5a2 2 0 0 0-2 2v14l4-4h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-6 9h-2V9H8V7h3V4h2v3h3v2h-3v3Z'],
+  ['Çıkmış sınavlar', 'Geçmiş yılların sınavlarını yıl yıl, gerçek süresiyle çöz; sonucun sınav biter bitmez çıkar.', 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 6a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z'],
+  ['SınavArena’da bugün', 'Sonucunu bölümündekilerle paylaş; onların sonuçlarını gör, yanlış yaptıkları soruları sen de çöz.', 'M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 2c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4Zm8 0c-.3 0-.7 0-1.1.1 1.2.9 2.1 2.1 2.1 3.9v2h7v-2c0-2.7-5.3-4-8-4Z'],
+  ['Gerçek sınav provası', 'Dönemindeki derslerin sorularıyla, gerçek sınav düzeninde kendini dene.', 'M19 3H5a2 2 0 0 0-2 2v14l4-4h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-6 9h-2V9H8V7h3V4h2v3h3v2h-3v3Z'],
   ['Tek başına çöz', 'Süreli deneme ya da istediğin konudan serbest çalışma. İşaretlediğin anda doğru cevabı görürsün.', 'M3 17.3V21h3.8L17.8 9.9l-3.7-3.7L3 17.3ZM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.7 3.7L20.7 7Z'],
 ];
 const OZELLIKLER = [
@@ -442,12 +442,12 @@ const OZELLIKLER = [
   ['Android ve iOS', 'Android telefonda, iPhone’da ve iPad’de aynı hesapla çalış; denemelerin, serin ve Yanlış Defterin hesabında saklanır.'],
 ];
 const SSS = [
-  ['SınavArena ücretsiz mi?', 'Evet, uygulamayı ücretsiz indirip kullanabilirsin. Ücretsiz kullanımda reklam gösterilir. İsteğe bağlı Premium abonelik ortak oturumları, sınırsız online sınavı, reklamsız kullanımı ve detaylı raporu açar.'],
+  ['SınavArena ücretsiz mi?', 'Evet, uygulamayı ücretsiz indirip kullanabilirsin. Ücretsiz kullanımda reklam gösterilir. İsteğe bağlı Premium abonelik sınırsız sınavı, reklamsız kullanımı ve detaylı raporu açar.'],
   ['SınavArena resmî bir uygulama mı?', 'Hayır. SınavArena bağımsız bir sınav hazırlık uygulamasıdır; ÖSYM, MEB, Emniyet Genel Müdürlüğü veya üniversitelerle bağlantılı değildir. Sınav tarihleri, başvuru ve sonuçlar için resmî kurumların sitelerini esas al.'],
   ['Hangi sınavlara hazırlanabilirim?', 'Ehliyet (MEB e-Sınav), Anadolu AÖF, ATA AÖF, İÜ AUZEF, Açık Lise, Bursluluk (İOKBS) ve Özel Güvenlik sınavları için denemeler hazır. KPSS, YKS, LGS, ALES, DGS, YDS ve MSÜ için yüzlerce resmî çıkmış sınav kitapçığı uygulamada; bu sınavların deneme düzenleri hazırlanıyor.'],
   ['Çıkmış sorular uygulamada var mı?', `Evet. KPSS, YKS, ALES, DGS, YDS, LGS, MSÜ, ehliyet ve özel güvenlik için ${yuvarla(Object.values(kitapcik).reduce((a, b) => a + b, 0))} resmî çıkmış sınav kitapçığı uygulamada açılıp çözülebilir. Açık Lise, Bursluluk ve Özel Güvenlik denemeleri çıkmış sorulardan hazırlanır; AÖF çıkmış sorular arşivi ders ders büyüyor.`],
   ['Denemeler nasıl hazırlanıyor?', 'Denemeler resmî kaynaklarda açıklanan soru sayısı, süre ve puanlama yapısına göre hazırlanır. Geçmiş yıllara ait resmî kitapçıklar ve cevap anahtarları yayımlandıkları resmî sitelerde açılır; SınavArena bu dosyaların sahibi değildir.'],
-  ['Arkadaşlarımla birlikte çözebilir miyim?', 'Evet. Hazır masalardan birine oturabilir ya da kendi masanı kurup davet kodunu arkadaşlarına gönderebilirsin. Masa dolunca deneme herkes için aynı anda başlar.'],
+  ['Arkadaşlarımla birlikte çözebilir miyim?', 'Herkes sınavını kendi telefonunda çözer. Sonucunu “SınavArena’da bugün” bölümünde paylaşabilir, arkadaşlarının yanlış yaptığı soruları sen de çözebilirsin.'],
   ['iPhone’da (iOS) var mı?', 'SınavArena Android ve iOS için bir uygulamadır; iPhone ve iPad’de de aynı hesapla çalışırsın. Android sürümü Google Play’den indirilebilir, App Store indirme bağlantısı çok yakında burada olacak.'],
   ['Hesabımı silebilir miyim?', 'Evet. Hesabını ve bütün verilerini uygulama içinden dilediğin zaman kalıcı olarak silebilirsin.'],
 ];
@@ -514,7 +514,7 @@ yaz('', sayfa({
   <div class="hero-yazi">
     <p class="ust-etiket">Sınav hazırlık uygulaması · Android · iOS</p>
     <h1>${esc(AYAR.hero_baslik || 'Sınavına telefondan hazırlan. Deneme çöz, sonucunu anında gör.')}</h1>
-    <p class="hero-alt">${esc(AYAR.hero_alt || 'Ehliyet, açıköğretim, Açık Lise, Bursluluk ve Özel Güvenlik sınavları için gerçek sınav düzeninde denemeler; Android telefonda ve iPhone’da. İster tek başına, ister arkadaşlarınla aynı masada, ister tüm Türkiye ile aynı anda.')}</p>
+    <p class="hero-alt">${esc(AYAR.hero_alt || 'Ehliyet, açıköğretim, Açık Lise, Bursluluk ve Özel Güvenlik sınavları için gerçek sınav düzeninde denemeler; Android telefonda ve iPhone’da. Çıkmış sınavları çöz, yanlışlarını tekrar et.')}</p>
     <div class="hero-cta">${indirDugme('hero')}${iosDugme()}<a class="ikincil" href="#sinavlar">Sınavları gör</a></div>
     <ul class="hero-sayilar">
       <li><strong>${yuvarla(Math.max(TOPLAM_SORU, Object.values(havuz).reduce((a, b) => a + b, 0)))}</strong><span>soru</span></li>
@@ -606,7 +606,7 @@ for (const s of SINAVLAR) {
   const ustDuzey = AOF.includes(s.slug) ? [...new Set(bolumler.map((p) => p.duzey).filter(Boolean))] : [];
   const sss = [
     [`${cikmisAd(s)} çıkmış sorular uygulamada var mı?`, cikmisMetin(s)[0]],
-    [`${c.name} denemeleri ücretsiz mi?`, 'Uygulamayı ücretsiz indirip denemeleri çözebilirsin; ücretsiz kullanımda reklam gösterilir. İsteğe bağlı Premium reklamları kaldırır ve ortak oturumları açar.'],
+    [`${c.name} denemeleri ücretsiz mi?`, 'Uygulamayı ücretsiz indirip denemeleri çözebilirsin; ücretsiz kullanımda reklam gösterilir. İsteğe bağlı Premium reklamları kaldırır ve sınırsız sınav açar.'],
     [`${c.name} sınav tarihi ne zaman?`, c.exam_note ? `${c.exam_note} Kesin tarih ve başvuru bilgisi için ${kurum} sitesini esas al.` : `Resmî tarih açıklandığında uygulamada otomatik görünür. Kesin bilgi için ${kurum} sitesini esas al.`],
     ...(s.yapi ? [[`${c.name} denemesi kaç soru, kaç dakika?`, `Uygulamadaki ${c.name} denemesi ${toplam} soru ve ${s.yapi.sure} dakikadır: ${s.yapi.dersler.map(([a, n]) => `${a} ${n}`).join(', ')}.${s.yapi.not ? ' ' + s.yapi.not : ''}`]] : []),
   ];
@@ -649,7 +649,7 @@ for (const s of SINAVLAR) {
       <li>Gerçek sınav düzeninde süreli denemeler ve serbest çalışma</li>
       <li>İşaretlediğin anda doğru cevap ve açıklama (serbest çalışmada)</li>
       <li>Ders ders sonuç tablosu ve Yanlış Defterim</li>
-      <li>Arkadaşlarınla aynı masada ya da tüm Türkiye ile aynı anda çözme</li>
+      <li>Sonucunu paylaşma ve yanlışları tekrar çözme</li>
       <li>Sınav tarihine geri sayım</li>
       <li>Android telefonda ve iPhone’da aynı hesapla çalışma</li>
     </ul>
