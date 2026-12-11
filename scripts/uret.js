@@ -461,15 +461,18 @@ const appLd = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' },
 };
 const sssHtml = (liste) => `<div class="sss">${liste.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
-// 12-07 Ana sayfa vitrini: uygulamanın güncel ekran görüntüleri (test telefonundan, src/img/ekran-*.jpg 540x995).
+// 12-11 Ana sayfa vitrini: uygulamanın güncel ekran görüntüleri (test telefonundan, src/img/ekran-*.jpg 540x995).
 const VITRIN = [
   ['ekran-soru.jpg', 'Bugün 20 soru çöz', 'Şıkkını işaretle, doğru cevabı hemen gör. Neyi bildiğini, neyi tekrar etmen gerektiğini ilk sorudan öğren.'],
   ['ekran-ders.jpg', 'Çıkmış sınavları yıl yıl çöz', 'Dersine gir, geçen yılların sınavlarını gerçek süresiyle çöz. Karışık 20 soruyla bütün yılları tek denemede tekrar et.'],
   ['ekran-anadolu.jpg', 'Her gün bir ders bitir', 'Sınava kalan gün ana ekranında. Her gün bir dersten deneme çöz, hangi derste yüzde kaç doğru yaptığını listende gör.'],
-  ['ekran-ata.jpg', 'Ezberleme, gerçekten öğren', 'Tek başına çöz her girişte farklı sorular getirir. Aynı soruları ezberlemek yerine konuyu sağlamlaştır.'],
+  ['ekran-sonuc.jpg', 'Sonucunu anında gör', 'Sınavı bitir; doğru, yanlış ve boşlarını, puanını ve geçip geçmediğini hemen öğren.'],
   ['ekran-sec.jpg', 'Sınavın ne olursa olsun', 'AÖF, Açık Lise, KPSS, YKS, Ehliyet… Sınavını seç, kalan günü gör, ilk denemeni hemen çöz.'],
   ['ekran-aol.jpg', 'Eksik ders bırakma', 'Açık Lise’de oturumundaki dersleri tek tek çöz; sınav gününe her dersi çalışmış olarak gir.'],
   ['ekran-ehliyet.jpg', 'Ehliyete 50 soruyla hazırlan', 'MEB e-Sınav çıkmış sorularını 45 dakikada çöz. Sınav günü karşına çıkacak düzene şimdiden alış.'],
+  ['ekran-kitapcik.jpg', 'Trafik işaretleri resimli', 'Şekilli ve işaretli sorular gerçek sınavdaki gibi resimleriyle karşında.'],
+  ['ekran-lgs.jpg', 'LGS sınavları yıl yıl', 'Sözel ve sayısal bölümleri ayrı ayrı, gerçek süresiyle çöz.'],
+  ['ekran-kpss.jpg', 'KPSS kitapçıkları tek yerde', 'Genel Yetenek, Genel Kültür ve diğer oturumlar yıl yıl sıralı; seç ve çözmeye başla.'],
 ].filter(([img]) => fs.existsSync(path.join(__dirname, '..', 'src', 'img', img)));
 // 12-07 "Nasıl kullanılır" turu: solda tek telefon, ekran kendiliğinden değişir; yanında/altında adımın anlatımı.
 const TUR = [
@@ -478,9 +481,9 @@ const TUR = [
   ['ekran-ders.jpg', 'Dersine gir', 'Geçmiş yılların vize ve final sınavları yıl yıl sıralı. Karışık 20 soru ile dersin bütün yıllarından tek denemede tekrar yap.'],
   ['ekran-soru.jpg', 'Gerçek süreyle soru çöz', 'Süre sayar, sen şıkkını işaretlersin. İstersen doğru cevabı hemen gör; hatalı bulduğun soruyu tek dokunuşla bildir.'],
   ['ekran-defter.jpg', 'Yanlışların deftere düşer', 'Yanlış yaptığın her soru Yanlış Defterine kendiliğinden girer. Defteri çöz; doğru yaptıkça soru defterden düşer, defterin temizlenir.'],
-  ['ekran-ata.jpg', 'Her girişte farklı sorular', 'Tek başına çöz ile gerçek sınav provası yap. Her girişte yeni sorular gelir, ezber değil gerçek öğrenme olur.'],
+  ['ekran-sonuc.jpg', 'Sonucunu anında gör', 'Sınavı bitir; doğru, yanlış ve boşlarını, puanını ve geçip geçmediğini hemen öğren.'],
   ['ekran-not.jpg', 'Notunu hesapla', 'Vize ve finaldeki doğru, yanlış ve boşlarını gir; geçme notunu ve harf notunu anında gör, dersi kaydet.'],
-  ['ekran-ehliyet.jpg', 'Soru yükle, Premium kazan', 'Elindeki çıkmış soruları yükle, onaylanınca puan kazan; puanlarınla Premium aç. Sorunu yan menüdeki İletişim’den bize yazabilirsin.'],
+  ['ekran-kitapcik.jpg', 'Kitapçığı soru soru çöz', 'Ehliyet, KPSS, LGS, YKS… Geçmiş sınavları resimleriyle birlikte, süre tutarak telefonunda tek tek çöz.'],
 ].filter(([img]) => fs.existsSync(path.join(__dirname, '..', 'src', 'img', img)));
 const turHtml = (kok) => `
 <section class="tur" id="nasil-kullanilir" aria-labelledby="tur-baslik"><div class="ic">
