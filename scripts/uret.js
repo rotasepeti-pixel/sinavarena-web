@@ -480,7 +480,7 @@ const TUR = [
   ['ekran-defter.jpg', 'Yanlışların deftere düşer', 'Yanlış yaptığın her soru Yanlış Defterine kendiliğinden girer. Defteri çöz; doğru yaptıkça soru defterden düşer, defterin temizlenir.'],
   ['ekran-ata.jpg', 'Her girişte farklı sorular', 'Tek başına çöz ile gerçek sınav provası yap. Her girişte yeni sorular gelir, ezber değil gerçek öğrenme olur.'],
   ['ekran-not.jpg', 'Notunu hesapla', 'Vize ve finaldeki doğru, yanlış ve boşlarını gir; geçme notunu ve harf notunu anında gör, dersi kaydet.'],
-  ['ekran-ehliyet.jpg', 'Soru yükle, Premium kazan', 'Elindeki çıkmış soruları yükle, onaylanınca puan kazan; puanlarınla Premium aç. Takıldığın yerde canlı destek bir dokunuş uzakta.'],
+  ['ekran-ehliyet.jpg', 'Soru yükle, Premium kazan', 'Elindeki çıkmış soruları yükle, onaylanınca puan kazan; puanlarınla Premium aç. Sorunu yan menüdeki İletişim’den bize yazabilirsin.'],
 ].filter(([img]) => fs.existsSync(path.join(__dirname, '..', 'src', 'img', img)));
 const turHtml = (kok) => `
 <section class="tur" id="nasil-kullanilir" aria-labelledby="tur-baslik"><div class="ic">
@@ -872,7 +872,7 @@ yaz('destek', sayfa({
   <h2>Bize ulaş</h2>
   <ul>
     <li><strong>E-posta:</strong> <a href="mailto:rotasepeti@gmail.com?subject=S%C4%B1navArena%20destek">rotasepeti@gmail.com</a> — telefon modelini, uygulama sürümünü ve sorunu kısaca yazman çözümü hızlandırır.</li>
-    <li><strong>Uygulama içinden:</strong> Yan menü › <em>Canlı destek</em> bölümünden bize doğrudan mesaj gönderebilirsin.</li>
+    <li><strong>Uygulama içinden:</strong> Yan menü › <em>İletişim</em> bölümünden bize yazabilirsin.</li>
     <li><strong>Hatalı soru bildirimi:</strong> Sınav ekranında sorunun altındaki <em>Hatalı soru bildir</em> bağlantısıyla yanlış cevap ya da yazım hatasını iletebilirsin.</li>
   </ul>
   <h2>Hesap ve veriler</h2>
