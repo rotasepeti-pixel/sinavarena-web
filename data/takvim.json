@@ -22,13 +22,6 @@
    "saat": null
   },
   {
-   "ad": "STS Tıp Doktorluğu 1. Dönem",
-   "yil": 2026,
-   "tur": "sinav",
-   "tarih": "2026-03-15",
-   "saat": null
-  },
-  {
    "ad": "TUS 1. Dönem",
    "yil": 2026,
    "tur": "sinav",
@@ -37,6 +30,13 @@
   },
   {
    "ad": "MEB-EKYS",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-03-15",
+   "saat": null
+  },
+  {
+   "ad": "STS Tıp Doktorluğu 1. Dönem",
    "yil": 2026,
    "tur": "sinav",
    "tarih": "2026-03-15",
@@ -92,14 +92,14 @@
    "saat": null
   },
   {
-   "ad": "STS Tıp Doktorluğu 1. Dönem",
+   "ad": "TUS 1. Dönem",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-04-15",
    "saat": null
   },
   {
-   "ad": "TUS 1. Dönem",
+   "ad": "STS Tıp Doktorluğu 1. Dönem",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-04-15",
@@ -127,14 +127,14 @@
    "saat": null
   },
   {
-   "ad": "HMGS/1",
+   "ad": "DUS 1.Dönem",
    "yil": 2026,
    "tur": "sinav",
    "tarih": "2026-04-26",
    "saat": null
   },
   {
-   "ad": "DUS 1.Dönem",
+   "ad": "HMGS/1",
    "yil": 2026,
    "tur": "sinav",
    "tarih": "2026-04-26",
@@ -253,6 +253,13 @@
    "saat": null
   },
   {
+   "ad": "YKS 3. Oturum (YDT)",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2026-07-21",
+   "saat": "06:00:00"
+  },
+  {
    "ad": "YKS 2. Oturum (AYT)",
    "yil": 2026,
    "tur": "sonuc",
@@ -261,13 +268,6 @@
   },
   {
    "ad": "YKS 1. Oturum (TYT)",
-   "yil": 2026,
-   "tur": "sonuc",
-   "tarih": "2026-07-21",
-   "saat": "06:00:00"
-  },
-  {
-   "ad": "YKS 3. Oturum (YDT)",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-07-21",
@@ -323,14 +323,14 @@
    "saat": "16:00:00"
   },
   {
-   "ad": "STS Tıp Doktorluğu 2. Dönem",
+   "ad": "TUS 2. Dönem",
    "yil": 2026,
    "tur": "sinav",
    "tarih": "2026-08-23",
    "saat": null
   },
   {
-   "ad": "TUS 2. Dönem",
+   "ad": "STS Tıp Doktorluğu 2. Dönem",
    "yil": 2026,
    "tur": "sinav",
    "tarih": "2026-08-23",
@@ -372,14 +372,14 @@
    "saat": null
   },
   {
-   "ad": "TUS 2. Dönem",
+   "ad": "STS Tıp Doktorluğu 2. Dönem",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-09-17",
    "saat": null
   },
   {
-   "ad": "STS Tıp Doktorluğu 2. Dönem",
+   "ad": "TUS 2. Dönem",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-09-17",
@@ -414,14 +414,14 @@
    "saat": null
   },
   {
-   "ad": "KPSS Lisans (Genel Yetenek-Genel Kültür)",
+   "ad": "KPSS Lisans (Alan Bilgisi) 1. gün",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-10-07",
    "saat": null
   },
   {
-   "ad": "KPSS Lisans (Alan Bilgisi) 1. gün",
+   "ad": "KPSS Lisans (Genel Yetenek-Genel Kültür)",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-10-07",
@@ -442,14 +442,14 @@
    "saat": null
   },
   {
-   "ad": "İYÖS",
+   "ad": "HMGS/2",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-10-21",
    "saat": null
   },
   {
-   "ad": "HMGS/2",
+   "ad": "İYÖS",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-10-21",
@@ -477,13 +477,6 @@
    "saat": null
   },
   {
-   "ad": "STS Diş Hekimliği 2.Dönem",
-   "yil": 2026,
-   "tur": "sinav",
-   "tarih": "2026-11-01",
-   "saat": null
-  },
-  {
    "ad": "KPSS Din Hizmetleri Alan Bilgisi Testi (DHBT)",
    "yil": 2026,
    "tur": "sinav",
@@ -492,6 +485,13 @@
   },
   {
    "ad": "DUS 2.Dönem",
+   "yil": 2026,
+   "tur": "sinav",
+   "tarih": "2026-11-01",
+   "saat": null
+  },
+  {
+   "ad": "STS Diş Hekimliği 2.Dönem",
    "yil": 2026,
    "tur": "sinav",
    "tarih": "2026-11-01",
@@ -526,14 +526,14 @@
    "saat": null
   },
   {
-   "ad": "KPSS Ortaöğretim",
+   "ad": "Sayıştay Eleme",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-11-19",
    "saat": null
   },
   {
-   "ad": "Sayıştay Eleme",
+   "ad": "KPSS Ortaöğretim",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-11-19",
@@ -561,14 +561,14 @@
    "saat": null
   },
   {
-   "ad": "DUS 2.Dönem",
+   "ad": "STS Diş Hekimliği 2.Dönem",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-11-26",
    "saat": null
   },
   {
-   "ad": "STS Diş Hekimliği 2.Dönem",
+   "ad": "DUS 2.Dönem",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-11-26",
@@ -610,14 +610,14 @@
    "saat": null
   },
   {
-   "ad": "GUY/2",
+   "ad": "YDS/2",
    "yil": 2026,
    "tur": "sonuc",
-   "tarih": "2026-12-10",
+   "tarih": "2026-12-08",
    "saat": null
   },
   {
-   "ad": "YDS/2",
+   "ad": "GUY/2",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2026-12-10",
@@ -659,18 +659,18 @@
    "saat": null
   },
   {
-   "ad": "Sayıştay Yazılı 1.Gün",
-   "yil": 2026,
-   "tur": "sonuc",
-   "tarih": "2027-01-27",
-   "saat": null
-  },
-  {
    "ad": "Sayıştay Yazılı 2.Gün",
    "yil": 2026,
    "tur": "sonuc",
    "tarih": "2027-01-27",
    "saat": "10:30:00"
+  },
+  {
+   "ad": "Sayıştay Yazılı 1.Gün",
+   "yil": 2026,
+   "tur": "sonuc",
+   "tarih": "2027-01-27",
+   "saat": null
   },
   {
    "ad": "Kaymakamlık",
@@ -799,14 +799,14 @@
    "saat": null
   },
   {
-   "ad": "TUS 1. Dönem",
+   "ad": "STS Tıp Doktorluğu 1. Dönem",
    "yil": 2027,
    "tur": "sonuc",
    "tarih": "2027-04-22",
    "saat": null
   },
   {
-   "ad": "STS Tıp Doktorluğu 1. Dönem",
+   "ad": "TUS 1. Dönem",
    "yil": 2027,
    "tur": "sonuc",
    "tarih": "2027-04-22",
@@ -869,14 +869,14 @@
    "saat": null
   },
   {
-   "ad": "MEB-AGS",
+   "ad": "MEB-AGS-ÖABT",
    "yil": 2027,
    "tur": "sonuc",
    "tarih": "2027-06-11",
    "saat": null
   },
   {
-   "ad": "MEB-AGS-ÖABT",
+   "ad": "MEB-AGS",
    "yil": 2027,
    "tur": "sonuc",
    "tarih": "2027-06-11",
@@ -897,14 +897,14 @@
    "saat": null
   },
   {
-   "ad": "YKS 2. Oturum (AYT)",
+   "ad": "YKS 3. Oturum (YDT)",
    "yil": 2027,
    "tur": "sinav",
    "tarih": "2027-06-20",
    "saat": null
   },
   {
-   "ad": "YKS 3. Oturum (YDT)",
+   "ad": "YKS 2. Oturum (AYT)",
    "yil": 2027,
    "tur": "sinav",
    "tarih": "2027-06-20",
@@ -995,14 +995,14 @@
    "saat": null
   },
   {
-   "ad": "STS Tıp Doktorluğu 2. Dönem",
+   "ad": "TUS 2. Dönem",
    "yil": 2027,
    "tur": "sinav",
    "tarih": "2027-08-22",
    "saat": null
   },
   {
-   "ad": "TUS 2. Dönem",
+   "ad": "STS Tıp Doktorluğu 2. Dönem",
    "yil": 2027,
    "tur": "sinav",
    "tarih": "2027-08-22",
@@ -1044,14 +1044,14 @@
    "saat": null
   },
   {
-   "ad": "HMGS/2",
+   "ad": "İYÖS",
    "yil": 2027,
    "tur": "sinav",
    "tarih": "2027-09-26",
    "saat": null
   },
   {
-   "ad": "İYÖS",
+   "ad": "HMGS/2",
    "yil": 2027,
    "tur": "sinav",
    "tarih": "2027-09-26",
@@ -1065,6 +1065,13 @@
    "saat": null
   },
   {
+   "ad": "KPSS A Grubu (Genel Yetenek-Genel Kültür)",
+   "yil": 2027,
+   "tur": "sonuc",
+   "tarih": "2027-10-13",
+   "saat": null
+  },
+  {
    "ad": "KPSS A Grubu (Alan Bilgisi) 1. gün",
    "yil": 2027,
    "tur": "sonuc",
@@ -1073,13 +1080,6 @@
   },
   {
    "ad": "KPSS A Grubu (Alan Bilgisi) 2. gün",
-   "yil": 2027,
-   "tur": "sonuc",
-   "tarih": "2027-10-13",
-   "saat": null
-  },
-  {
-   "ad": "KPSS A Grubu (Genel Yetenek-Genel Kültür)",
    "yil": 2027,
    "tur": "sonuc",
    "tarih": "2027-10-13",
@@ -1128,14 +1128,14 @@
    "saat": null
   },
   {
-   "ad": "EUS",
+   "ad": "STS Eczacılık",
    "yil": 2027,
    "tur": "sinav",
    "tarih": "2027-11-06",
    "saat": null
   },
   {
-   "ad": "STS Eczacılık",
+   "ad": "EUS",
    "yil": 2027,
    "tur": "sinav",
    "tarih": "2027-11-06",
@@ -1149,14 +1149,14 @@
    "saat": null
   },
   {
-   "ad": "STS Diş Hekimliği",
+   "ad": "DUS",
    "yil": 2027,
    "tur": "sonuc",
    "tarih": "2027-11-18",
    "saat": null
   },
   {
-   "ad": "DUS",
+   "ad": "STS Diş Hekimliği",
    "yil": 2027,
    "tur": "sonuc",
    "tarih": "2027-11-18",

@@ -1,21 +1,21 @@
 {
  "havuz": {
   "ehliyet": 950,
-  "aol": 11233,
-  "ogg": 2861,
-  "iokbs": 3959
+  "aol": 22651,
+  "ogg": 4233,
+  "iokbs": 4758
  },
  "kitapcik": {
-  "kpss": 66,
+  "kpss": 180,
   "dgs": 24,
-  "yks": 216,
-  "ales": 32,
-  "yds": 250,
+  "yds": 255,
+  "ales": 33,
+  "yks": 218,
   "lgs": 36,
   "ehliyet": 62,
   "msu": 9,
   "ogg": 24,
   "ags": 191
  },
- "toplam": 1059153
+ "toplam": 1838464
 }

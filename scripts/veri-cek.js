@@ -84,6 +84,8 @@ async function hepsi(q) {
     osym: await hepsi('osym_takvim?select=ad,yil,tur,tarih,saat&order=tarih'),
     aof: await hepsi('aof_sinav_takvimi?select=kurum,donem,tur,baslangic,bitis&order=baslangic'),
   });
+  // 12-13: Özel Güvenlik dönem sayfaları (her EGM kitapçığı kendi SEO sayfası).
+  out('ogg-kitapciklar.json', await hepsi('past_exams?select=title,year,booklet_url&category=eq.ogg&is_published=eq.true&order=year.desc'));
   out('yazilar.json', await hepsi('site_yazilar?select=slug,baslik,ozet,govde,sinav,yayin_tarihi,guncellendi&yayinda=eq.true&order=yayin_tarihi.desc'));
   console.log('havuz', havuz, 'kitapçık', kitapcik);
   console.log('kategori', cats.length, 'program', programlar.length, 'çıkmışlı ders', Object.keys(cikmis).length);

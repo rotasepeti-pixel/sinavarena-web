@@ -597,6 +597,18 @@ ${reklam('ust') ? `<div class="ic">${reklam('ust')}</div>` : ''}
 }));
 
 // ---------------------------------------------------------------------------------------------
+// 12-13: Özel Güvenlik dönem dönem çıkmış soru sayfaları (EGM'nin yayımladığı her temel eğitim kitapçığı).
+const OGG_URL = 'ozel-guvenlik-sinav-sorulari';
+const OGG_DONEMLER = okuVarsa('ogg-kitapciklar.json', [])
+  .map((k) => {
+    const m = /(\d+)\. Dönem Temel Eğitim \(([^)]+)\)/.exec(k.title);
+    return m ? { no: Number(m[1]), tarih: m[2], yil: k.year, pdf: k.booklet_url, url: `${OGG_URL}/${m[1]}-donem-temel-egitim` } : null;
+  })
+  .filter(Boolean)
+  .sort((a, b) => b.no - a.no);
+const oggListe = (L, haric) => `<ul class="bolum-liste">${OGG_DONEMLER.filter((d) => d.no !== haric).map((d) => `<li><a href="${L(d.url)}">Özel Güvenlik ${d.no}. Dönem çıkmış soruları</a><span>${esc(d.tarih)}</span></li>`).join('')}</ul>`;
+
+// ---------------------------------------------------------------------------------------------
 // Sınav sayfaları
 for (const s of SINAVLAR) {
   const c = by(s.slug) || {};
@@ -636,6 +648,9 @@ for (const s of SINAVLAR) {
   <div class="metin">
     <p class="giris">${esc(s.giris)}</p>
     <h2>${esc(cikmisAd(s))} çıkmış sorular</h2>${cikmisMetin(s).map((p) => `<p>${esc(p)}</p>`).join('')}
+    ${s.slug === 'ogg' && OGG_DONEMLER.length ? `<h2>Dönem dönem özel güvenlik çıkmış soruları</h2>
+    <p>Emniyet Genel Müdürlüğü'nün yayımladığı ${OGG_DONEMLER.length} temel eğitim sınavı kitapçığı (${OGG_DONEMLER[OGG_DONEMLER.length - 1].yil}–${OGG_DONEMLER[0].yil}). Her dönemin sayfasında sınav tarihi, resmî kitapçık bağlantısı ve uygulamada nasıl çözüleceği yer alır.</p>
+    ${oggListe(L)}` : ''}
     ${(METIN[s.slug]?.bolumler ?? []).map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((p) => `<p>${esc(p)}</p>`).join('')}`).join('')}
     ${t || c.exam_note ? `<div class="tarih-kutu"><p class="kutu-etiket">Sıradaki sınav</p>${t ? `<p class="tarih-buyuk">${tarihYaz(t)} <span class="gun">${kalanGun(t)} gün</span></p>` : ''}${c.exam_note ? `<p>${esc(c.exam_note)}</p>` : ''}</div>` : ''}
     ${s.yapi ? `<h2>${esc(s.yapi.baslik ?? 'Deneme düzeni')}</h2>
@@ -680,6 +695,79 @@ for (const s of SINAVLAR) {
   <ul class="kartlar">${SINAVLAR.filter((x) => x !== s).slice(0, 6).map((x) => sinavKarti(x, L)).join('')}</ul>
 </div></section>`,
   }));
+}
+
+// Özel Güvenlik dönem sayfaları.
+{
+  const s = SINAVLAR.find((x) => x.slug === 'ogg');
+  const c = by('ogg') || {};
+  const t = sonrakiTarih(c);
+  OGG_DONEMLER.forEach((d, i) => {
+    const yeni = OGG_DONEMLER[i - 1];
+    const eski = OGG_DONEMLER[i + 1];
+    const ad = `Özel Güvenlik ${d.no}. Dönem`;
+    const sss = [
+      [`${ad} sınavı ne zaman yapıldı?`, `${ad} Temel Eğitim sınavı ${d.tarih} tarihinde Emniyet Genel Müdürlüğü tarafından yapıldı.`],
+      [`${ad} çıkmış soruları nereden çözülür?`, `Soru kitapçığı Emniyet Genel Müdürlüğü'nün sitesinde yayımlandı. SınavArena uygulamasında bu kitapçığı soru soru çözebilir, her soruda doğru cevabı anında görebilirsin; uygulama ücretsizdir.`],
+      [`${ad} kitapçığında doğru cevaplar var mı?`, `EGM'nin yayımladığı kitapçıklarda doğru seçenek işaretlidir. SınavArena'da cevabını işaretledikten sonra doğru seçeneği görürsün.`],
+      ['Özel güvenlik sınavında kaç almak gerekir?', 'Özel güvenlik yazılı sınavında 100 puan üzerinden en az 60 puan alanlar başarılı sayılır. Kesin kurallar için egm.gov.tr/ozelguvenlik esas alınır.'],
+    ];
+    yaz(d.url, sayfa({
+      yol: d.url,
+      title: `${ad} Çıkmış Soruları (${d.tarih}) · SınavArena`,
+      desc: `${ad} Temel Eğitim sınavı (${d.tarih}) çıkmış soruları: EGM'nin yayımladığı resmî kitapçık, soru soru çöz, doğru cevabı anında gör. Ücretsiz.`,
+      anahtar: [`özel güvenlik ${d.no}. dönem soruları`, `ögg ${d.no}. dönem çıkmış sorular`, `${d.no}. dönem özel güvenlik sınav soruları`, 'özel güvenlik çıkmış sorular'],
+      jsonld: [
+        faqLd(sss),
+        { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'SınavArena', item: ALAN + '/' },
+          { '@type': 'ListItem', position: 2, name: c.name || 'Özel Güvenlik', item: `${ALAN}/${OGG_URL}/` },
+          { '@type': 'ListItem', position: 3, name: `${d.no}. Dönem`, item: `${ALAN}/${d.url}/` }] },
+      ],
+      govde: (L) => `
+<section class="sayfa-bas" style="--r:${s.renk}"><div class="ic">
+  <nav class="kirinti" aria-label="Konum"><a href="${L('')}">SınavArena</a><span>›</span><a href="${L(OGG_URL)}">${esc(c.name || 'Özel Güvenlik')}</a><span>›</span><span>${d.no}. Dönem</span></nav>
+  <div class="bas-satir">${rozet(s, 'buyuk')}<div>
+    <h1>${esc(ad)} Temel Eğitim Sınavı Çıkmış Soruları</h1>
+    <p class="bas-alt">Sınav tarihi: ${esc(d.tarih)} · Emniyet Genel Müdürlüğü</p>
+  </div></div>
+</div></section>
+<section class="blok"><div class="ic iki-sutun">
+  <div class="metin">
+    <p class="giris">${esc(ad)} Temel Eğitim sınavı ${esc(d.tarih)} tarihinde yapıldı. Sınavın soru kitapçığı Emniyet Genel Müdürlüğü tarafından yayımlandı ve SınavArena uygulamasında soru soru çözülebilir.</p>
+    <h2>${esc(ad)} çıkmış soruları nasıl çözülür?</h2>
+    <p>SınavArena'da Özel Güvenlik bölümünü açıp ${d.no}. Dönem kitapçığını seç. Soruları gerçek sınavdaki gibi süreli çözebilir ya da her soruda cevabını işaretleyip doğru seçeneği hemen görebilirsin. Yanlış yaptığın sorular Yanlış Defterim'e düşer; sınavdan önce yalnız onları tekrar çözebilirsin.</p>
+    <ul class="tik">
+      <li>EGM'nin yayımladığı resmî ${d.no}. Dönem kitapçığı</li>
+      <li>Soru soru çözme, doğru cevabı anında görme</li>
+      <li>Süreli deneme ve 60 geçme notuna göre sonuç</li>
+      <li>Yanlışlarını tekrar çözme</li>
+    </ul>
+    ${t ? `<div class="tarih-kutu"><p class="kutu-etiket">Sıradaki özel güvenlik sınavı</p><p class="tarih-buyuk">${tarihYaz(t)} <span class="gun">${kalanGun(t)} gün</span></p>${c.exam_note ? `<p>${esc(c.exam_note)}</p>` : ''}</div>` : ''}
+    <h2>Resmî kitapçık</h2>
+    <p>${esc(ad)} Temel Eğitim sınavının soru kitapçığı Emniyet Genel Müdürlüğü'nün sitesinde yayımlanmıştır: <a href="${esc(d.pdf)}" rel="noopener nofollow">EGM ${d.no}. Dönem Temel Eğitim kitapçığı (PDF)</a>. SınavArena bu dosyanın sahibi değildir ve EGM ile bağlantılı değildir.</p>
+    ${reklam('icerik')}
+    <h2>Diğer dönemlerin çıkmış soruları</h2>
+    <p>${yeni ? `<a href="${L(yeni.url)}">← ${yeni.no}. Dönem (${esc(yeni.tarih)})</a>` : ''}${yeni && eski ? ' · ' : ''}${eski ? `<a href="${L(eski.url)}">${eski.no}. Dönem (${esc(eski.tarih)}) →</a>` : ''}</p>
+    ${oggListe(L, d.no)}
+    <h2>Sık sorulan sorular</h2>
+    ${sssHtml(sss)}
+  </div>
+  <aside class="yan">
+    <div class="yan-kart">
+      <p class="kutu-etiket">${esc(ad)} soruları uygulamada</p>
+      <p>Bu kitapçığı ve ${OGG_DONEMLER.length} dönemin tamamını telefonunda soru soru çöz, doğru cevabı anında gör.</p>
+      ${indirDugme('ogg-' + d.no)}${iosDugme()}
+    </div>
+    <div class="yan-kart sade">
+      <p class="kutu-etiket">Resmî kaynak</p>
+      <p><a href="https://www.egm.gov.tr/ozelguvenlik" rel="noopener">Emniyet Genel Müdürlüğü Özel Güvenlik</a></p>
+      <p class="kucuk">SınavArena bu kurumla bağlantılı değildir. Tarih, başvuru ve sonuçlar için resmî siteyi esas al.</p>
+    </div>
+  </aside>
+</div></section>`,
+    }));
+  });
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -1004,7 +1092,7 @@ for (const f of fs.readdirSync(path.join(KOK, 'src/img'))) fs.copyFileSync(path.
 fs.copyFileSync(path.join(KOK, 'src/style.css'), path.join(OUT, 'style.css'));
 fs.copyFileSync(path.join(KOK, 'src/site.js'), path.join(OUT, 'site.js'));
 if (!ONIZLEME) {
-  const yollar = ['', ...SINAVLAR.map((s) => s.url), 'aof-bolumleri', 'sss', 'sinav-takvimi', ...programlar.map((p) => p.url), ...(YAZILAR.length ? ['yazilar', ...YAZILAR.map((y) => 'yazilar/' + y.slug)] : [])];
+  const yollar = ['', ...SINAVLAR.map((s) => s.url), ...OGG_DONEMLER.map((d) => d.url), 'aof-bolumleri', 'sss', 'sinav-takvimi', ...programlar.map((p) => p.url), ...(YAZILAR.length ? ['yazilar', ...YAZILAR.map((y) => 'yazilar/' + y.slug)] : [])];
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${yollar.map((y) => `  <url><loc>${ALAN}/${y ? y + '/' : ''}</loc><lastmod>${GUNCELLEME}</lastmod></url>`).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${ALAN}/sitemap.xml\n`);
   fs.writeFileSync(path.join(OUT, '404.html'), sayfa({ yol: '404', title: 'Sayfa bulunamadı · SınavArena', desc: 'Aradığın sayfa bulunamadı.', govde: (L) => `<section class="sayfa-bas"><div class="ic"><h1>Bu sayfa bulunamadı</h1><p class="bas-alt"><a href="/">Ana sayfaya dön</a></p></div></section>` }).replaceAll('../', '/'));

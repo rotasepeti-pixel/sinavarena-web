@@ -424,6 +424,14 @@
   "sira": 25
  },
  {
+  "program": "aof-ascilik",
+  "kod": "KOİ202U",
+  "ad": "Otel Yönetimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 990
+ },
+ {
   "program": "aof-bankacilik-ve-sigortacilik",
   "kod": "BSİ101U",
   "ad": "Bankacılık ve Sigortacılığa Giriş",
@@ -3536,6 +3544,38 @@
   "sira": 46
  },
  {
+  "program": "aof-halkla-iliskiler-ve-reklamcilik",
+  "kod": "PZL207U",
+  "ad": "Spor Pazarlaması",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 980
+ },
+ {
+  "program": "aof-halkla-iliskiler-ve-reklamcilik",
+  "kod": "PZL216U",
+  "ad": "Eğlence Pazarlaması",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 981
+ },
+ {
+  "program": "aof-halkla-iliskiler-ve-reklamcilik",
+  "kod": "SYT104U",
+  "ad": "Spor ve Medya İlişkisi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 982
+ },
+ {
+  "program": "aof-halkla-iliskiler-ve-reklamcilik",
+  "kod": "SYT206U",
+  "ad": "Sporda Sponsorluk",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 983
+ },
+ {
   "program": "aof-halkla-iliskiler-ve-tanitim",
   "kod": "İŞL107U",
   "ad": "Genel İşletme",
@@ -4896,6 +4936,94 @@
   "sira": 48
  },
  {
+  "program": "aof-iktisat-ing",
+  "kod": "İŞL359U",
+  "ad": "Cost and Management Accountıng (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 943
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "İŞL360U",
+  "ad": "Qualıty Management (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 944
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "İŞL455U",
+  "ad": "Supply Chaın Management (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 945
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "İŞL457U",
+  "ad": "Strategıc Management (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 946
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "İŞL460U",
+  "ad": "Consumer Behavıor (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 947
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "KYT205U",
+  "ad": "Understandıng Polıtıcs and Socıety (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 948
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "KYT206U",
+  "ad": "Urban and Envıronmental Polıcy (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 949
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "KYT451U",
+  "ad": "Polıtıcal Communıcatıon and Medıa (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 950
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "KYT453U",
+  "ad": "Comparatıve Publıc Admınıstratıon (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 951
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "KYT454U",
+  "ad": "Contemporary Approaches in Publıc Admınıstratıon (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 952
+ },
+ {
+  "program": "aof-iktisat-ing",
+  "kod": "ULİ356U",
+  "ad": "Human Rıghts (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 953
+ },
+ {
   "program": "aof-ilahiyat",
   "kod": "ARA101U",
   "ad": "Arapça I (APÇ)",
@@ -5326,6 +5454,22 @@
   "yariyil": 4,
   "secmeli": true,
   "sira": 24
+ },
+ {
+  "program": "aof-insan-kaynaklari-yonetimi",
+  "kod": "SYT109U",
+  "ad": "Etkinlik Yönetimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 984
+ },
+ {
+  "program": "aof-insan-kaynaklari-yonetimi",
+  "kod": "SYT201U",
+  "ad": "Boş Zaman ve Rekreasyon Yönetimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 985
  },
  {
   "program": "aof-isletme",
@@ -6136,6 +6280,14 @@
   "sira": 52
  },
  {
+  "program": "aof-isletme-ing",
+  "kod": "ULİ101U",
+  "ad": "Introductıon to World Cıvılızatıons (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 991
+ },
+ {
   "program": "aof-isletme-yonetimi",
   "kod": "MUH103U",
   "ad": "Genel Muhasebe I",
@@ -6520,6 +6672,62 @@
   "sira": 23
  },
  {
+  "program": "aof-kulturel-miras-ve-turizm",
+  "kod": "TRZ402U",
+  "ad": "Sürdürülebilir Turizm",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 973
+ },
+ {
+  "program": "aof-kulturel-miras-ve-turizm",
+  "kod": "KMT205U",
+  "ad": "Türkiye'nin Kültürel Mirası",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 974
+ },
+ {
+  "program": "aof-kulturel-miras-ve-turizm",
+  "kod": "TDK108U",
+  "ad": "Türkiye'de Turizm",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 975
+ },
+ {
+  "program": "aof-kulturel-miras-ve-turizm",
+  "kod": "TRZ112U",
+  "ad": "Turizm ve Güvenlik",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 976
+ },
+ {
+  "program": "aof-kulturel-miras-ve-turizm",
+  "kod": "TDK104U",
+  "ad": "Türk Kültürü ve Değerlerine Giriş",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 977
+ },
+ {
+  "program": "aof-kulturel-miras-ve-turizm",
+  "kod": "TDK106U",
+  "ad": "Türk Kültüründe Toplumsal Hayat ve Sosyal Düzen",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 978
+ },
+ {
+  "program": "aof-kulturel-miras-ve-turizm",
+  "kod": "TRZ204U",
+  "ad": "Turizm Planlaması ve Politikası",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 979
+ },
+ {
   "program": "aof-lojistik",
   "kod": "SOS113U",
   "ad": "Davranış Bilimleri I",
@@ -6710,6 +6918,94 @@
   "yariyil": 4,
   "secmeli": true,
   "sira": 24
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "İSG108U",
+  "ad": "Afet, Acil Durum ve Endüstriyel Kazalarda İş Sağlığı ve Güvenliği",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 954
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "İSG107U",
+  "ad": "Yönetim Sistemleri ve Risk Yönetimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 955
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "İSG112U",
+  "ad": "Tehlikeli Madde Taşımacılığı ve Güvenliği",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 956
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "İSG105U",
+  "ad": "İş Sağlığı ve Güvenliği Mevzuatı",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 957
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "İSG106U",
+  "ad": "Çevre Sağlığı ve Güvenliği",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 958
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "İSG110U",
+  "ad": "Temel Yangın Güvenliği",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 959
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "İSG201U",
+  "ad": "İş Hijyeni ve Ergonomi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 960
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "İSG202U",
+  "ad": "Sektörel İş Sağlığı ve Güvenliği",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 961
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "ÇGE209U",
+  "ad": "Aile Eğitimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 962
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "ÇGE205U",
+  "ad": "Çocuk Edebiyatı ve Medya",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 963
+ },
+ {
+  "program": "aof-lojistik",
+  "kod": "ÇGE210U",
+  "ad": "Çocuk, Bilim ve Teknoloji",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 964
  },
  {
   "program": "aof-maliye",
@@ -7672,6 +7968,14 @@
   "sira": 25
  },
  {
+  "program": "aof-muhasebe-ve-vergi-uygulamalari",
+  "kod": "MUH210U",
+  "ad": "Konaklama İşletmelerinde Muhasebe Uygulamaları",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 992
+ },
+ {
   "program": "aof-saglik-kurumlari-isletmeciligi",
   "kod": "MUH101U",
   "ad": "Genel Muhasebe",
@@ -7862,6 +8166,70 @@
   "yariyil": 4,
   "secmeli": true,
   "sira": 24
+ },
+ {
+  "program": "aof-saglik-kurumlari-isletmeciligi",
+  "kod": "ÇGE104U",
+  "ad": "Hasta Çocukların Gelişimi ve Eğitimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 965
+ },
+ {
+  "program": "aof-saglik-kurumlari-isletmeciligi",
+  "kod": "ÇGE106U",
+  "ad": "Çocuk Gelişiminde Normal ve Atipik Gelişim",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 966
+ },
+ {
+  "program": "aof-saglik-kurumlari-isletmeciligi",
+  "kod": "ÇGE201U",
+  "ad": "Çocuk Gelişimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 967
+ },
+ {
+  "program": "aof-saglik-kurumlari-isletmeciligi",
+  "kod": "ÇGE204U",
+  "ad": "Çocuk ve Oyun",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 968
+ },
+ {
+  "program": "aof-saglik-kurumlari-isletmeciligi",
+  "kod": "LBV102U",
+  "ad": "Temel Veteriner Parazitoloji",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 969
+ },
+ {
+  "program": "aof-saglik-kurumlari-isletmeciligi",
+  "kod": "SYT102U",
+  "ad": "Spor Yönetimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 970
+ },
+ {
+  "program": "aof-saglik-kurumlari-isletmeciligi",
+  "kod": "SYT203U",
+  "ad": "Spor Tesis İşletmesi ve Saha Malzeme Bilgisi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 971
+ },
+ {
+  "program": "aof-saglik-kurumlari-isletmeciligi",
+  "kod": "SYT208U",
+  "ad": "Sporcu Sağlığı ve Egzersiz",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 972
  },
  {
   "program": "aof-saglik-yonetimi",
@@ -8270,6 +8638,22 @@
   "yariyil": 8,
   "secmeli": true,
   "sira": 51
+ },
+ {
+  "program": "aof-saglik-yonetimi",
+  "kod": "İSG203U",
+  "ad": "İş Sağlığı ve Güvenliği Donanımları, Ölçme Teknikleri",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 986
+ },
+ {
+  "program": "aof-saglik-yonetimi",
+  "kod": "İSG208U",
+  "ad": "Kimya ve Biyoloji Sektörlerinde İş Sağlığı ve Güvenliği",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 987
  },
  {
   "program": "aof-siyaset-bilimi-ve-kamu-yonetimi",
@@ -9038,6 +9422,174 @@
   "yariyil": 8,
   "secmeli": true,
   "sira": 49
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "İŞL451U",
+  "ad": "Busıness Communıcatıon (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 922
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "İŞL452U",
+  "ad": "Busıness Ethıcs (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 923
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "İŞL453U",
+  "ad": "Entrepreneurshıp (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 924
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "İŞL458U",
+  "ad": "Audıtıng (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 925
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ209U",
+  "ad": "Foreıgn Polıcy Analysıs (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 926
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ354U",
+  "ad": "Geopolıtıcs and Strategy (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 927
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ451U",
+  "ad": "Conflıct Resolutıon (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 928
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ355U",
+  "ad": "European Integratıon (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 929
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "İŞL454U",
+  "ad": "E-Busıness (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 930
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "İŞL456U",
+  "ad": "Technology and Innovatıon Management (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 931
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "İŞL459U",
+  "ad": "Fınancıal Statement Analysıs (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 932
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "PZL220U",
+  "ad": "Marketıng Management (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 933
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ112U",
+  "ad": "Publıc Internatıonal Law II (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 934
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ205U",
+  "ad": "Theorıes of Internatıonal Relatıons I (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 935
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ206U",
+  "ad": "Theorıes of Internatıonal Relatıons II (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 936
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ351U",
+  "ad": "Turkısh Foreıgn Polıcy I (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 937
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ353U",
+  "ad": "Hıstory of Internatıonal Relatıons (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 938
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ357U",
+  "ad": "Turkısh Foreıgn Polıcy II (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 939
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ358U",
+  "ad": "Amerıcan Foreıgn Polıcy (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 940
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ453U",
+  "ad": "Russıa, Central Asıa and the Caucasıa (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 941
+ },
+ {
+  "program": "aof-siyaset-bilimi-ve-kamu-yonetimi-ing",
+  "kod": "ULİ457U",
+  "ad": "The Mıddle East and North Afrıca (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 942
  },
  {
   "program": "aof-sosyal-hizmetler",
@@ -9872,6 +10424,14 @@
   "sira": 54
  },
  {
+  "program": "aof-sosyoloji",
+  "kod": "SYT101U",
+  "ad": "Spor Bilimlerine Giriş",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 993
+ },
+ {
   "program": "aof-tarih",
   "kod": "TAR101U",
   "ad": "Eski Anadolu Tarihi",
@@ -10320,6 +10880,22 @@
   "sira": 56
  },
  {
+  "program": "aof-tarih",
+  "kod": "ÖMB101U",
+  "ad": "Eğitim Bilimine Giriş",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 988
+ },
+ {
+  "program": "aof-tarih",
+  "kod": "TAR115U",
+  "ad": "Siyasi Tarih",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 989
+ },
+ {
   "program": "aof-tarim-teknolojisi",
   "kod": "TRM213U",
   "ad": "Bahçe Tarımı",
@@ -10510,6 +11086,182 @@
   "yariyil": 4,
   "secmeli": true,
   "sira": 24
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "ALM101U",
+  "ad": "Almanca I (ALM)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 900
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "FRA101U",
+  "ad": "Fransızca I (FRA)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 901
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "İNG101U",
+  "ad": "İngilizce I (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 902
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "ALM102U",
+  "ad": "Almanca II (ALM)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 903
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "FRA102U",
+  "ad": "Fransızca II (FRA)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 904
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "İNG102U",
+  "ad": "İngilizce II (ENG)",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 905
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "TRZ114U",
+  "ad": "Kırsal Turizm ve Kalkınma",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 906
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV104U",
+  "ad": "Hijyen ve Sanitasyon",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 907
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "KOİ409U",
+  "ad": "Yiyecek İçecek Yönetimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 908
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV103U",
+  "ad": "Temel Zootekni",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 909
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV105U",
+  "ad": "Temel Veteriner Genetik",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 910
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV110U",
+  "ad": "Hayvan Davranışları ve Refahı",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 911
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV114U",
+  "ad": "Genel Mikrobiyoloji",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 912
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV201U",
+  "ad": "Temel Sürü Sağlığı Yönetimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 913
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV202U",
+  "ad": "Temel Veteriner Farmakoloji ve Toksikoloji",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 914
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV204U",
+  "ad": "Temel Klinik Bilgisi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 915
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV205U",
+  "ad": "Temel Yem Bilgisi ve Hayvan Besleme",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 916
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV207U",
+  "ad": "Temel Veteriner Patoloji",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 917
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV208U",
+  "ad": "Doğum Bilgisi ve Suni Tohumlama",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 918
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV210U",
+  "ad": "Laboratuvar Hayvanları Yetiştirme ve Sağlığı",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 919
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "LBV211U",
+  "ad": "Viroloji",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 920
+ },
+ {
+  "program": "aof-tarim-teknolojisi",
+  "kod": "TKY302U",
+  "ad": "Konaklama Hizmetlerinde Kalite Yönetimi",
+  "yariyil": 0,
+  "secmeli": true,
+  "sira": 921
  },
  {
   "program": "aof-tibbi-dokumantasyon-ve-sekreterlik",
@@ -14952,6 +15704,198 @@
   "sira": 28
  },
  {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1001",
+  "ad": "Acil Durum ve Afet Yönetimine Giriş",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1005",
+  "ad": "Arama ve Kurtarma Bilgisi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1003",
+  "ad": "Çalışma İlişkileri ve Etik",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1007",
+  "ad": "Davranış Bilimleri",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1009",
+  "ad": "İş Sağlığı ve Güvenliği",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1011",
+  "ad": "Temel Anatomi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1010",
+  "ad": "Afetlerde Haberleşme",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1012",
+  "ad": "Fizyopatoloji",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1008",
+  "ad": "İlk Yardım ve Acil Sağlık Hizmetleri",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1006",
+  "ad": "Kimyasal Maddeler ve Tehlikeleri",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1002",
+  "ad": "Lojistik Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY1004",
+  "ad": "Tıbbi Terminoloji",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2011",
+  "ad": "Acil Durum ve Afet Psikolojisi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2005",
+  "ad": "Acil Hasta Bakımı",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2001",
+  "ad": "Acil Servis Araçları Eğitimi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2009",
+  "ad": "Acil Yardım ve Kurtarma Çalışması",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2007",
+  "ad": "Afetlerde İlk ve Acil Yardım Yönetimi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2003",
+  "ad": "İnsan Kaynaklı Afetler ve Yönetimi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2006",
+  "ad": "Afet ve Acil Durum Mevzuatı",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2008",
+  "ad": "Afetlerde Halk Sağlığı Hizmetleri",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2012",
+  "ad": "Afetlerde İnsan Kaynakları Yönetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2010",
+  "ad": "Afetlerde Risk ve Kriz Yönetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2004",
+  "ad": "Doğal Afetler ve Afet Yönetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-acil-yardim-ve-afet-yonetimi-lt",
+  "kod": "ACY2002",
+  "ad": "Kurtarma Araçları Eğitimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
   "program": "ata-adalet",
   "kod": "ADL1001",
   "ad": "Genel Muhasebe",
@@ -16080,6 +17024,342 @@
   "sira": 28
  },
  {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1007",
+  "ad": "Psikoloji",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1005",
+  "ad": "Temel Anatomi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1001",
+  "ad": "Çocuk Gelişimi I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1003",
+  "ad": "Çocuk Sağlığı ve Hastalıkları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1009",
+  "ad": "İletişime Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1010",
+  "ad": "Bebeklik Döneminde Gelişim",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1006",
+  "ad": "Biyoistatistik",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1012",
+  "ad": "Oyun Çocukluğu Döneminde Gelişim",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1008",
+  "ad": "Sosyolojiye Giriş",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1002",
+  "ad": "Çocuk Gelişimi II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL1004",
+  "ad": "Çocuk ve Drama",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2005",
+  "ad": "Anne ve Çocuk Sağlığı",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2009",
+  "ad": "Okul Döneminde Gelişim",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2007",
+  "ad": "Okul Öncesi Dönemde Gelişim",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2003",
+  "ad": "Çocukların Eğitiminde Programlar ve Yaklaşımlar",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2001",
+  "ad": "Özel Eğitim I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2008",
+  "ad": "Adolesan Dönemde Gelişim",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2004",
+  "ad": "Aile Danışmanlığı",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2006",
+  "ad": "Gelişimsel Ölçme ve Değerlendirme",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2010",
+  "ad": "Oyun ve Oyun Materyalleri",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL2002",
+  "ad": "Özel Eğitim II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3011",
+  "ad": "Araştırma Yöntem ve Teknikleri I",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3001",
+  "ad": "Risk Altındaki Çocuklar",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3009",
+  "ad": "Teknoloji ve Çocuk",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3003",
+  "ad": "Çocuk, Hastalık ve Hastane",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3005",
+  "ad": "Çocuğu Tanıma Teknikleri",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3007",
+  "ad": "Üstün Zekalı ve Yetenekli Çocuklar",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3008",
+  "ad": "Anne ve Baba Eğitimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3012",
+  "ad": "Araştırma Yöntem ve Teknikleri II",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3004",
+  "ad": "Türk Toplumunda ve Farklı Kültürlerde Çocuk",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3006",
+  "ad": "Çocuk Hakları ve Hukuku",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3010",
+  "ad": "Çocuk Yaşam Alanları ve Çevre Düzenlemesi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL3002",
+  "ad": "Çocukla İletişim",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL4001",
+  "ad": "Çocuk Gelişimi Alan Uygulaması I",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-cocuk-gelisimi",
+  "kod": "ÇGL4002",
+  "ad": "Çocuk Gelişimi Alan Uygulaması II",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
   "program": "ata-dis-ticaret",
   "kod": "DT1003",
   "ad": "Genel Muhasebe",
@@ -16544,6 +17824,350 @@
   "sira": 28
  },
  {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB1001",
+  "ad": "Rekreasyona Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB1003",
+  "ad": "Spor Bilimlerine Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB1007",
+  "ad": "Spor Tarihi ve Olimpizm",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB1005",
+  "ad": "İnsan Anatomisi ve Kinesiyoloji",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB1002",
+  "ad": "Genel Antrenman Bilgisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB1008",
+  "ad": "Spor Ekonomisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB1006",
+  "ad": "Spor Organizasyonları Yönetimi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB1004",
+  "ad": "Spor ve Turizm",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "BİL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB2001",
+  "ad": "Egzersiz ve Beslenme",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB2007",
+  "ad": "Spor Sosyolojisi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB2003",
+  "ad": "Spor Yönetimi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB2005",
+  "ad": "Spor ve Medya",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB2004",
+  "ad": "Egzersiz Fizyolojisi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB2002",
+  "ad": "Sosyal Bilimlerde Araştırma Yöntemleri",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB2006",
+  "ad": "Spor Hukuku",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB2008",
+  "ad": "Spor Psikolojisi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3005",
+  "ad": "Engelliler İçin Beden Eğitimi ve Spor",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3001",
+  "ad": "Fiziksel Uygunluk",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3003",
+  "ad": "Rekreasyon Liderliği",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3009",
+  "ad": "Spor Biyomekaniği",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3007",
+  "ad": "Sporda Beceri Öğrenimi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3004",
+  "ad": "Eğitsel Oyunlar",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3002",
+  "ad": "Fitness Uygulamaları",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3006",
+  "ad": "Sporda Yetenek Seçimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3008",
+  "ad": "Yaşam Boyu Spor",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB3010",
+  "ad": "Çocuk ve Spor",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4005",
+  "ad": "Müsabaka Analizi ve Değerlendirmesi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4007",
+  "ad": "Sporda Fizyolojik Testler",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4001",
+  "ad": "Wellness Uygulamaları",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4003",
+  "ad": "Yaşlılar ve Spor",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4004",
+  "ad": "Olimpik Spor Branşları",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4006",
+  "ad": "Spor Sakatlıklarından Korunma ve Rehabilitasyon",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4008",
+  "ad": "Sporda Ergojenik Yardım ve Doping",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4002",
+  "ad": "Sporda Çocuk Koruma",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-egzersiz-ve-spor-bilimleri",
+  "kod": "SPB4010",
+  "ad": "Sporda İletişim Becerileri",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
   "program": "ata-emlak-yonetimi",
   "kod": "EY1007",
   "ad": "Bina ve Yapım Bilgisi",
@@ -16984,6 +18608,334 @@
   "sira": 27
  },
  {
+  "program": "ata-fotografcilik-ve-kameramanlik",
+  "kod": "ORT2004",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1007",
+  "ad": "Genel Sanat Tarihi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1001",
+  "ad": "Temel Fotoğrafçılık",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1005",
+  "ad": "Temel Tasarım I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1003",
+  "ad": "İletişime Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1010",
+  "ad": "Grafik Tasarım Tarihi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1006",
+  "ad": "Görme Biçimleri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1002",
+  "ad": "Reklam Fotoğrafçılığı",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1004",
+  "ad": "Sanat Sosyolojisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF1008",
+  "ad": "Temel Tasarım II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF2005",
+  "ad": "Grafik Tasarım I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF2003",
+  "ad": "Reklam Analizleri",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF2001",
+  "ad": "Sayısal Fotoğraf",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF2007",
+  "ad": "Tipografi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF2006",
+  "ad": "Grafik Tasarım II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF2002",
+  "ad": "Görsel İletişim Tasarımı",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF2004",
+  "ad": "Masaüstü Yayıncılık",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF2008",
+  "ad": "Tasarımda Tipografi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3003",
+  "ad": "Grafik Üretim Teknikleri",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3005",
+  "ad": "Reklam Grafiği",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3007",
+  "ad": "Tasarım Okumaları",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3001",
+  "ad": "Web Tasarımının Temelleri",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3009",
+  "ad": "Özgün Baskı Teknikleri",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3010",
+  "ad": "Ambalaj Tasarımı",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3004",
+  "ad": "Göstergebilim",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3002",
+  "ad": "Reklamda Yaratıcılık",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3006",
+  "ad": "Tasarımda Fotoğraf Kullanımı",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF3008",
+  "ad": "Yayın Grafiği",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF4005",
+  "ad": "Görsel Kimlik ve Marka Tasarımı",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF4003",
+  "ad": "Tanıtım Fotoğrafı",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF4001",
+  "ad": "İllüstrasyon",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF4006",
+  "ad": "Bilgilendirme Tasarımı",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF4002",
+  "ad": "Dijital Kültür ve Sosyal Medya",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-grafik-sanatlar",
+  "kod": "GRF4004",
+  "ad": "Tasarımda Kurgu ve Analiz",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
   "program": "ata-halkla-iliskiler-ve-tanitim",
   "kod": "HT1001",
   "ad": "Halkla İlişkiler",
@@ -17208,6 +19160,598 @@
   "sira": 28
  },
  {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1001",
+  "ad": "Halkla İlişkiler",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1003",
+  "ad": "Hukukun Temel Kavramları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1007",
+  "ad": "Siyaset Bilimi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1009",
+  "ad": "Sosyoloji",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1005",
+  "ad": "İletişime Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1002",
+  "ad": "Anayasa Hukuku",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1008",
+  "ad": "Kişiler Arası İletişim",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1010",
+  "ad": "Sözlü İletişim ve Hitabet",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "BİL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1004",
+  "ad": "İletişim Kuramları",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT1006",
+  "ad": "İletişim Tarihi ve Sosyolojisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2001",
+  "ad": "Davranış Bilimleri",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2009",
+  "ad": "Yönetim ve Organizasyon",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2003",
+  "ad": "İktisada Giriş",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2005",
+  "ad": "İstatistiğe Giriş",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2007",
+  "ad": "İşletme Bilimlerine Giriş",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2002",
+  "ad": "Halkla İlişkilerde Strateji ve Planlama",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2004",
+  "ad": "Kültürlerarası İletişim",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2008",
+  "ad": "Pazarlama İletişimi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2010",
+  "ad": "Sosyal Bilimlerde Araştırma Yöntemleri",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT2006",
+  "ad": "Örgütsel İletişim",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3001",
+  "ad": "Halkla İlişkiler Kampanyaları",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3003",
+  "ad": "Halkla İlişkiler Yazarlığı",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3011",
+  "ad": "Pazarlama Araştırması",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3005",
+  "ad": "İkna ve İkna Psikolojisi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3007",
+  "ad": "İletişimde Hedef Kitle",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3009",
+  "ad": "İnsan Kaynakları Yönetimi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3002",
+  "ad": "Halkla İlişkilerde Uygulama Teknikleri",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3006",
+  "ad": "Kriz Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3008",
+  "ad": "Kurumsal İletişim Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HİT3010",
+  "ad": "Sponsorluk",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HİT3012",
+  "ad": "Tüketici Davranışları",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT3004",
+  "ad": "İletişim Hukuku",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4007",
+  "ad": "Reklam ve Reklam Yazarlığı",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4005",
+  "ad": "Siyasal İletişim",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4009",
+  "ad": "Turizm ve Tanıtım",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4001",
+  "ad": "Çalışma İlişkileri ve Etik",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 44
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4003",
+  "ad": "İşletmelerde Performans Yönetimi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 45
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4002",
+  "ad": "Ekip Çalışması ve Liderlik",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 46
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4004",
+  "ad": "Marka Yönetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 47
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4006",
+  "ad": "Müşteri İlişkileri Yönetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 48
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4008",
+  "ad": "Reklam Kampanyaları ve Reklamcılık Uyg.",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 49
+ },
+ {
+  "program": "ata-halkla-iliskiler-ve-tanitim-lisans",
+  "kod": "HIT4010",
+  "ad": "Uluslararası Halkla İlişkiler",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3009",
+  "ad": "Acil Durum ve Afet Yönetimine Giriş",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3001",
+  "ad": "Arama ve Kurtarma Bilgisi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3011",
+  "ad": "Ergonomi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3013",
+  "ad": "İş Hukuku",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT1003",
+  "ad": "İş Sağlığı ve Güvenliği",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3005",
+  "ad": "Sosyolojiye Giriş",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3012",
+  "ad": "Çalışma Ortamında Risk Etmenleri",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3010",
+  "ad": "Etiketleme ve İşaretleme",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3004",
+  "ad": "İlk Yardım ve Acil Sağlık Hizmetleri",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3006",
+  "ad": "İş Hijyeni",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3008",
+  "ad": "Kimyasal Maddeler ve Tehlikeleri",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT3002",
+  "ad": "Makina ve Teçhizat",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4005",
+  "ad": "Acil Durum ve Afet Psikolojisi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4007",
+  "ad": "Acil Yardım ve Kurtarma Çalışması",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4003",
+  "ad": "Bina Yönetim Sistemleri",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4011",
+  "ad": "Elektrik ve Metal İşlerinde İSG",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4009",
+  "ad": "İş Kazaları ve İSG'de Temel Önlemler",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4001",
+  "ad": "İş Sağlığı ve Güvenliği Yönetim Sistemleri",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4008",
+  "ad": "Afetlerde Risk ve Kriz Yönetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4006",
+  "ad": "İş Güvenliği Mevzuatı",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4012",
+  "ad": "Maden ve Yapı İşlerinde İSG",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4002",
+  "ad": "Meslek Hastalıkları",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4004",
+  "ad": "Risk Değerlendirmesi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-is-sagligi-ve-guvenligi-lt",
+  "kod": "İSGLT4010",
+  "ad": "Yanma ve Yangın",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
   "program": "ata-islami-ilimler-ilahiyat",
   "kod": "İLH1001",
   "ad": "Arapça I",
@@ -17233,14 +19777,6 @@
  },
  {
   "program": "ata-islami-ilimler-ilahiyat",
-  "kod": "ILH1007",
-  "ad": "İslam İbadet Esasları",
-  "yariyil": 1,
-  "secmeli": false,
-  "sira": 4
- },
- {
-  "program": "ata-islami-ilimler-ilahiyat",
   "kod": "ILH1009",
   "ad": "İslam İnanç Esasları",
   "yariyil": 1,
@@ -17254,14 +19790,6 @@
   "yariyil": 1,
   "secmeli": false,
   "sira": 6
- },
- {
-  "program": "ata-islami-ilimler-ilahiyat",
-  "kod": "BIL1001",
-  "ad": "Temel Bilgi Teknolojileri I",
-  "yariyil": 1,
-  "secmeli": false,
-  "sira": 7
  },
  {
   "program": "ata-islami-ilimler-ilahiyat",
@@ -17446,6 +19974,398 @@
   "yariyil": 4,
   "secmeli": false,
   "sira": 30
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1001",
+  "ad": "Genel Muhasebe",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1003",
+  "ad": "Hukukun Temel Kavramları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1009",
+  "ad": "Matematik I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1005",
+  "ad": "İktisada Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1007",
+  "ad": "İşletme Bilimlerine Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1002",
+  "ad": "Anayasa Hukuku",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1004",
+  "ad": "Dönem Sonu Muhasebe İşlemleri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1006",
+  "ad": "Matematik II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1008",
+  "ad": "Mikro İktisat",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL1010",
+  "ad": "Pazarlama İlkeleri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "BİL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2001",
+  "ad": "Borçlar Hukuku",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2003",
+  "ad": "Davranış Bilimleri",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2007",
+  "ad": "Makro iktisat",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2011",
+  "ad": "Yönetim ve Organizasyon",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2005",
+  "ad": "İstatistiğe Giriş",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2006",
+  "ad": "Pazarlama Yönetimi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2002",
+  "ad": "Sosyal Bilimlerde Araştırma Yöntemleri",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2010",
+  "ad": "Ticaret Hukuku",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2012",
+  "ad": "Uluslararası İktisat",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2004",
+  "ad": "İstatistik Analiz",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL2008",
+  "ad": "Şirketler Muhasebesi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3005",
+  "ad": "Maliyet Muhasebesi I",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3011",
+  "ad": "Uluslararası Pazarlama",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3007",
+  "ad": "Örgütsel Davranış",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3001",
+  "ad": "İnsan Kaynakları Yönetimi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3002",
+  "ad": "E-Ticaret",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3004",
+  "ad": "Finansal Yönetim",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3006",
+  "ad": "Maliyet Muhasebesi II",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3008",
+  "ad": "Stratejik Yönetim",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3010",
+  "ad": "Tedarik Zinciri Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL3012",
+  "ad": "Vergi Hukuku",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4005",
+  "ad": "Mali Tablolar Analizi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4007",
+  "ad": "Pazarlama Araştırması",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4001",
+  "ad": "Çağdaş Yönetim Teknikleri",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4009",
+  "ad": "Üretim Yönetimi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4003",
+  "ad": "İş Hukuku",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 44
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4002",
+  "ad": "Girişimcilik ve Küçük İşletmeler",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 45
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4004",
+  "ad": "Muhasebe Denetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 46
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4006",
+  "ad": "Pazarlama İletişimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 47
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4008",
+  "ad": "Sermaye ve Para Piyasaları",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 48
+ },
+ {
+  "program": "ata-isletme",
+  "kod": "İŞL4010",
+  "ad": "Yönetim Bilişim Sistemleri",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 49
  },
  {
   "program": "ata-isletme-yonetimi",
@@ -17680,6 +20600,422 @@
   "sira": 29
  },
  {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1009",
+  "ad": "Genel Muhasebe",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1001",
+  "ad": "Hukukun Temel Kavramları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1007",
+  "ad": "Sosyolojiye Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1005",
+  "ad": "İktisada Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1003",
+  "ad": "İletişime Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1002",
+  "ad": "Anayasa Hukuku",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1006",
+  "ad": "Mikro İktisat",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1010",
+  "ad": "Siyasi Tarih",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1008",
+  "ad": "Sosyal Bilimlerde Araştırma Yöntemleri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "BİL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM1004",
+  "ad": "Türkiyenin Toplumsal Yapısı",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2007",
+  "ad": "Kamu Yönetimi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2003",
+  "ad": "Medeni Hukuk I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2005",
+  "ad": "Siyaset Bilimi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2001",
+  "ad": "İdare Hukuku",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2009",
+  "ad": "İş Hukuku",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2004",
+  "ad": "Kamu Maliyesi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2006",
+  "ad": "Medeni Hukuk II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2010",
+  "ad": "Türk Siyasi Hayatı",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2002",
+  "ad": "Yerel Yönetimler",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM2008",
+  "ad": "Çevre Politikaları",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3001",
+  "ad": "Borçlar Hukuku",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3011",
+  "ad": "Kamu Yönetiminde Güncel Yaklaşımlar",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3009",
+  "ad": "Siyaset Sosyolojisi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3005",
+  "ad": "Sosyal Psikoloji",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3003",
+  "ad": "Örgütsel Davranış",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3007",
+  "ad": "İstatistiğe Giriş",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3002",
+  "ad": "Ceza Hukuku",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3010",
+  "ad": "Siyasi Düşünceler Tarihi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3006",
+  "ad": "Sosyal Politika",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3004",
+  "ad": "Ticaret Hukuku",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3012",
+  "ad": "Türk Yönetim Tarihi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM3008",
+  "ad": "Türk vergi Sistemi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4009",
+  "ad": "Makro iktisat",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4007",
+  "ad": "Siyasal İletişim",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4005",
+  "ad": "Yönetim ve Organizasyon",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4011",
+  "ad": "Çağdaş Siyasal Akımlar",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 44
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4003",
+  "ad": "İdari Yargı",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 45
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4001",
+  "ad": "İnsan Kaynakları Yönetimi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 46
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4010",
+  "ad": "Karşılaştırmalı Kamu Yönetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 47
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4012",
+  "ad": "Kentleşme Politikası",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 48
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4002",
+  "ad": "Mali Hukuk Bilgisi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 49
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4006",
+  "ad": "Stratejik Yönetim",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4008",
+  "ad": "Türkiye Ekonomisi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 51
+ },
+ {
+  "program": "ata-kamu-yonetimi",
+  "kod": "KAM4004",
+  "ad": "İcra ve İflas Hukuku",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 52
+ },
+ {
   "program": "ata-lojistik",
   "kod": "LOJ1001",
   "ad": "Hukukun Temel Kavramları",
@@ -17886,6 +21222,22 @@
   "yariyil": 4,
   "secmeli": false,
   "sira": 26
+ },
+ {
+  "program": "ata-lojistik",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-lojistik",
+  "kod": "LOJ1010",
+  "ad": "Tedarik Zinciri Yönetimi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 27
  },
  {
   "program": "ata-muhasebe-ve-vergi-uygulamalari",
@@ -18336,6 +21688,742 @@
   "sira": 28
  },
  {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1001",
+  "ad": "Davranış Bilimleri",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1003",
+  "ad": "Hukukun Temel Kavramları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1009",
+  "ad": "Reklamcılığa Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1005",
+  "ad": "İktisada Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1007",
+  "ad": "İletişime Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1006",
+  "ad": "Pazarlama İletişimi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1008",
+  "ad": "Reklam Fotoğrafçılığı",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1004",
+  "ad": "Sosyal Bilimlerde Araştırma Yöntemleri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "BİL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1010",
+  "ad": "Tüketici Davranışları",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL1002",
+  "ad": "Örgütsel İletişim",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2005",
+  "ad": "Reklam Analizleri",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2007",
+  "ad": "Reklam ve Reklam Yazarlığı",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2009",
+  "ad": "Yönetim ve Organizasyon",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2001",
+  "ad": "İkna ve İkna Psikolojisi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2003",
+  "ad": "İletişimde Hedef Kitle",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2002",
+  "ad": "Görsel İletişim Tasarımı",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2004",
+  "ad": "Kültürlerarası İletişim",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2006",
+  "ad": "Marka Yönetimi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2008",
+  "ad": "Medya Planlaması",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL2010",
+  "ad": "Reklam Kampanyaları ve Reklamcılık Uyg.",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3005",
+  "ad": "Grafik Tasarımı",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3009",
+  "ad": "Görsel Estetik",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3001",
+  "ad": "Halkla İlişkiler",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3011",
+  "ad": "Medya Okuryazarlığı",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3007",
+  "ad": "Uluslararası Pazarlama",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3003",
+  "ad": "İnsan Kaynakları Yönetimi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3010",
+  "ad": "Göstergebilim",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3006",
+  "ad": "Müşteri İlişkileri Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3002",
+  "ad": "Reklamda Yaratıcılık",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3012",
+  "ad": "Sanat Sosyolojisi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3004",
+  "ad": "Sponsorluk",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL3008",
+  "ad": "Sözlü İletişim ve Hitabet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4005",
+  "ad": "Kültür Sosyolojisi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4001",
+  "ad": "Reklam Ajansı Yönetimi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4009",
+  "ad": "Siyasal İletişim",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4003",
+  "ad": "Sosyal Psikoloji",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 44
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4007",
+  "ad": "Çalışma İlişkileri ve Etik",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 45
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4004",
+  "ad": "Dijital Kültür ve Sosyal Medya",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 46
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4010",
+  "ad": "Ekip Çalışması ve Liderlik",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 47
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4006",
+  "ad": "Kişiler Arası İletişim",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 48
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4002",
+  "ad": "Reklam Araştırmaları ve Etkinlik Ölçümü",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 49
+ },
+ {
+  "program": "ata-reklamcilik-lisans",
+  "kod": "RKL4008",
+  "ad": "İletişim Hukuku",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR1007",
+  "ad": "Rekreasyona Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR1001",
+  "ad": "Spor Bilimlerine Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR1003",
+  "ad": "Temel Hareket Eğitimi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR1005",
+  "ad": "İnsan Anatomisi ve Kinesiyoloji",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR1002",
+  "ad": "Genel Antrenman Bilgisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR1008",
+  "ad": "Rekreasyon ve Animasyon",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR1006",
+  "ad": "Spor Organizasyonları Yönetimi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR1004",
+  "ad": "Spor ve Turizm",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "BİL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR2003",
+  "ad": "Egzersiz ve Beslenme",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR2005",
+  "ad": "Rekreasyon İşletmeciliği",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR2007",
+  "ad": "Rekreasyonda Program Geliştirme ve Planlama",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR2001",
+  "ad": "İletişim ve Halkla İlişkiler",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR2006",
+  "ad": "Açık Alan Rekreasyon Eğitimi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR2008",
+  "ad": "Kamu ve Yerel Yönetim Rekreasyonu",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR2002",
+  "ad": "Rekreasyon ve Çevre",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR2004",
+  "ad": "Spor Psikolojisi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3001",
+  "ad": "Fiziksel Uygunluk",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3007",
+  "ad": "Rekreasyon Liderliği",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3005",
+  "ad": "Rekreasyonda Kriz Yönetimi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3003",
+  "ad": "Turizm ve Rekreasyonda Bölgesel Kalkınma",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3009",
+  "ad": "Özel Gruplar İçin Rekreasyon",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3008",
+  "ad": "Drama ve Animasyon",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3004",
+  "ad": "Eğitsel Oyunlar",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3002",
+  "ad": "Fitness Uygulamaları",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3006",
+  "ad": "Rekreasyon ve Sağlık",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR3010",
+  "ad": "Rekreasyonda Takım Bütünlüğü Uygulamaları",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR4003",
+  "ad": "Farklı Kültürlerde Rekreasyon",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR4007",
+  "ad": "Terapötik Rekreasyon",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR4001",
+  "ad": "Wellness Uygulamaları",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR4005",
+  "ad": "Çocuk ve Yaşlılarda Rekreasyon",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR4004",
+  "ad": "Olimpik Spor Branşları",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR4008",
+  "ad": "Rekreasyonel Materyal Geliştirme",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR4006",
+  "ad": "Rekreasyonel Tanıtım ve Pazarlama",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-rekreasyon",
+  "kod": "RKR4002",
+  "ad": "Sporda Çocuk Koruma",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
   "program": "ata-saglik-kurumlari-isletmeciligi",
   "kod": "SKİB1001",
   "ad": "Genel Muhasebe",
@@ -18560,6 +22648,422 @@
   "sira": 28
  },
  {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1001",
+  "ad": "Genel Muhasebe",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1003",
+  "ad": "Halkla İlişkiler",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1005",
+  "ad": "Hukukun Temel Kavramları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1007",
+  "ad": "İktisada Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1009",
+  "ad": "İşletme Bilimlerine Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1002",
+  "ad": "Biyoistatistik",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1004",
+  "ad": "Kişiler Arası İletişim",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1006",
+  "ad": "Sağlık Hukuku",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "BİL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1008",
+  "ad": "Temel Sağlık Bilgisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG1010",
+  "ad": "Tıbbi Terminoloji",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2001",
+  "ad": "Davranış Bilimleri",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2005",
+  "ad": "Sağlık Kurumları Yönetimi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2007",
+  "ad": "Sağlık Kurumlarında Maliyet Yönetimi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2009",
+  "ad": "Tıbbi Kayıt ve Hastane Otomasyonu",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2003",
+  "ad": "İnsan Kaynakları Yönetimi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2002",
+  "ad": "Hasta ve Çalışan Güvenliği",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2006",
+  "ad": "Sağlık Ekonomisine Giriş",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2010",
+  "ad": "Sağlık Kurumları Yönetimi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2008",
+  "ad": "Sağlık Kurumlarında Finansal Yönetim",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG2004",
+  "ad": "İlk yardım ve Acil Sağlık Hizmetleri",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3009",
+  "ad": "Acil Servis Araçları Eğitimi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3007",
+  "ad": "Hastalıklar Bilgisi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3003",
+  "ad": "Psikoloji",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3001",
+  "ad": "Yönetim ve Organizasyon",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3005",
+  "ad": "Örgütsel Davranış",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3011",
+  "ad": "İş Sağlığı ve Güvenliği",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3008",
+  "ad": "Kurumsal İletişim Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3010",
+  "ad": "Proje Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3012",
+  "ad": "Sağlık Ekibi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3004",
+  "ad": "Stratejik Yönetim",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3006",
+  "ad": "Tedarik Zinciri Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG3002",
+  "ad": "Yönetim Bilişim Sistemleri",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4007",
+  "ad": "Bina Yönetim Sistemleri",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4005",
+  "ad": "Halk Sağlığı",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4009",
+  "ad": "Hastane Bilgi Sistemleri",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4003",
+  "ad": "Sağlık Planlaması",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 44
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4001",
+  "ad": "Tıbbi Dokümantasyon",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 45
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4011",
+  "ad": "Çalışma İlişkileri ve Etik",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 46
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4012",
+  "ad": "Epidemiyoloji",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 47
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4004",
+  "ad": "Kimyasal Maddeler ve Tehlikeleri",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 48
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4010",
+  "ad": "Sağlık Kurumları ve Sosyal Güvenlik Mevzuatı",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 49
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4008",
+  "ad": "Sağlık Sosyolojisi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4006",
+  "ad": "Sosyal Güvenlik Sistemi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 51
+ },
+ {
+  "program": "ata-saglik-yonetimi",
+  "kod": "SAG4002",
+  "ad": "Yiyecek İçecek Hizmetleri Yönetimi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 52
+ },
+ {
   "program": "ata-sivil-hava-ulastirma-isletmeciligi",
   "kod": "SHİ1009",
   "ad": "Hukukun Temel Kavramları",
@@ -18782,6 +23286,558 @@
   "yariyil": 4,
   "secmeli": false,
   "sira": 28
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "ORT1001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1001",
+  "ad": "Hukukun Temel Kavramları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1003",
+  "ad": "Kamu Yönetimi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1005",
+  "ad": "Psikoloji",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1007",
+  "ad": "Sosyal Hizmet Bilimine Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1009",
+  "ad": "Sosyoloji",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "ORT1003",
+  "ad": "Türk Dili I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "ORT1005",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "ORT1002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1002",
+  "ad": "Felsefe",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1004",
+  "ad": "Sosyal Antropoloji",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1006",
+  "ad": "Sosyal Hizmet Tarihi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1008",
+  "ad": "Sosyal Hizmette Bilişim Teknolojileri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "ORT1004",
+  "ad": "Türk Dili II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH1010",
+  "ad": "Türkiyenin Toplumsal ve Ekonomik Yapısı",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "ORT1006",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2009",
+  "ad": "Sosyal Hizmet Kuram ve Yaklaşımları",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2011",
+  "ad": "Sosyal Hizmet Mevzuatı",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2013",
+  "ad": "Sosyal Hizmette Görüşme İlke ve Teknikleri",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2015",
+  "ad": "Yerel Yönetimler ve Sosyal Hizmet",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2003",
+  "ad": "İletişim ve Halkla İlişkiler",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2005",
+  "ad": "İnsan Davranışı ve Sosyal Çevre I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2007",
+  "ad": "İstatistiğe Giriş",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2002",
+  "ad": "Bireylerle Sosyal Hizmet",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2006",
+  "ad": "Rapor Yazma İlke ve Teknikleri",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2008",
+  "ad": "Sivil Toplum Örgütleri",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2010",
+  "ad": "Sosyal Güvenlik Sistemi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2012",
+  "ad": "Sosyal Hizmet Etiği",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2014",
+  "ad": "Sosyal Politika",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH2004",
+  "ad": "İnsan Davranışı ve Sosyal Çevre II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3001",
+  "ad": "Ailelerle Sosyal Hizmet",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3003",
+  "ad": "Araştırma Yöntem ve Teknikleri I",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3005",
+  "ad": "Engellilik ve Sosyal Hizmet",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3007",
+  "ad": "Gerontolojik Sosyal Hizmet",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3009",
+  "ad": "Gruplarla Sosyal Hizmet",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3011",
+  "ad": "Tıbbi Sosyal Hizmet",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3013",
+  "ad": "Yoksulluk ve Sosyal Hizmet",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3002",
+  "ad": "Adli Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3004",
+  "ad": "Araştırma Yöntem ve Teknikleri II",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3008",
+  "ad": "Okul Sosyal Hizmeti",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3010",
+  "ad": "Psikiyatrik Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3012",
+  "ad": "Sosyal Hizmet Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3014",
+  "ad": "Toplumla Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH3006",
+  "ad": "İnsan Hakları ve Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 44
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH4001",
+  "ad": "Blok Uygulama I",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 45
+ },
+ {
+  "program": "ata-sosyal-hizmet",
+  "kod": "SOH4002",
+  "ad": "Blok Uygulama II",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 46
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1001",
+  "ad": "İkna ve İkna Psikolojisi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1007",
+  "ad": "İstatistiğe Giriş",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1005",
+  "ad": "Sosyal Hizmet Bilimine Giriş",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1009",
+  "ad": "Sosyal Hizmet Kuram ve Yaklaşımları",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1011",
+  "ad": "Sosyal Hizmet Mevzuatı",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1013",
+  "ad": "Sosyal Hizmette Görüşme İlke ve Teknikleri",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1003",
+  "ad": "Sosyolojiye Giriş",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1015",
+  "ad": "Yerel Yönetimler ve Sosyal Hizmet",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1002",
+  "ad": "Adli Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1004",
+  "ad": "Bireylerle Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1006",
+  "ad": "İnsan Hakları ve Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1008",
+  "ad": "Okul Sosyal Hizmeti",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOS1010",
+  "ad": "Psikiyatrik Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1012",
+  "ad": "Sosyal Hizmet Yönetimi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT1014",
+  "ad": "Toplumla Sosyal Hizmet",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT2001",
+  "ad": "Ailelerle Sosyal Hizmet",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT2003",
+  "ad": "Araştırma Yöntem ve Teknikleri",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT2005",
+  "ad": "Engellilik ve Sosyal Hizmet",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT2007",
+  "ad": "Gerontolojik Sosyal Hizmet",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT2009",
+  "ad": "Gruplarla Sosyal Hizmet",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT2011",
+  "ad": "Tıbbi Sosyal Hizmet",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT2013",
+  "ad": "Yoksulluk ve Sosyal Hizmet",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-sosyal-hizmet-lt",
+  "kod": "SOT2002",
+  "ad": "Blok Uygulama",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 23
  },
  {
   "program": "ata-sosyal-hizmetler",
@@ -19022,6 +24078,1054 @@
   "yariyil": 4,
   "secmeli": false,
   "sira": 30
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1005",
+  "ad": "Hukukun Temel Kavramları",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1007",
+  "ad": "Psikoloji",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1001",
+  "ad": "Sosyolojiye Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1003",
+  "ad": "Türk Kültürü ve Medeniyeti Tarihi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1009",
+  "ad": "İstatistiğe Giriş",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1006",
+  "ad": "Felsefe",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1002",
+  "ad": "Gelişim Psikolojisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1004",
+  "ad": "Mantık",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1008",
+  "ad": "Sosyal Antropoloji",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS1010",
+  "ad": "Sosyal Bilimlerde Araştırma Yöntemleri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "BİL1002",
+  "ad": "Temel Bilgi Teknolojileri II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2001",
+  "ad": "Klasik Sosyoloji Kuramları",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2003",
+  "ad": "Kurumlar Sosyolojisi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2007",
+  "ad": "Küreselleşme Kuramları",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2005",
+  "ad": "İktisada Giriş",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2002",
+  "ad": "Aile Sosyolojisi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2010",
+  "ad": "Modern Mantık",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2004",
+  "ad": "Sosyoloji Tarihi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2008",
+  "ad": "Türkiyenin Toplumsal Yapısı",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS2006",
+  "ad": "Çağdaş Sosyoloji Kuramları",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3003",
+  "ad": "Demokrasi ve İnsan Hakları",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3009",
+  "ad": "Siyaset Sosyolojisi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3001",
+  "ad": "Toplumsal Eşitsizlikler",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3011",
+  "ad": "Yerleşim Sosyolojisi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3007",
+  "ad": "Çağdaş Toplumsal Süreçler",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3005",
+  "ad": "İnsan ve Toplum Felsefesi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3004",
+  "ad": "Aydınlanma Felsefesi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3008",
+  "ad": "Din Sosyolojisi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3002",
+  "ad": "Gündelik Yaşam Sosyolojisi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3006",
+  "ad": "Sanat Sosyolojisi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3010",
+  "ad": "Türk Sosyologları",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS3012",
+  "ad": "İletişim Tarihi ve Sosyolojisi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4001",
+  "ad": "Bilgi Sosyolojisi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4005",
+  "ad": "Endüstri Sosyolojisi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4011",
+  "ad": "Hukuk ve Suç Sosyolojisi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4003",
+  "ad": "Kültür Sosyolojisi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4009",
+  "ad": "Sosyal Psikoloji",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 44
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4007",
+  "ad": "Toplumsal Tabakalaşma",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 45
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4004",
+  "ad": "Eğitim Sosyolojisi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 46
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4006",
+  "ad": "Gelişme Sosyolojisi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 47
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4012",
+  "ad": "Sağlık Sosyolojisi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 48
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4002",
+  "ad": "Sosyal Politika",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 49
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4008",
+  "ad": "Çağdaş Felsefe Akımları",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 50
+ },
+ {
+  "program": "ata-sosyoloji",
+  "kod": "SOS4010",
+  "ad": "Çağdaş Psikoloji Akımları",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 51
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1007",
+  "ad": "Eski Çağ Anadolu Tarihi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1005",
+  "ad": "Orta Asya Türk Tarihi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1009",
+  "ad": "Osmanlı Türkçesi I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1001",
+  "ad": "Türk Kültürü ve Medeniyeti Tarihi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1003",
+  "ad": "İslam Tarihi I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1002",
+  "ad": "Eski Çağ Mezopotamya-Mısır Tarihi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1010",
+  "ad": "Osmanlı Türkçesi II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1006",
+  "ad": "Tarih Metodolojisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1008",
+  "ad": "İlk Müslüman Türk Devletleri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR1004",
+  "ad": "İslam Tarihi II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR2007",
+  "ad": "Eski Çağ Avrupa Tarihi",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR2003",
+  "ad": "Osmanlı Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR2001",
+  "ad": "Osmanlı Türkçesi Metinleri I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR2005",
+  "ad": "Selçuklu Tarihi ve Kurumları",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR2008",
+  "ad": "Ortaçağ Avrupa Tarihi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR2004",
+  "ad": "Osmanlı Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR2002",
+  "ad": "Osmanlı Türkçesi Metinleri II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR2006",
+  "ad": "Türkiye Selçukluları ve Beylikleri Tarihi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3009",
+  "ad": "Osmanlı Kurumları Tarihi I",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3005",
+  "ad": "Osmanlı Sosyal İktisat Tarihi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3007",
+  "ad": "Osmanlı Tarihi III",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3003",
+  "ad": "Türk Milli Mücadele Tarihi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3001",
+  "ad": "Yeni ve Yakınçağ Avrupa Tarihi",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3010",
+  "ad": "Osmanlı Kurumları Tarihi II",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3008",
+  "ad": "Osmanlı Tarihi IV",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3006",
+  "ad": "Siyasi Düşünceler Tarihi",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3002",
+  "ad": "Siyasi Tarih",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR3004",
+  "ad": "İslam Kurumları ve Medeniyeti",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4009",
+  "ad": "Türk Eğitim Tarihi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4005",
+  "ad": "Türk Hukuk Tarihi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 36
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4003",
+  "ad": "Türk Yenileşme Tarihi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 37
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4007",
+  "ad": "Türkiye Cumhuriyeti Kurumları Tarihi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 38
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4001",
+  "ad": "İslam Düşünce Tarihi",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 39
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4008",
+  "ad": "Tarihi Coğrafya",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 40
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4006",
+  "ad": "Türk Demokrasi Tarihi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 41
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4010",
+  "ad": "Türk Dış Politikası",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 42
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4002",
+  "ad": "Türkiye Cumhuriyeti Tarihi (1923-1950)",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 43
+ },
+ {
+  "program": "ata-tarih",
+  "kod": "TAR4004",
+  "ad": "Türkiye Cumhuriyeti İktisat Tarihi",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 44
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1007",
+  "ad": "Kostüm Tarihi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 1
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1005",
+  "ad": "Tekstil Malzeme Bilgisi",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 2
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "BİL1001",
+  "ad": "Temel Bilgi Teknolojileri I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 3
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1001",
+  "ad": "Temel Fotoğrafçılık",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 4
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1003",
+  "ad": "Temel Tasarım",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 5
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "ORT1001",
+  "ad": "Yabancı Dil I",
+  "yariyil": 1,
+  "secmeli": false,
+  "sira": 6
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1002",
+  "ad": "Estetik ve Sanat Felsefesi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 7
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1004",
+  "ad": "Giysi Konstrüksiyonu",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 8
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1006",
+  "ad": "Moda Tasarımına Giriş",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 9
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1010",
+  "ad": "Renk Bilgisi",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 10
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "ORT1002",
+  "ad": "Yabancı Dil II",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 11
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT1008",
+  "ad": "Çağdaş Sanat Akımları ve Moda",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 12
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "ORT2001",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 13
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT2007",
+  "ad": "Kalıp Hazırlama I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 14
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT2003",
+  "ad": "Moda Çizim Teknikleri",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 15
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT2001",
+  "ad": "Sayısal Fotoğraf",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 16
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT2005",
+  "ad": "Temel Dikim Teknikleri I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 17
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "ORT2003",
+  "ad": "Türk Dili I",
+  "yariyil": 3,
+  "secmeli": false,
+  "sira": 18
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "ORT2002",
+  "ad": "Atatürk İlkeleri ve İnkılap Tarihi II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 19
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT2008",
+  "ad": "Kalıp Hazırlama II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 20
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT2002",
+  "ad": "Marka Yönetimi",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 21
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT2004",
+  "ad": "Moda İllüstrasyonu",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 22
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT2006",
+  "ad": "Temel Dikim Teknikleri II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 23
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "ORT2004",
+  "ad": "Türk Dili II",
+  "yariyil": 4,
+  "secmeli": false,
+  "sira": 24
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3001",
+  "ad": "Araştırma Yöntem ve Teknikleri I",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 25
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3005",
+  "ad": "Bilgisayar Destekli Kalıp Hazırlama I",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 26
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3007",
+  "ad": "Dijital Tekstil Baskı Tasarımı",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 27
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3009",
+  "ad": "Drapaj",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 28
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3003",
+  "ad": "Tekstil Boyamacılığı",
+  "yariyil": 5,
+  "secmeli": false,
+  "sira": 29
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3002",
+  "ad": "Araştırma Yöntem ve Teknikleri II",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 30
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3006",
+  "ad": "Bilgisayar Destekli Kalıp Hazırlama II",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 31
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3010",
+  "ad": "Moda Sunumu",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 32
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3004",
+  "ad": "Moda ve Ürün Geliştirme",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 33
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT3008",
+  "ad": "Tekstil Genel Bitim İşlemleri",
+  "yariyil": 6,
+  "secmeli": false,
+  "sira": 34
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT4001",
+  "ad": "Koleksiyon Hazırlama ve Ürün Geliştirme I",
+  "yariyil": 7,
+  "secmeli": false,
+  "sira": 35
+ },
+ {
+  "program": "ata-tekstil-ve-moda-tasarimi",
+  "kod": "TMT4002",
+  "ad": "Koleksiyon Hazırlama ve Ürün Geliştirme II",
+  "yariyil": 8,
+  "secmeli": false,
+  "sira": 36
  },
  {
   "program": "ata-tibbi-dokumantasyon-ve-sekreterlik",
@@ -19894,6 +25998,14 @@
   "yariyil": 4,
   "secmeli": false,
   "sira": 27
+ },
+ {
+  "program": "ata-yeni-medya-ve-gazetecilik",
+  "kod": "YMG1008",
+  "ad": "Haber Toplama ve Yazma Teknikleri",
+  "yariyil": 2,
+  "secmeli": false,
+  "sira": 28
  },
  {
   "program": "auzef-l-cocuk-gelisimi",
