@@ -1100,6 +1100,8 @@ if (!ONIZLEME) {
   // AdSense satıcı beyanı (admin panelinde yayıncı kimliği girilince).
   if (ADSENSE) fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${ADSENSE.replace('ca-', '')}, DIRECT, f08c47fec0942fa0
 `);
+  // 12-14: AdMob app-ads.txt — App Store kaydındaki geliştirici sitesi sinavarena.tr (iOS doğrulaması buradan okur).
+  fs.writeFileSync(path.join(OUT, 'app-ads.txt'), 'google.com, pub-7987001678572034, DIRECT, f08c47fec0942fa0\n');
   if (process.argv.includes('--alan')) fs.writeFileSync(path.join(OUT, 'CNAME'), 'sinavarena.tr\n');
 }
 console.log(`${OUT}: ${2 + SINAVLAR.length + programlar.length + 2 + (YAZILAR.length ? YAZILAR.length + 1 : 0)} sayfa`);
