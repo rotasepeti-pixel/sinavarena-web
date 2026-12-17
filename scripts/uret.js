@@ -340,6 +340,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
 ${YAZILAR.length ? `      <a href="${L('yazilar')}">Yazılar</a>
 ` : ''}      <a href="https://rotasepeti-pixel.github.io/sinavarena/">Gizlilik politikası</a>
       <a href="https://rotasepeti-pixel.github.io/sinavarena/kullanim-kosullari.html">Kullanım koşulları</a>
+      <a href="${L('icerik-kullanimi')}">İçerik kullanımı ve güvenlik</a>
     </nav>
   </div>
   <p class="beyan">SınavArena bağımsız bir sınav hazırlık uygulamasıdır. ÖSYM, MEB, Emniyet Genel Müdürlüğü, üniversiteler veya herhangi bir devlet kurumunu temsil etmez; bu kurumlarla bağlantılı değildir ve bu kurumlarca onaylanmamıştır. Sınav tarihleri, başvurular ve sonuçlar için daima resmî kaynakları esas alın: <a href="https://www.osym.gov.tr">osym.gov.tr</a>, <a href="https://odsgm.meb.gov.tr">odsgm.meb.gov.tr</a>, <a href="https://aol.meb.gov.tr">aol.meb.gov.tr</a>, <a href="https://www.egm.gov.tr/ozelguvenlik">egm.gov.tr</a>, <a href="https://www.anadolu.edu.tr">anadolu.edu.tr</a>, <a href="https://atauni.edu.tr">atauni.edu.tr</a>, <a href="https://auzef.istanbul.edu.tr">auzef.istanbul.edu.tr</a>.</p>
@@ -983,6 +984,40 @@ yaz('destek', sayfa({
 }));
 
 // ---------------------------------------------------------------------------------------------
+// 12-17: İçerik kullanımı ve güvenlik (robots.txt'teki kuralların okunur hâli).
+yaz('icerik-kullanimi', sayfa({
+  yol: 'icerik-kullanimi',
+  title: 'İçerik Kullanımı ve Güvenlik · SınavArena',
+  desc: 'SınavArena sitesinde ve uygulamasında otomatik veri çekme, toplu kopyalama ve yapay zekâ eğitimi için kullanım kuralları.',
+  jsonld: [],
+  govde: (L) => `
+<section class="sayfa-bas"><div class="ic">
+  <nav class="kirinti" aria-label="Konum"><a href="${L('')}">SınavArena</a><span>›</span><span>İçerik kullanımı ve güvenlik</span></nav>
+  <h1>İçerik kullanımı ve güvenlik</h1>
+  <p class="bas-alt">Öğrenciler için serbest, toplu kopyalama için kapalı.</p>
+</div></section>
+<section class="blok"><div class="ic dar">
+  <h2>Serbest olanlar</h2>
+  <ul>
+    <li>Sayfaları okumak, bağlantısını paylaşmak ve kendi çalışman için kullanmak.</li>
+    <li>Arama motorlarının sayfaları dizine eklemesi ve kısa alıntıyla göstermesi.</li>
+  </ul>
+  <h2>İzin verilmeyenler</h2>
+  <ul>
+    <li>Bot, betik ya da benzeri araçlarla siteden, uygulamadan veya sunucularımızdan toplu veri çekmek.</li>
+    <li>Soru arşivini, notları ve kartları toplu hâlde kopyalayıp başka bir site ya da uygulamada yayımlamak.</li>
+    <li>İçeriği yazılı iznimiz olmadan yapay zekâ modeli eğitmek için kullanmak.</li>
+    <li>Güvenlik önlemlerini aşmaya çalışmak.</li>
+  </ul>
+  <p>Otomatik araçlar için kurallar <a href="/robots.txt">robots.txt</a> dosyamızda da yazılıdır.</p>
+  <h2>Resmî sınav soruları</h2>
+  <p>Resmî kurumların hazırladığı soruların hakları ilgili kurumlara aittir; SınavArena bu sorular üzerinde mülkiyet iddiasında bulunmaz. Yukarıdaki kurallar, hizmetimizin ve kendi hazırladığımız içeriğin kötüye kullanılmasını önlemek içindir.</p>
+  <h2>İzin ve bildirim</h2>
+  <p>İçerik kullanım izni, hak ihlali ya da güvenlik açığı bildirimi için <a href="${L('destek')}">Destek ve iletişim</a> sayfasından bize yazabilirsin.</p>
+</div></section>`,
+}));
+
+// ---------------------------------------------------------------------------------------------
 // 12-01: Sınav takvimi sayfası (son açıklanan sonuçlar + yaklaşan sınavlar).
 {
   const sinavLink = (x, L) => {
@@ -1092,9 +1127,12 @@ for (const f of fs.readdirSync(path.join(KOK, 'src/img'))) fs.copyFileSync(path.
 fs.copyFileSync(path.join(KOK, 'src/style.css'), path.join(OUT, 'style.css'));
 fs.copyFileSync(path.join(KOK, 'src/site.js'), path.join(OUT, 'site.js'));
 if (!ONIZLEME) {
-  const yollar = ['', ...SINAVLAR.map((s) => s.url), ...OGG_DONEMLER.map((d) => d.url), 'aof-bolumleri', 'sss', 'sinav-takvimi', ...programlar.map((p) => p.url), ...(YAZILAR.length ? ['yazilar', ...YAZILAR.map((y) => 'yazilar/' + y.slug)] : [])];
+  const yollar = ['', ...SINAVLAR.map((s) => s.url), ...OGG_DONEMLER.map((d) => d.url), 'aof-bolumleri', 'sss', 'sinav-takvimi', 'icerik-kullanimi', ...programlar.map((p) => p.url), ...(YAZILAR.length ? ['yazilar', ...YAZILAR.map((y) => 'yazilar/' + y.slug)] : [])];
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${yollar.map((y) => `  <url><loc>${ALAN}/${y ? y + '/' : ''}</loc><lastmod>${GUNCELLEME}</lastmod></url>`).join('\n')}\n</urlset>\n`);
-  fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${ALAN}/sitemap.xml\n`);
+  // 12-17: yapay zekâ eğitimi/toplu toplama botlarına kapalı; Google, Bing ve diğer arama botlarına (AdSense dâhil) açık.
+  const KAPALI = ['GPTBot', 'ClaudeBot', 'CCBot', 'Google-Extended', 'Applebot-Extended', 'Amazonbot', 'Bytespider', 'meta-externalagent', 'Diffbot', 'omgili', 'cohere-ai'];
+  const ROBOTS = `# SınavArena: arama motorlarına açık; toplu veri çekmeye ve yapay zekâ eğitimine kapalı.\n# Kurallar: ${ALAN}/icerik-kullanimi/\n\nUser-agent: *\nContent-Signal: search=yes, ai-train=no\nAllow: /\n\n${KAPALI.map((b) => `User-agent: ${b}`).join('\n')}\nDisallow: /\n\nSitemap: ${ALAN}/sitemap.xml\n`;
+  fs.writeFileSync(path.join(OUT, 'robots.txt'), ROBOTS);
   fs.writeFileSync(path.join(OUT, '404.html'), sayfa({ yol: '404', title: 'Sayfa bulunamadı · SınavArena', desc: 'Aradığın sayfa bulunamadı.', govde: (L) => `<section class="sayfa-bas"><div class="ic"><h1>Bu sayfa bulunamadı</h1><p class="bas-alt"><a href="/">Ana sayfaya dön</a></p></div></section>` }).replaceAll('../', '/'));
   fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
   // AdSense satıcı beyanı (admin panelinde yayıncı kimliği girilince).
