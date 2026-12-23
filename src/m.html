@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Birlikte çözelim · SınavArena</title>
+<meta property="og:title" content="Birlikte çözelim mi? · SınavArena">
+<meta property="og:description" content="Linke dokun, arkadaşının yanına otur ve sınavı birlikte çözün.">
+<meta property="og:image" content="https://sinavarena.tr/img/og.png">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#0A1744;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;align-items:center;justify-content:center;padding:28px}
+.k{max-width:420px;width:100%;text-align:center}.logo{width:88px;height:88px;border-radius:22px;margin:0 auto 22px;display:block}
+h1{font-size:26px;margin:0;line-height:1.25}h1 span{color:#F5B60A;display:block}.s{opacity:.8;margin:12px 0 28px;font-size:16px}
+a.b{display:block;background:#fff;color:#0F172A;text-decoration:none;font-weight:700;font-size:17px;padding:15px;border-radius:28px;margin:12px 0}
+a.b.y{background:#22C55E;color:#fff}.n{opacity:.7;font-size:14px;margin-top:18px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="k">
+<img class="logo" src="/img/ikon-192.png" alt="SınavArena" onerror="this.style.display='none'">
+<h1 id="h">Arkadaşın seni<span>birlikte çözmeye çağırıyor</span></h1>
+<div class="s" id="s"></div>
+<a class="b y" id="ac" href="#">Uygulamada aç</a>
+<a class="b" id="gp" href="https://play.google.com/store/apps/details?id=com.corsh.sinavarena">Google Play'den indir</a>
+<a class="b" id="as" href="https://apps.apple.com/tr/app/id6840715516">App Store'dan indir</a>
+<div class="n" id="n">Uygulama yüklü değilse indir ve giriş yap; doğrudan arkadaşının yanına oturursun. Davet 1 saat geçerli.</div>
+</div>
+<script>
+(function(){
+  var k=(new URLSearchParams(location.search).get('k')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,8);
+  var ua=navigator.userAgent, android=/Android/i.test(ua), ios=/iPhone|iPad|iPod/i.test(ua);
+  var derin='sinavarena://masa/'+k;
+  var ac=document.getElementById('ac');
+  ac.href=android?'intent://masa/'+k+'#Intent;scheme=sinavarena;package=com.corsh.sinavarena;S.browser_fallback_url='+encodeURIComponent('https://play.google.com/store/apps/details?id=com.corsh.sinavarena')+';end':derin;
+  if(android)document.getElementById('as').style.display='none';
+  if(ios)document.getElementById('gp').style.display='none';
+  if(!k){document.getElementById('h').innerHTML='Davet bulunamadı';ac.style.display='none';return;}
+  fetch('__API__/rest/v1/rpc/birlikte_davet_bilgi',{method:'POST',headers:{'apikey':'__ANON__','Content-Type':'application/json'},body:JSON.stringify({p_kod:k,p_ziyaret:true})})
+   .then(function(r){return r.json()}).then(function(d){
+     if(!d||d.durum==='yok'){document.getElementById('h').innerHTML='Davet bulunamadı';ac.style.display='none';return;}
+     var ad=(d.ad||'Arkadaşın').replace(/[<>&]/g,'');
+     document.getElementById('h').innerHTML=ad+' seni<span>birlikte çözmeye çağırıyor</span>';
+     document.getElementById('s').textContent=d.sinav||'';
+     if(d.durum==='bitti'){document.getElementById('n').textContent='Bu davetin süresi doldu. Arkadaşından yeni bir link iste.';ac.style.display='none';}
+   }).catch(function(){});
+  if(ios){setTimeout(function(){location.href=derin},400);}
+})();
+</script>
+</body>
+</html>

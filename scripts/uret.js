@@ -1126,6 +1126,15 @@ fs.mkdirSync(path.join(OUT, 'img'), { recursive: true });
 for (const f of fs.readdirSync(path.join(KOK, 'src/img'))) fs.copyFileSync(path.join(KOK, 'src/img', f), path.join(OUT, 'img', f));
 fs.copyFileSync(path.join(KOK, 'src/style.css'), path.join(OUT, 'style.css'));
 fs.copyFileSync(path.join(KOK, 'src/site.js'), path.join(OUT, 'site.js'));
+// 12-23 Birlikte Çöz davet sayfası: sinavarena.tr/m/?k=KOD (anon anahtar ortamdan; depoya yazılmaz).
+{
+  const envDosya = path.join(KOK, '../sinav-arena/.env');
+  const env = process.env.EXPO_PUBLIC_SUPABASE_URL ? process.env : (fs.existsSync(envDosya) ? Object.fromEntries(fs.readFileSync(envDosya, 'utf8').split(/\r?\n/).filter((l) => l.includes('=') && !l.startsWith('#')).map((l) => [l.slice(0, l.indexOf('=')).trim(), l.slice(l.indexOf('=') + 1).trim()])) : {});
+  if (env.EXPO_PUBLIC_SUPABASE_URL && env.EXPO_PUBLIC_SUPABASE_ANON_KEY) {
+    fs.mkdirSync(path.join(OUT, 'm'), { recursive: true });
+    fs.writeFileSync(path.join(OUT, 'm/index.html'), fs.readFileSync(path.join(KOK, 'src/m.html'), 'utf8').replace('__API__', env.EXPO_PUBLIC_SUPABASE_URL.replace(/\/$/, '')).replace('__ANON__', env.EXPO_PUBLIC_SUPABASE_ANON_KEY));
+  } else console.warn('m/ davet sayfası üretilmedi: Supabase ortamı yok');
+}
 if (!ONIZLEME) {
   const yollar = ['', ...SINAVLAR.map((s) => s.url), ...OGG_DONEMLER.map((d) => d.url), 'aof-bolumleri', 'sss', 'sinav-takvimi', 'icerik-kullanimi', ...programlar.map((p) => p.url), ...(YAZILAR.length ? ['yazilar', ...YAZILAR.map((y) => 'yazilar/' + y.slug)] : [])];
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${yollar.map((y) => `  <url><loc>${ALAN}/${y ? y + '/' : ''}</loc><lastmod>${GUNCELLEME}</lastmod></url>`).join('\n')}\n</urlset>\n`);
