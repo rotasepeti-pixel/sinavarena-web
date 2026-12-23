@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["ZJAZJ543PS.com.corsh.sinavarena"],
+        "components": [{ "/": "/m/*", "comment": "Birlikte Çöz davet linki" }]
+      }
+    ]
+  }
+}

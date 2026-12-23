@@ -1126,6 +1126,9 @@ fs.mkdirSync(path.join(OUT, 'img'), { recursive: true });
 for (const f of fs.readdirSync(path.join(KOK, 'src/img'))) fs.copyFileSync(path.join(KOK, 'src/img', f), path.join(OUT, 'img', f));
 fs.copyFileSync(path.join(KOK, 'src/style.css'), path.join(OUT, 'style.css'));
 fs.copyFileSync(path.join(KOK, 'src/site.js'), path.join(OUT, 'site.js'));
+// 12-23: uygulama bağlantıları (Android App Links + iOS Universal Links) — davet linki siteyi açmadan uygulamada açılır.
+fs.mkdirSync(path.join(OUT, '.well-known'), { recursive: true });
+for (const f of fs.readdirSync(path.join(KOK, 'src/well-known'))) fs.copyFileSync(path.join(KOK, 'src/well-known', f), path.join(OUT, '.well-known', f));
 // 12-23 Birlikte Çöz davet sayfası: sinavarena.tr/m/?k=KOD (anon anahtar ortamdan; depoya yazılmaz).
 {
   const envDosya = path.join(KOK, '../sinav-arena/.env');
